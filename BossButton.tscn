@@ -1,0 +1,44 @@
+[gd_scene load_steps=5 format=3 uid="uid://dck7csxc1c367"]
+
+[ext_resource type="Script" uid="uid://bhfaiqkbu52nq" path="res://Scripts/CS/BossButton.cs" id="1_crojs"]
+[ext_resource type="Texture2D" uid="uid://cebl7ftwcust3" path="res://assets/BossIcons/Spirit_angler_headband.png" id="2_xdw43"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="3_mkmji"]
+[ext_resource type="Texture2D" uid="uid://cvkx282b62qji" path="res://assets/BossIcons/BG.png" id="3_xdw43"]
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" node_paths=PackedStringArray("button", "Overlay")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_crojs")
+button = NodePath("Button")
+Overlay = NodePath("ColorRect")
+BossIcon = ExtResource("2_xdw43")
+Drops = Array[ExtResource("3_mkmji")]([null])
+RewardColors = Dictionary[int, Color]({
+0: Color(0, 0, 0, 0),
+1: Color(0.6392157, 0.42352942, 0.14509805, 0.23921569),
+2: Color(0.23701146, 0.6576899, 0.5758121, 0.3254902),
+3: Color(0.69229025, 0.6484686, 0, 0.6784314)
+})
+
+[node name="BG" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("3_xdw43")
+stretch_mode = 4
+
+[node name="Button" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 2
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.6392157, 0.42352942, 0.14509805, 0)

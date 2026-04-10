@@ -1,0 +1,116 @@
+[gd_scene load_steps=14 format=3 uid="uid://bndq1bl47gajl"]
+
+[ext_resource type="Texture2D" uid="uid://ci3ugmvv6rhg4" path="res://assets/BossIcons/Uncut_dragonstone.png" id="1_4ugd4"]
+[ext_resource type="Script" uid="uid://jt2vf2ln7yqq" path="res://CombatTask.cs" id="1_q3rtg"]
+[ext_resource type="Texture2D" uid="uid://00vpnug7f04n" path="res://assets/UIIcons/Combat_Achievements_-_easy_tier_icon.png" id="2_7muyk"]
+[ext_resource type="Texture2D" uid="uid://ciysm28w0q1hn" path="res://assets/UIIcons/Combat_Achievements_-_medium_tier_icon.png" id="3_dhev7"]
+[ext_resource type="Texture2D" uid="uid://buv4u0350oil3" path="res://assets/UIIcons/Combat_Achievements_-_hard_tier_icon.png" id="4_odcq4"]
+[ext_resource type="Texture2D" uid="uid://bpjr55tfe2gi" path="res://assets/UIIcons/Combat_Achievements_-_elite_tier_icon.png" id="5_yjha6"]
+[ext_resource type="Texture2D" uid="uid://dqrywix32a20y" path="res://assets/UIIcons/Combat_Achievements_-_master_tier_icon.png" id="6_ywfr3"]
+[ext_resource type="Theme" uid="uid://lw3fyxfqhwa6" path="res://Styles/ToggleButton.tres" id="8_ywfr3"]
+[ext_resource type="StyleBox" uid="uid://vcwhnfsoqcin" path="res://Styles/DefaultButton.tres" id="9_dtreb"]
+[ext_resource type="StyleBox" uid="uid://4gq120rk218w" path="res://Styles/PressedStateButton.tres" id="10_eucew"]
+[ext_resource type="StyleBox" uid="uid://n3ba6s3baabj" path="res://Styles/HoverButton.tres" id="11_3vfoq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1d83p"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.886275, 0.858824, 0.784314, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.51, 0.49368, 0.4488, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_7muyk"]
+font_color = Color(0, 0, 0, 1)
+
+[node name="ItemEntry" type="Control" node_paths=PackedStringArray("icon", "TaskName", "button")]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_q3rtg")
+icon = NodePath("HBoxContainer/Icon/MarginContainer/TextureRect")
+TaskName = NodePath("HBoxContainer/Name/Label")
+button = NodePath("Button")
+TierIcons = Dictionary[int, Texture2D]({
+0: ExtResource("2_7muyk"),
+1: ExtResource("3_dhev7"),
+2: ExtResource("4_odcq4"),
+3: ExtResource("5_yjha6"),
+4: ExtResource("6_ywfr3")
+})
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Icon" type="Panel" parent="HBoxContainer"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1d83p")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/Icon"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 2
+theme_override_constants/margin_bottom = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Icon/MarginContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_4ugd4")
+stretch_mode = 4
+
+[node name="Name" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1d83p")
+
+[node name="Label" type="Label" parent="HBoxContainer/Name"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Name"
+label_settings = SubResource("LabelSettings_7muyk")
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("8_ywfr3")
+theme_override_styles/normal = ExtResource("9_dtreb")
+theme_override_styles/pressed = ExtResource("10_eucew")
+theme_override_styles/hover = ExtResource("11_3vfoq")
+toggle_mode = true

@@ -1,0 +1,1493 @@
+[gd_scene load_steps=243 format=3 uid="uid://11epao7oc83w"]
+
+[ext_resource type="PackedScene" uid="uid://dck7csxc1c367" path="res://BossButton.tscn" id="1_glv2v"]
+[ext_resource type="Script" uid="uid://qtlhh0277p0u" path="res://GameManger.cs" id="1_marsu"]
+[ext_resource type="PackedScene" uid="uid://dxc0od1xo56jy" path="res://MenuBG.tscn" id="1_yf3a2"]
+[ext_resource type="Texture2D" uid="uid://duhb7ur411qs7" path="res://assets/BossIcons/Beef.png" id="2_fos0i"]
+[ext_resource type="StyleBox" uid="uid://bll82qiwl1xg1" path="res://Styles/SelectedTabStyle.tres" id="2_fykug"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="3_3dxm6"]
+[ext_resource type="StyleBox" uid="uid://bpke7grjjsyt8" path="res://Styles/TabHoveredSytyle.tres" id="3_wrbn1"]
+[ext_resource type="StyleBox" uid="uid://vifkpr2vkasc" path="res://Styles/BaseTabStyle.tres" id="4_cfjnh"]
+[ext_resource type="Texture2D" uid="uid://dtiyaveq8nagb" path="res://assets/BossIcons/Bruma_torch.png" id="4_lgr22"]
+[ext_resource type="Texture2D" uid="uid://ci3ugmvv6rhg4" path="res://assets/BossIcons/Uncut_dragonstone.png" id="5_uy3go"]
+[ext_resource type="Texture2D" uid="uid://dre6udvpkj2u4" path="res://assets/BossIcons/Hill_giant_club.png" id="6_xrxkg"]
+[ext_resource type="Texture2D" uid="uid://bu5k2rhgmfxqd" path="res://assets/BossIcons/Bryophyta's_staff.png" id="7_sqvbp"]
+[ext_resource type="Texture2D" uid="uid://thnuiuvlgavk" path="res://assets/BossIcons/Steel_ring.png" id="8_hri7i"]
+[ext_resource type="Texture2D" uid="uid://d0sg4xcqn73qm" path="res://assets/ItemIcons/brutus/Mooleta.png" id="8_nn00d"]
+[ext_resource type="Texture2D" uid="uid://c7y1cj5k65tj0" path="res://assets/ItemIcons/brutus/Bottomless_milk_bucket_(empty).png" id="9_oy6xi"]
+[ext_resource type="Texture2D" uid="uid://bykk8tgxbn73m" path="res://assets/BossIcons/Cheese.png" id="9_w3rk5"]
+[ext_resource type="Texture2D" uid="uid://d1v7qu8in7qna" path="res://assets/BossIcons/Baby_mole.png" id="9_yf3a2"]
+[ext_resource type="Texture2D" uid="uid://cg1ag7d70ciu7" path="res://assets/BossIcons/Moxi.png" id="10_5mvff"]
+[ext_resource type="Texture2D" uid="uid://yv5c4xnqmsw7" path="res://assets/ItemIcons/brutus/Cow_slippers_(1).png" id="10_a43ws"]
+[ext_resource type="Texture2D" uid="uid://bk01sipsam1aj" path="res://assets/BossIcons/Tiny_tempor.png" id="10_gyych"]
+[ext_resource type="Script" uid="uid://cvvofdn8j1inh" path="res://Scripts/CS/CombatTaskData.cs" id="11_oy6xi"]
+[ext_resource type="Texture2D" uid="uid://cdhkll4hb53fo" path="res://assets/BossIcons/Huberte.png" id="11_oye8v"]
+[ext_resource type="Texture2D" uid="uid://cdgbf43pxrkng" path="res://assets/BossIcons/Hespori_seed_1.png" id="12_40n85"]
+[ext_resource type="Texture2D" uid="uid://wlexmm4jfm6a" path="res://assets/BossIcons/Spade.png" id="12_gdb40"]
+[ext_resource type="Texture2D" uid="uid://h8asol4vl07s" path="res://assets/windertodt/Bruma_torch.png" id="13_dfq0k"]
+[ext_resource type="Texture2D" uid="uid://onmwgokn80o6" path="res://assets/BossIcons/Fedora.png" id="13_gb15f"]
+[ext_resource type="Texture2D" uid="uid://ciif2mlopeh3f" path="res://assets/windertodt/Tome_of_fire_(empty).png" id="14_sef48"]
+[ext_resource type="Texture2D" uid="uid://dpcxtqtn2mrg3" path="res://assets/BossIcons/Ancient_staff.png" id="14_sph85"]
+[ext_resource type="Texture2D" uid="uid://b7jtxx7eo17b2" path="res://assets/BossIcons/Pet_kraken.png" id="15_o7g6l"]
+[ext_resource type="Texture2D" uid="uid://viictccob0ey" path="res://assets/windertodt/Burnt_page.png" id="15_rvpn4"]
+[ext_resource type="Texture2D" uid="uid://bqdbf0bd0gdpm" path="res://assets/windertodt/Pyromancer_hood.png" id="16_2gl7k"]
+[ext_resource type="Texture2D" uid="uid://c8lrff3i6tqxf" path="res://assets/BossIcons/Sraracha.png" id="16_vi5kq"]
+[ext_resource type="Texture2D" uid="uid://co4b8biol2bh1" path="res://assets/BossIcons/Prince_black_dragon.png" id="17_5mkgo"]
+[ext_resource type="Texture2D" uid="uid://dw4m5frtj6dh6" path="res://assets/windertodt/Pyromancer_garb.png" id="17_bf5p3"]
+[ext_resource type="Texture2D" uid="uid://b5ejx6xca2nbs" path="res://assets/BossIcons/Smolcano.png" id="18_3ccbu"]
+[ext_resource type="Texture2D" uid="uid://p1xxonrvts36" path="res://assets/windertodt/Pyromancer_robe.png" id="18_ady3b"]
+[ext_resource type="Texture2D" uid="uid://dvf8phjssjjig" path="res://assets/windertodt/Pyromancer_boots.png" id="19_aoqpd"]
+[ext_resource type="Texture2D" uid="uid://cljkb43arostr" path="res://assets/BossIcons/Pet_smoke_devil.png" id="19_ny7u2"]
+[ext_resource type="Texture2D" uid="uid://dgys5w5n34aj2" path="res://assets/BossIcons/Gull_(pet).png" id="20_8h1yq"]
+[ext_resource type="Texture2D" uid="uid://cnsi8ph650ddv" path="res://assets/windertodt/Warm_gloves.png" id="20_m6lip"]
+[ext_resource type="Texture2D" uid="uid://dft1cgmt8hjiy" path="res://assets/BossIcons/Casket.png" id="20_x3yn0"]
+[ext_resource type="Texture2D" uid="uid://dneoagpqeb3w6" path="res://assets/BossIcons/Twinflame_staff.png" id="21_1w2xm"]
+[ext_resource type="Texture2D" uid="uid://b1r4uhxwblv4v" path="res://assets/windertodt/Phoenix.png" id="21_uy73y"]
+[ext_resource type="Texture2D" uid="uid://dsol01twdvfk5" path="res://assets/BossIcons/Eclipse_moon_helm.png" id="22_gngx1"]
+[ext_resource type="Texture2D" uid="uid://mnc85cw71bnk" path="res://assets/windertodt/Dragon_axe.png" id="22_slndv"]
+[ext_resource type="Texture2D" uid="uid://dpwjq4mksdkrj" path="res://assets/BossIcons/Pet_general_graardor.png" id="23_jt61w"]
+[ext_resource type="Texture2D" uid="uid://b062yjx0v312o" path="res://assets/Tempoross/Spirit_flakes_9.png" id="24_slndv"]
+[ext_resource type="Texture2D" uid="uid://cq4af1pje48ry" path="res://assets/BossIcons/Pet_k'ril_tsutsaroth.png" id="24_v8qla"]
+[ext_resource type="Texture2D" uid="uid://ds2yx0uayo5ce" path="res://assets/BossIcons/Pet_zilyana.png" id="25_y1tbi"]
+[ext_resource type="Texture2D" uid="uid://c8prqv4sm1ql4" path="res://assets/Tempoross/Casket_(Reward_pool).png" id="26_8dw04"]
+[ext_resource type="Texture2D" uid="uid://b21u53rf1s2p7" path="res://assets/BossIcons/Nexling.png" id="26_c2s76"]
+[ext_resource type="Texture2D" uid="uid://hjk57781nvon" path="res://assets/Tempoross/Soaked_page.png" id="27_tjmm3"]
+[ext_resource type="Texture2D" uid="uid://c2e6wp5u8gkun" path="res://assets/Tempoross/Fish_barrel.png" id="28_deygs"]
+[ext_resource type="Texture2D" uid="uid://dmqegbjfy6agt" path="res://assets/Tempoross/Tackle_box.png" id="29_6ievk"]
+[ext_resource type="Texture2D" uid="uid://n35phnt3dv35" path="res://assets/BossIcons/Pet_kree'arra.png" id="30_fykug"]
+[ext_resource type="Texture2D" uid="uid://cg73aw2qkofu1" path="res://assets/Tempoross/Big_harpoonfish.png" id="30_rg2x5"]
+[ext_resource type="Texture2D" uid="uid://gkgrugcok43" path="res://assets/Tempoross/Tome_of_water_(empty).png" id="31_5cpvc"]
+[ext_resource type="Texture2D" uid="uid://csm682ve551e2" path="res://assets/Tempoross/Dragon_harpoon.png" id="32_cxcit"]
+[ext_resource type="Texture2D" uid="uid://d1ryytmhswrpd" path="res://assets/BossIcons/Scorpia's_offspring.png" id="32_wrbn1"]
+[ext_resource type="Texture2D" uid="uid://b31gq15gsoqfd" path="res://assets/Tempoross/Tiny_tempor.png" id="33_b1va2"]
+[ext_resource type="Texture2D" uid="uid://dkvcmtj4cfmm7" path="res://assets/BossIcons/Pet_chaos_elemental.png" id="33_cfjnh"]
+[ext_resource type="Texture2D" uid="uid://bp0kucbc34r6b" path="res://assets/BossIcons/Vet'ion_jr..png" id="34_mplfx"]
+[ext_resource type="Texture2D" uid="uid://d6dmh6rrtbgp" path="res://assets/BossIcons/Venenatis_spiderling.png" id="35_gyych"]
+[ext_resource type="Texture2D" uid="uid://dp1mpdqrbdwmh" path="res://assets/BossIcons/Callisto_cub.png" id="36_xncey"]
+[ext_resource type="Texture2D" uid="uid://cumwdym4axfm0" path="res://assets/Mole/Mole_skin.png" id="37_deygs"]
+[ext_resource type="Texture2D" uid="uid://cx1rqekb18w8v" path="res://assets/BossIcons/Pet_dagannoth_supreme.png" id="37_skfvt"]
+[ext_resource type="Texture2D" uid="uid://bypoh136h2la6" path="res://assets/Mole/Mole_claw.png" id="38_6ievk"]
+[ext_resource type="Texture2D" uid="uid://jq7kxdu3wgvr" path="res://assets/BossIcons/Noon.png" id="38_nn00d"]
+[ext_resource type="Texture2D" uid="uid://7wcmrl41hknv" path="res://assets/BossIcons/Skotos.png" id="39_oy6xi"]
+[ext_resource type="Texture2D" uid="uid://fj06uccl08op" path="res://assets/Mole/Baby_mole.png" id="39_rg2x5"]
+[ext_resource type="Texture2D" uid="uid://bftilli4oijaq" path="res://assets/BossIcons/Tzrek-jad.png" id="40_a43ws"]
+[ext_resource type="Texture2D" uid="uid://b8ss8kxplvf5d" path="res://assets/BossIcons/Crystalline_Hunllef_icon.png" id="41_aoymy"]
+[ext_resource type="Texture2D" uid="uid://y6qyasfmkhwr" path="res://assets/Scurrius/Scurrius'_spine.png" id="42_rg2x5"]
+[ext_resource type="Texture2D" uid="uid://jk8wq4q60ibf" path="res://assets/BossIcons/Abyssal_orphan.png" id="42_ytdkf"]
+[ext_resource type="Texture2D" uid="uid://et2yuvvvm1i1" path="res://assets/BossIcons/Hellpuppy.png" id="43_0a21m"]
+[ext_resource type="Texture2D" uid="uid://g5380yq2k5a6" path="res://assets/Scurrius/Scurry.png" id="43_5cpvc"]
+[ext_resource type="Texture2D" uid="uid://b3a6blxs7ptkr" path="res://assets/BossIcons/Nid.png" id="44_wnkxs"]
+[ext_resource type="Texture2D" uid="uid://dugdixj1l1kdv" path="res://assets/BossIcons/Ikkle_hydra_(serpentine).png" id="45_8qby0"]
+[ext_resource type="Texture2D" uid="uid://brt70ssekvsu" path="res://assets/Barrows/Ahrim's_hood.png" id="45_vybqf"]
+[ext_resource type="Texture2D" uid="uid://cr32swr7fws5s" path="res://assets/BossIcons/Kalphite_princess.png" id="46_lo0ny"]
+[ext_resource type="Texture2D" uid="uid://bkokhuyaytf01" path="res://assets/Barrows/Ahrim's_robetop.png" id="46_marsu"]
+[ext_resource type="Texture2D" uid="uid://b3kay6axdb2sc" path="res://assets/Barrows/Ahrim's_robeskirt.png" id="47_imbc2"]
+[ext_resource type="Texture2D" uid="uid://bcf2x8q87ho1v" path="res://assets/BossIcons/Pet_snakeling.png" id="47_mitij"]
+[ext_resource type="Texture2D" uid="uid://btbmngs0pg16u" path="res://assets/Barrows/Ahrim's_staff.png" id="48_6xmvy"]
+[ext_resource type="Texture2D" uid="uid://cq7f4a235hf3m" path="res://assets/BossIcons/Pet_dark_core.png" id="48_nmx32"]
+[ext_resource type="Texture2D" uid="uid://cni2vn8k3tstd" path="res://assets/BossIcons/Vorki.png" id="49_d646h"]
+[ext_resource type="Texture2D" uid="uid://cxxxrjgp0frng" path="res://assets/Barrows/Dharok's_helm.png" id="49_xkfyu"]
+[ext_resource type="Texture2D" uid="uid://byj6voufn7woa" path="res://assets/BossIcons/Muphin_(shielded).png" id="50_5y3io"]
+[ext_resource type="Texture2D" uid="uid://cgepdkqixhkjr" path="res://assets/Barrows/Dharok's_platebody.png" id="50_ep5lf"]
+[ext_resource type="Texture2D" uid="uid://bvr31qksksvuh" path="res://assets/BossIcons/Baron.png" id="51_1nwvn"]
+[ext_resource type="Texture2D" uid="uid://dlmoh3a762afi" path="res://assets/Barrows/Dharok's_platelegs.png" id="51_sh8xt"]
+[ext_resource type="Texture2D" uid="uid://3kv0ctv1156n" path="res://assets/BossIcons/Wisp.png" id="52_dfq0k"]
+[ext_resource type="Texture2D" uid="uid://dh2eu8hntpu5x" path="res://assets/Barrows/Dharok's_greataxe.png" id="52_h7qxs"]
+[ext_resource type="Texture2D" uid="uid://cs1drq23d07w8" path="res://assets/BossIcons/Lil'viathan.png" id="53_sef48"]
+[ext_resource type="Texture2D" uid="uid://68nbqdiq1okc" path="res://assets/Barrows/Guthan's_helm.png" id="53_vq823"]
+[ext_resource type="Texture2D" uid="uid://q3cuh4gwndt2" path="res://assets/Barrows/Guthan's_platebody.png" id="54_eho1g"]
+[ext_resource type="Texture2D" uid="uid://81i6p7porug3" path="res://assets/BossIcons/Butch.png" id="54_rvpn4"]
+[ext_resource type="Texture2D" uid="uid://b7ikxypmhqncd" path="res://assets/BossIcons/Tumeken's_guardian.png" id="55_2gl7k"]
+[ext_resource type="Texture2D" uid="uid://jjw1k6s0x2wc" path="res://assets/Barrows/Guthan's_chainskirt.png" id="55_gi3ub"]
+[ext_resource type="Texture2D" uid="uid://b7rx1u1ecr587" path="res://assets/BossIcons/Olmlet.png" id="56_bf5p3"]
+[ext_resource type="Texture2D" uid="uid://d12lwojlos0mp" path="res://assets/Barrows/Guthan's_warspear.png" id="56_evvf3"]
+[ext_resource type="Texture2D" uid="uid://0nhidn7iufyc" path="res://assets/BossIcons/Little_nightmare.png" id="57_ady3b"]
+[ext_resource type="Texture2D" uid="uid://bec6k7r42vqmy" path="res://assets/Barrows/Karil's_coif.png" id="57_xk7tw"]
+[ext_resource type="Texture2D" uid="uid://bulgj2aspuj6i" path="res://assets/BossIcons/Yami.png" id="58_aoqpd"]
+[ext_resource type="Texture2D" uid="uid://ddvnu2y3c5ubi" path="res://assets/Barrows/Karil's_leathertop.png" id="58_qyhqv"]
+[ext_resource type="Texture2D" uid="uid://ck0yrkkslohpn" path="res://assets/Barrows/Karil's_leatherskirt.png" id="59_jdtyp"]
+[ext_resource type="Texture2D" uid="uid://waol2ox3jpf1" path="res://assets/BossIcons/Dom.png" id="59_m6lip"]
+[ext_resource type="Texture2D" uid="uid://c3n1lqw12wi8g" path="res://assets/Barrows/Karil's_crossbow.png" id="60_owb1o"]
+[ext_resource type="Texture2D" uid="uid://2ehucehfubgx" path="res://assets/BossIcons/Lil'_zik.png" id="60_uy73y"]
+[ext_resource type="Texture2D" uid="uid://b2bfm4ewxpvt2" path="res://assets/Barrows/Bolt_rack_5.png" id="61_2l42k"]
+[ext_resource type="Texture2D" uid="uid://cyp6dbmu2vfj1" path="res://assets/BossIcons/Tzrek-zuk.png" id="61_slndv"]
+[ext_resource type="Texture2D" uid="uid://bh0k1tr3hcveo" path="res://assets/BossIcons/Smol_heredit.png" id="62_8dw04"]
+[ext_resource type="Texture2D" uid="uid://556uu5h8v564" path="res://assets/Barrows/Torag's_helm.png" id="62_s1eck"]
+[ext_resource type="Script" uid="uid://ckrxojmphdgde" path="res://BossDisplay.cs" id="62_uy3go"]
+[ext_resource type="Texture2D" uid="uid://d23ak66shkgan" path="res://assets/Barrows/Torag's_platebody.png" id="63_rngq8"]
+[ext_resource type="Texture2D" uid="uid://b0ib8iojx280f" path="res://assets/Barrows/Torag's_platelegs.png" id="64_k08b2"]
+[ext_resource type="Texture2D" uid="uid://dg7ceg8vvhy6b" path="res://assets/Barrows/Verac's_helm.png" id="65_qwha1"]
+[ext_resource type="Texture2D" uid="uid://jbqmkat0kkcb" path="res://assets/Barrows/Verac's_brassard.png" id="66_7luwo"]
+[ext_resource type="Texture2D" uid="uid://2mvijlllg0a7" path="res://assets/Barrows/Verac's_plateskirt.png" id="67_nsoiq"]
+[ext_resource type="PackedScene" uid="uid://satj2s0icgf" path="res://ItemEntry.tscn" id="67_wrbn1"]
+[ext_resource type="PackedScene" uid="uid://bndq1bl47gajl" path="res://CombatTask.tscn" id="68_cfjnh"]
+[ext_resource type="Texture2D" uid="uid://dqy6r77mxyg25" path="res://assets/Barrows/Verac's_flail.png" id="68_mlps3"]
+[ext_resource type="Texture2D" uid="uid://cuywbq21hd66i" path="res://assets/Barrows/Torag's_hammers.png" id="69_0tmpl"]
+[ext_resource type="Script" uid="uid://ct5cy7bltnkf6" path="res://ResizingContainer.cs" id="69_mplfx"]
+[ext_resource type="Texture2D" uid="uid://gaetbip8cpp7" path="res://assets/UIIcons/Multicombat.png" id="74_a43ws"]
+[ext_resource type="Theme" uid="uid://lw3fyxfqhwa6" path="res://Styles/ToggleButton.tres" id="74_aoymy"]
+[ext_resource type="Texture2D" uid="uid://dr4yg7s7a8dbc" path="res://assets/UIIcons/A_small_key.png" id="76_ytdkf"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_marsu"]
+content_margin_left = 4.0
+content_margin_top = 0.0
+content_margin_right = 4.0
+content_margin_bottom = 0.0
+color = Color(0.5, 0.5, 0.5, 1)
+grow_end = -300.0
+thickness = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_imbc2"]
+font_size = 19
+
+[sub_resource type="Resource" id="Resource_mplfx"]
+script = ExtResource("3_3dxm6")
+Name = "Mooleta"
+Icon = ExtResource("8_nn00d")
+DropRate = 30.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_aoymy"]
+script = ExtResource("3_3dxm6")
+Name = "Bottomless milk bucket"
+Icon = ExtResource("9_oy6xi")
+DropRate = 37.5
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_ytdkf"]
+script = ExtResource("3_3dxm6")
+Name = "cow slippers"
+Icon = ExtResource("10_a43ws")
+DropRate = 150.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_cfjnh"]
+script = ExtResource("3_3dxm6")
+Name = "Beef"
+Icon = ExtResource("2_fos0i")
+DropRate = 1000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_a43ws"]
+script = ExtResource("11_oy6xi")
+Name = "Brutus Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0a21m"]
+script = ExtResource("11_oy6xi")
+Name = "Brutus Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_wnkxs"]
+script = ExtResource("11_oy6xi")
+Name = "Beef vs Beef"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_8qby0"]
+script = ExtResource("11_oy6xi")
+Name = "Smarter than a Cow"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_lo0ny"]
+script = ExtResource("11_oy6xi")
+Name = "Brutus Speed-Trialist"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_8dw04"]
+script = ExtResource("3_3dxm6")
+Name = "Bruma torch"
+Icon = ExtResource("13_dfq0k")
+DropRate = 150.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_tjmm3"]
+script = ExtResource("3_3dxm6")
+Name = "Tome of fire"
+Icon = ExtResource("14_sef48")
+DropRate = 1000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_deygs"]
+script = ExtResource("3_3dxm6")
+Name = "Bunt page"
+Icon = ExtResource("15_rvpn4")
+DropRate = 45.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_6ievk"]
+script = ExtResource("3_3dxm6")
+Name = "Pyromancer hood"
+Icon = ExtResource("16_2gl7k")
+DropRate = 150.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_rg2x5"]
+script = ExtResource("3_3dxm6")
+Name = "Pyromancer garb"
+Icon = ExtResource("17_bf5p3")
+DropRate = 150.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_5cpvc"]
+script = ExtResource("3_3dxm6")
+Name = "Pyromancer robe"
+Icon = ExtResource("18_ady3b")
+DropRate = 150.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_cxcit"]
+script = ExtResource("3_3dxm6")
+Name = "Pyromancer boots"
+Icon = ExtResource("19_aoqpd")
+DropRate = 150.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_b1va2"]
+script = ExtResource("3_3dxm6")
+Name = "Warm gloves"
+Icon = ExtResource("20_m6lip")
+DropRate = 150.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_8gn08"]
+script = ExtResource("3_3dxm6")
+Name = "Phoenix"
+Icon = ExtResource("21_uy73y")
+DropRate = 5000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_llcqu"]
+script = ExtResource("3_3dxm6")
+Name = "Dragon axe"
+Icon = ExtResource("22_slndv")
+DropRate = 10000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_dfq0k"]
+script = ExtResource("11_oy6xi")
+Name = "Handyman"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_sef48"]
+script = ExtResource("11_oy6xi")
+Name = "Wintertodt Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_rvpn4"]
+script = ExtResource("11_oy6xi")
+Name = "Mummy!"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_2gl7k"]
+script = ExtResource("11_oy6xi")
+Name = "Cosy"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_bf5p3"]
+script = ExtResource("11_oy6xi")
+Name = "Wintertodt Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ady3b"]
+script = ExtResource("11_oy6xi")
+Name = "Leaving No One Behind"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_aoqpd"]
+script = ExtResource("11_oy6xi")
+Name = "Can We Fix It?"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_m6lip"]
+script = ExtResource("11_oy6xi")
+Name = "Why Fletch?"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_gyych"]
+script = ExtResource("3_3dxm6")
+Name = "Spirit flakes"
+Icon = ExtResource("24_slndv")
+DropRate = 4.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_al55t"]
+script = ExtResource("3_3dxm6")
+Name = "Casket"
+Icon = ExtResource("26_8dw04")
+DropRate = 20.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_hln0y"]
+script = ExtResource("3_3dxm6")
+Name = "Soaked page"
+Icon = ExtResource("27_tjmm3")
+DropRate = 53.69
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_6nglk"]
+script = ExtResource("3_3dxm6")
+Name = "Fish barrel"
+Icon = ExtResource("28_deygs")
+DropRate = 400.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_dsf7v"]
+script = ExtResource("3_3dxm6")
+Name = "Tackle box"
+Icon = ExtResource("29_6ievk")
+DropRate = 400.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_xbxht"]
+script = ExtResource("3_3dxm6")
+Name = "Big harpoonfish"
+Icon = ExtResource("30_rg2x5")
+DropRate = 1600.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_cptku"]
+script = ExtResource("3_3dxm6")
+Name = "Tome of water"
+Icon = ExtResource("31_5cpvc")
+DropRate = 1600.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_67x5q"]
+script = ExtResource("3_3dxm6")
+Name = "Dragon harpoon"
+Icon = ExtResource("32_cxcit")
+DropRate = 8000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_yaiuy"]
+script = ExtResource("3_3dxm6")
+Name = "Tiny tempor"
+Icon = ExtResource("33_b1va2")
+DropRate = 8000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_ucq2w"]
+script = ExtResource("11_oy6xi")
+Name = "Calm Before the Storm"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_i4gpc"]
+script = ExtResource("11_oy6xi")
+Name = "Master of Buckets"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_md2r7"]
+script = ExtResource("11_oy6xi")
+Name = "Tempoross Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_slndv"]
+script = ExtResource("11_oy6xi")
+Name = "Fire in the Hole!"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_gbxmp"]
+script = ExtResource("11_oy6xi")
+Name = "The Lone Angler"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_a7p2d"]
+script = ExtResource("11_oy6xi")
+Name = "Tempoross Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_fbvi6"]
+script = ExtResource("11_oy6xi")
+Name = "Dress Like You Mean It"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_h0r08"]
+script = ExtResource("11_oy6xi")
+Name = "Why Cook?"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_uecmj"]
+script = ExtResource("3_3dxm6")
+Name = "Hill giant club"
+Icon = ExtResource("6_xrxkg")
+DropRate = 118.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_rkgid"]
+script = ExtResource("11_oy6xi")
+Name = "Obor Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_y5qkn"]
+script = ExtResource("11_oy6xi")
+Name = "Sleeping Giant"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_08030"]
+script = ExtResource("11_oy6xi")
+Name = "Fighting as Intended"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_vybqf"]
+script = ExtResource("11_oy6xi")
+Name = "Back to the Wall"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_marsu"]
+script = ExtResource("11_oy6xi")
+Name = "Obor Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_imbc2"]
+script = ExtResource("11_oy6xi")
+Name = "Squashing the Giant"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_6xmvy"]
+script = ExtResource("3_3dxm6")
+Name = "Bryophyta's essence"
+DropRate = 118.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_xkfyu"]
+script = ExtResource("11_oy6xi")
+Name = "Bryophyta Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ep5lf"]
+script = ExtResource("11_oy6xi")
+Name = "Preparation Is Key"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_sh8xt"]
+script = ExtResource("11_oy6xi")
+Name = "Fighting as Intended II"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_h7qxs"]
+script = ExtResource("11_oy6xi")
+Name = "A Slow Death"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_vq823"]
+script = ExtResource("11_oy6xi")
+Name = "Protection from Moss"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_eho1g"]
+script = ExtResource("11_oy6xi")
+Name = "Bryophyta Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_gi3ub"]
+script = ExtResource("11_oy6xi")
+Name = "Quick Cutter"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_evvf3"]
+script = ExtResource("3_3dxm6")
+Name = "Mole skin"
+Icon = ExtResource("37_deygs")
+DropRate = 1.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_xk7tw"]
+script = ExtResource("3_3dxm6")
+Name = "Mole claw"
+Icon = ExtResource("38_6ievk")
+DropRate = 1.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_qyhqv"]
+script = ExtResource("3_3dxm6")
+Name = "Baby mole"
+Icon = ExtResource("39_rg2x5")
+DropRate = 3000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_jdtyp"]
+script = ExtResource("11_oy6xi")
+Name = "Giant Mole Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_owb1o"]
+script = ExtResource("11_oy6xi")
+Name = "Avoiding Those Little Arms"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_2l42k"]
+script = ExtResource("11_oy6xi")
+Name = "Giant Mole Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_s1eck"]
+script = ExtResource("11_oy6xi")
+Name = "Why Are You Running?"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_rngq8"]
+script = ExtResource("11_oy6xi")
+Name = "Whack-a-Mole"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_k08b2"]
+script = ExtResource("11_oy6xi")
+Name = "Hard Hitter"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_qwha1"]
+script = ExtResource("3_3dxm6")
+Name = "Steel ring"
+Icon = ExtResource("8_hri7i")
+DropRate = 43.67
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_7luwo"]
+script = ExtResource("11_oy6xi")
+Name = "Deranged Archaeologist Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_nsoiq"]
+script = ExtResource("11_oy6xi")
+Name = "Deranged Archaeologist Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_mlps3"]
+script = ExtResource("11_oy6xi")
+Name = "Mage of the Swamp"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0tmpl"]
+script = ExtResource("11_oy6xi")
+Name = "I'd Rather Be Illiterate"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_mixfv"]
+script = ExtResource("3_3dxm6")
+Name = "Scurrius' spine"
+Icon = ExtResource("42_rg2x5")
+DropRate = 33.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_8hdu8"]
+script = ExtResource("3_3dxm6")
+Name = "Scurry"
+Icon = ExtResource("43_5cpvc")
+DropRate = 3000.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_s0vbp"]
+script = ExtResource("11_oy6xi")
+Name = "Scurrius Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ergdg"]
+script = ExtResource("11_oy6xi")
+Name = "Sit Rat"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_xnlf2"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Scurrius"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3may0"]
+script = ExtResource("11_oy6xi")
+Name = "Scurrius Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_obdul"]
+script = ExtResource("11_oy6xi")
+Name = "Efficient Pest Control"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_aon1w"]
+script = ExtResource("3_3dxm6")
+Name = "Ahrim's hood"
+Icon = ExtResource("45_vybqf")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_qeds0"]
+script = ExtResource("3_3dxm6")
+Name = "Ahrim's robetop"
+Icon = ExtResource("46_marsu")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_alj7c"]
+script = ExtResource("3_3dxm6")
+Name = "Ahrim's robeskirt"
+Icon = ExtResource("47_imbc2")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_t7kw1"]
+script = ExtResource("3_3dxm6")
+Name = "Ahrim's staff"
+Icon = ExtResource("48_6xmvy")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_elw4l"]
+script = ExtResource("3_3dxm6")
+Name = "Dharok's helm"
+Icon = ExtResource("49_xkfyu")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_pxy3g"]
+script = ExtResource("3_3dxm6")
+Name = "Dharok's platebody"
+Icon = ExtResource("50_ep5lf")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_biiag"]
+script = ExtResource("3_3dxm6")
+Name = "Dharok's platelegs"
+Icon = ExtResource("51_sh8xt")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_05tku"]
+script = ExtResource("3_3dxm6")
+Name = "Dharok's greataxe"
+Icon = ExtResource("52_h7qxs")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_fkiyk"]
+script = ExtResource("3_3dxm6")
+Name = "Guthan's helm"
+Icon = ExtResource("53_vq823")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_cwp32"]
+script = ExtResource("3_3dxm6")
+Name = "Guthan's platebody"
+Icon = ExtResource("54_eho1g")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_6ibml"]
+script = ExtResource("3_3dxm6")
+Name = "Guthan's chainskirt"
+Icon = ExtResource("55_gi3ub")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_tldl8"]
+script = ExtResource("3_3dxm6")
+Name = "Guthan's warspear"
+Icon = ExtResource("56_evvf3")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_xnuy3"]
+script = ExtResource("3_3dxm6")
+Name = "Karil's coif"
+Icon = ExtResource("57_xk7tw")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_c0c5d"]
+script = ExtResource("3_3dxm6")
+Name = "Karil's leathertop"
+Icon = ExtResource("58_qyhqv")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_hoo0a"]
+script = ExtResource("3_3dxm6")
+Name = "Karil's leatherskirt"
+Icon = ExtResource("59_jdtyp")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_iiua1"]
+script = ExtResource("3_3dxm6")
+Name = "Karil's crossbow"
+Icon = ExtResource("60_owb1o")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_6qke2"]
+script = ExtResource("3_3dxm6")
+Name = "Bolt rack"
+Icon = ExtResource("61_2l42k")
+DropRate = 8096.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_8um1n"]
+script = ExtResource("3_3dxm6")
+Name = "Torag's helm"
+Icon = ExtResource("62_s1eck")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_myh4s"]
+script = ExtResource("3_3dxm6")
+Name = "Torag's platebody"
+Icon = ExtResource("63_rngq8")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_5qs2s"]
+script = ExtResource("3_3dxm6")
+Name = "Torag's platelegs"
+Icon = ExtResource("64_k08b2")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_s2bl2"]
+script = ExtResource("3_3dxm6")
+Name = "Verac's helm"
+Icon = ExtResource("65_qwha1")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_r8p3m"]
+script = ExtResource("3_3dxm6")
+Name = "Verac's brassard"
+Icon = ExtResource("66_7luwo")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_wwk8v"]
+script = ExtResource("3_3dxm6")
+Name = "Verac's plateskirt"
+Icon = ExtResource("67_nsoiq")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_ncbpu"]
+script = ExtResource("3_3dxm6")
+Name = "Verac's flail"
+Icon = ExtResource("68_mlps3")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_xnps6"]
+script = ExtResource("3_3dxm6")
+Name = "Torag's hammers"
+Icon = ExtResource("69_0tmpl")
+DropRate = 2448.0
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
+
+[sub_resource type="Resource" id="Resource_a70tg"]
+script = ExtResource("11_oy6xi")
+Name = "Defence? What Defence?"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_uf2n2"]
+script = ExtResource("11_oy6xi")
+Name = "Barrows Novice"
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_xurl6"]
+script = ExtResource("11_oy6xi")
+Name = "Pray for Success"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_hjwua"]
+script = ExtResource("11_oy6xi")
+Name = "Barrows Champion"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ush3o"]
+script = ExtResource("11_oy6xi")
+Name = "Can't Touch Me"
+Tier = 1
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_j3xfc"]
+script = ExtResource("11_oy6xi")
+Name = "Just Like That"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_livak"]
+script = ExtResource("11_oy6xi")
+Name = "Faithless Crypt Run"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_marsu"]
+
+[node name="Control" type="Control" node_paths=PackedStringArray("bossDisplay", "SaveButton", "LoadButton")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_marsu")
+bossDisplay = NodePath("TabContainer/Bosses/Details")
+SaveButton = NodePath("SAVE")
+LoadButton = NodePath("LOAD")
+
+[node name="GridBG" parent="." instance=ExtResource("1_yf3a2")]
+visible = false
+layout_mode = 1
+
+[node name="TabContainer" type="TabContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = -17.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_hovered_color = Color(1, 1, 1, 1)
+theme_override_colors/font_unselected_color = Color(0.74902, 0.447059, 0.0901961, 1)
+theme_override_colors/font_disabled_color = Color(0.187176, 0.187176, 0.187176, 1)
+theme_override_constants/side_margin = 10
+theme_override_constants/outline_size = 1
+theme_override_styles/tab_unselected = ExtResource("4_cfjnh")
+theme_override_styles/tab_hovered = ExtResource("3_wrbn1")
+theme_override_styles/tab_selected = ExtResource("2_fykug")
+current_tab = 1
+
+[node name="Bosses" type="HBoxContainer" parent="TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="PanelContainer" type="PanelContainer" parent="TabContainer/Bosses"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.16
+
+[node name="GridBG" parent="TabContainer/Bosses/PanelContainer" instance=ExtResource("1_yf3a2")]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Bosses/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Bosses/PanelContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HSeparator2" type="HSeparator" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_marsu")
+
+[node name="CreditCount" type="Label" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Credits : 0"
+label_settings = SubResource("LabelSettings_imbc2")
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 13
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 5
+columns = 10
+
+[node name="Brutus" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "Brutus"
+BossIcon = ExtResource("2_fos0i")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_mplfx"), SubResource("Resource_aoymy"), SubResource("Resource_ytdkf"), SubResource("Resource_cfjnh")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a43ws"), SubResource("Resource_0a21m"), SubResource("Resource_wnkxs"), SubResource("Resource_8qby0"), SubResource("Resource_lo0ny")])
+
+[node name="Wintertodd" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Wintertodd"
+BossIcon = ExtResource("4_lgr22")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_8dw04"), SubResource("Resource_tjmm3"), SubResource("Resource_deygs"), SubResource("Resource_6ievk"), SubResource("Resource_rg2x5"), SubResource("Resource_5cpvc"), SubResource("Resource_cxcit"), SubResource("Resource_b1va2"), SubResource("Resource_8gn08"), SubResource("Resource_llcqu")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_dfq0k"), SubResource("Resource_sef48"), SubResource("Resource_rvpn4"), SubResource("Resource_2gl7k"), SubResource("Resource_bf5p3"), SubResource("Resource_ady3b"), SubResource("Resource_aoqpd"), SubResource("Resource_m6lip")])
+
+[node name="GemstoneCrab" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Gemstone Crab"
+BossIcon = ExtResource("5_uy3go")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_gyych")])
+
+[node name="Tempoross" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Tempoross"
+BossIcon = ExtResource("10_gyych")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_gyych"), SubResource("Resource_al55t"), SubResource("Resource_hln0y"), SubResource("Resource_6nglk"), SubResource("Resource_dsf7v"), SubResource("Resource_xbxht"), SubResource("Resource_cptku"), SubResource("Resource_67x5q"), SubResource("Resource_yaiuy")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_ucq2w"), SubResource("Resource_i4gpc"), SubResource("Resource_md2r7"), SubResource("Resource_slndv"), SubResource("Resource_gbxmp"), SubResource("Resource_a7p2d"), SubResource("Resource_fbvi6"), SubResource("Resource_h0r08")])
+
+[node name="Obor" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Obor"
+BossIcon = ExtResource("6_xrxkg")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_uecmj")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_rkgid"), SubResource("Resource_y5qkn"), SubResource("Resource_08030"), SubResource("Resource_vybqf"), SubResource("Resource_marsu"), SubResource("Resource_imbc2")])
+Unlocked = true
+
+[node name="Bryophyta" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Bryophyta"
+BossIcon = ExtResource("7_sqvbp")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_6xmvy")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_xkfyu"), SubResource("Resource_ep5lf"), SubResource("Resource_sh8xt"), SubResource("Resource_h7qxs"), SubResource("Resource_vq823"), SubResource("Resource_eho1g"), SubResource("Resource_gi3ub")])
+
+[node name="GiantMole" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Giant Mole"
+BossIcon = ExtResource("9_yf3a2")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_evvf3"), SubResource("Resource_xk7tw"), SubResource("Resource_qyhqv")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_jdtyp"), SubResource("Resource_owb1o"), SubResource("Resource_2l42k"), SubResource("Resource_s1eck"), SubResource("Resource_rngq8"), SubResource("Resource_k08b2")])
+
+[node name="Deranged archaeologist" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Deranged archaeologist"
+BossIcon = ExtResource("8_hri7i")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_qwha1")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_7luwo"), SubResource("Resource_nsoiq"), SubResource("Resource_mlps3"), SubResource("Resource_0tmpl")])
+
+[node name="Scurrius" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Scurrius"
+BossIcon = ExtResource("9_w3rk5")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_mixfv"), SubResource("Resource_8hdu8")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_s0vbp"), SubResource("Resource_ergdg"), SubResource("Resource_xnlf2"), SubResource("Resource_3may0"), SubResource("Resource_obdul")])
+Unlocked = true
+
+[node name="Barrows" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Barrows"
+BossIcon = ExtResource("12_gdb40")
+Drops = Array[ExtResource("3_3dxm6")]([SubResource("Resource_aon1w"), SubResource("Resource_qeds0"), SubResource("Resource_alj7c"), SubResource("Resource_t7kw1"), SubResource("Resource_elw4l"), SubResource("Resource_pxy3g"), SubResource("Resource_biiag"), SubResource("Resource_05tku"), SubResource("Resource_fkiyk"), SubResource("Resource_cwp32"), SubResource("Resource_6ibml"), SubResource("Resource_tldl8"), SubResource("Resource_xnuy3"), SubResource("Resource_c0c5d"), SubResource("Resource_hoo0a"), SubResource("Resource_iiua1"), SubResource("Resource_6qke2"), SubResource("Resource_8um1n"), SubResource("Resource_myh4s"), SubResource("Resource_5qs2s"), SubResource("Resource_s2bl2"), SubResource("Resource_r8p3m"), SubResource("Resource_wwk8v"), SubResource("Resource_ncbpu"), SubResource("Resource_xnps6")])
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a70tg"), SubResource("Resource_uf2n2"), SubResource("Resource_xurl6"), SubResource("Resource_hjwua"), SubResource("Resource_ush3o"), SubResource("Resource_j3xfc"), SubResource("Resource_livak")])
+
+[node name="Amoxliatl" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Amoxliatl"
+BossIcon = ExtResource("10_5mvff")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Hueycoatl" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Hueycoatl"
+BossIcon = ExtResource("11_oye8v")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Hespori" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "Hespori"
+BossIcon = ExtResource("12_40n85")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Crazy archaeologist" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Crazy archaeologist"
+BossIcon = ExtResource("13_gb15f")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Chaos Fanatic" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Chaos Fanatic"
+BossIcon = ExtResource("14_sph85")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Kraken" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Kraken"
+BossIcon = ExtResource("15_o7g6l")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Sarachnis" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Sarachnis"
+BossIcon = ExtResource("16_vi5kq")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Shellbane gryphon" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Shellbane gryphon"
+BossIcon = ExtResource("20_8h1yq")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="King Black Dragon" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "King Black Dragon"
+BossIcon = ExtResource("17_5mkgo")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Zalcano" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Zalcano"
+BossIcon = ExtResource("18_3ccbu")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Thermonuclear smoke devil" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Thermonuclear smoke devil"
+BossIcon = ExtResource("19_ny7u2")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Mimic" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Mimic"
+BossIcon = ExtResource("20_x3yn0")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Royal Titans" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "Royal Titans"
+BossIcon = ExtResource("21_1w2xm")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Moons of Peril" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Moons of Peril"
+BossIcon = ExtResource("22_gngx1")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Bandos" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "General Graardor"
+BossIcon = ExtResource("23_jt61w")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Zamorak" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "K'ril Tsutsaroth"
+BossIcon = ExtResource("24_v8qla")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Saradomin" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Commander Zilyana"
+BossIcon = ExtResource("25_y1tbi")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="armadyl" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Kree'arra"
+BossIcon = ExtResource("30_fykug")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="nex" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Nex"
+BossIcon = ExtResource("26_c2s76")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Scorpia" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Scorpia"
+BossIcon = ExtResource("32_wrbn1")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Chaos Elemental" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Chaos Elemental"
+BossIcon = ExtResource("33_cfjnh")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Vetion" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Vet'ion and Calvar'ion"
+BossIcon = ExtResource("34_mplfx")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Spindel" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "Venenatis and Spindel"
+BossIcon = ExtResource("35_gyych")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Artio" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Callisto and Artio"
+BossIcon = ExtResource("36_xncey")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Dagannoth Kings" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Dagannoth Kings"
+BossIcon = ExtResource("37_skfvt")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Grotesque Guardians" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Grotesque Guardians"
+BossIcon = ExtResource("38_nn00d")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Skotizo" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Skotizo"
+BossIcon = ExtResource("39_oy6xi")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="TzTok-Jad" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "TzTok-Jad"
+BossIcon = ExtResource("40_a43ws")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Gauntlet" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Gauntlet"
+BossIcon = ExtResource("41_aoymy")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Abyssal Sire" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Abyssal Sire"
+BossIcon = ExtResource("42_ytdkf")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Cerberus" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Cerberus"
+BossIcon = ExtResource("43_0a21m")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Araxxor" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "Araxxor"
+BossIcon = ExtResource("44_wnkxs")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Alchemical Hydra" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Alchemical Hydra"
+BossIcon = ExtResource("45_8qby0")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Kalphite Queen" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Kalphite Queen"
+BossIcon = ExtResource("46_lo0ny")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Zulrah" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Zulrah"
+BossIcon = ExtResource("47_mitij")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Corporeal Beast" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Corporeal Beast"
+BossIcon = ExtResource("48_nmx32")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Vorkath" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "Vorkath"
+BossIcon = ExtResource("49_d646h")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Phantom Muspah" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Phantom Muspah"
+BossIcon = ExtResource("50_5y3io")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Duke Sucellus" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Duke Sucellus"
+BossIcon = ExtResource("51_1nwvn")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="The Whisperer" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "The Whisperer"
+BossIcon = ExtResource("52_dfq0k")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="The Leviathan" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "The Leviathan"
+BossIcon = ExtResource("53_sef48")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Vardorvis" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Vardorvis"
+BossIcon = ExtResource("54_rvpn4")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Tombs of Amascut" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Tombs of Amascut"
+BossIcon = ExtResource("55_2gl7k")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Chambers of Xeric" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Chambers of Xeric"
+BossIcon = ExtResource("56_bf5p3")
+Drops = Array[ExtResource("3_3dxm6")]([])
+Unlocked = true
+
+[node name="Nightmare" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Nightmare"
+BossIcon = ExtResource("57_ady3b")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Yama" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+size_flags_vertical = 7
+size_flags_stretch_ratio = 2.68
+BossName = "Yama"
+BossIcon = ExtResource("58_aoqpd")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Doom of Mokhaiotl" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Doom of Mokhaiotl"
+BossIcon = ExtResource("59_m6lip")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Theatre of Blood" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Theatre of Blood"
+BossIcon = ExtResource("60_uy73y")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="TzKal-Zuk" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "TzKal-Zuk"
+BossIcon = ExtResource("61_slndv")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="Sol Heredit" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
+layout_mode = 2
+BossName = "Sol Heredit"
+BossIcon = ExtResource("62_8dw04")
+Drops = Array[ExtResource("3_3dxm6")]([])
+
+[node name="HSeparator3" type="HSeparator" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.2
+theme_override_constants/separation = 13
+theme_override_styles/separator = SubResource("StyleBoxFlat_marsu")
+
+[node name="Details" type="Panel" parent="TabContainer/Bosses" node_paths=PackedStringArray("BossGrid", "BossName", "DropsList", "CombatTaskList", "BoossDefeated", "UnlockedButton", "CreditsCount")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.77
+script = ExtResource("62_uy3go")
+BossGrid = NodePath("../PanelContainer/MarginContainer/VBoxContainer/GridContainer")
+BossName = NodePath("MarginContainer/VBoxContainer/HBoxContainer/Name")
+DropsList = NodePath("MarginContainer/VBoxContainer/DropsFold/ScrollContainer/VBoxContainer")
+CombatTaskList = NodePath("MarginContainer/VBoxContainer/CombatTasks/ScrollContainer/VBoxContainer")
+BoossDefeated = NodePath("MarginContainer/VBoxContainer/HBoxContainer/Button")
+UnlockedButton = NodePath("MarginContainer/VBoxContainer/HBoxContainer/Unlock")
+ItemEntry = ExtResource("67_wrbn1")
+TaskEntry = ExtResource("68_cfjnh")
+CreditsCount = NodePath("../PanelContainer/MarginContainer/VBoxContainer/CreditCount")
+
+[node name="DetailBG" parent="TabContainer/Bosses/Details" instance=ExtResource("1_yf3a2")]
+layout_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Bosses/Details"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Bosses/Details/MarginContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme = ExtResource("74_aoymy")
+toggle_mode = true
+icon = ExtResource("74_a43ws")
+
+[node name="Name" type="Label" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "NAME"
+
+[node name="Unlock" type="Button" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("74_aoymy")
+toggle_mode = true
+icon = ExtResource("76_ytdkf")
+
+[node name="HSeparator" type="HSeparator" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 13
+
+[node name="DropsFold" type="FoldableContainer" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 39.065)
+layout_mode = 2
+size_flags_vertical = 3
+title = "Drops"
+script = ExtResource("69_mplfx")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer/DropsFold"]
+custom_minimum_size = Vector2(250, 125)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer/DropsFold/ScrollContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CombatTasks" type="FoldableContainer" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 39.065)
+layout_mode = 2
+size_flags_vertical = 3
+title = "Combat Achievements"
+script = ExtResource("69_mplfx")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer/CombatTasks"]
+custom_minimum_size = Vector2(250, 125)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Bosses/Details/MarginContainer/VBoxContainer/CombatTasks/ScrollContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Credits" type="HBoxContainer" parent="TabContainer"]
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="Details" parent="TabContainer/Credits" instance=ExtResource("1_yf3a2")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.27
+
+[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Credits/Details"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Credits/Details/MarginContainer"]
+layout_mode = 2
+
+[node name="CreditCount" type="Label" parent="TabContainer/Credits/Details/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Credits : 0"
+label_settings = SubResource("LabelSettings_imbc2")
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="TabContainer/Credits/Details/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="ShopButton" type="Button" parent="TabContainer/Credits/Details/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 10
+text = "Unlock"
+
+[node name="Items" parent="TabContainer/Credits" instance=ExtResource("1_yf3a2")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LOAD" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -124.0
+offset_top = 5.0
+offset_right = -72.0
+offset_bottom = 36.0
+grow_horizontal = 0
+text = "LOAD"
+
+[node name="SAVE" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -66.0
+offset_top = 5.0
+offset_right = -19.0
+offset_bottom = 36.0
+grow_horizontal = 0
+text = "SAVE"
