@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://bndq1bl47gajl"]
+[gd_scene load_steps=15 format=3 uid="uid://bndq1bl47gajl"]
 
 [ext_resource type="Texture2D" uid="uid://ci3ugmvv6rhg4" path="res://assets/BossIcons/Uncut_dragonstone.png" id="1_4ugd4"]
 [ext_resource type="Script" uid="uid://jt2vf2ln7yqq" path="res://CombatTask.cs" id="1_q3rtg"]
@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://buv4u0350oil3" path="res://assets/UIIcons/Combat_Achievements_-_hard_tier_icon.png" id="4_odcq4"]
 [ext_resource type="Texture2D" uid="uid://bpjr55tfe2gi" path="res://assets/UIIcons/Combat_Achievements_-_elite_tier_icon.png" id="5_yjha6"]
 [ext_resource type="Texture2D" uid="uid://dqrywix32a20y" path="res://assets/UIIcons/Combat_Achievements_-_master_tier_icon.png" id="6_ywfr3"]
+[ext_resource type="Texture2D" uid="uid://cw7caegi0m6oq" path="res://assets/UIIcons/Combat_Achievements_-_grandmaster_tier_icon.png" id="7_dtreb"]
 [ext_resource type="Theme" uid="uid://lw3fyxfqhwa6" path="res://Styles/ToggleButton.tres" id="8_ywfr3"]
 [ext_resource type="StyleBox" uid="uid://vcwhnfsoqcin" path="res://Styles/DefaultButton.tres" id="9_dtreb"]
 [ext_resource type="StyleBox" uid="uid://4gq120rk218w" path="res://Styles/PressedStateButton.tres" id="10_eucew"]
@@ -46,7 +47,8 @@ TierIcons = Dictionary[int, Texture2D]({
 1: ExtResource("3_dhev7"),
 2: ExtResource("4_odcq4"),
 3: ExtResource("5_yjha6"),
-4: ExtResource("6_ywfr3")
+4: ExtResource("6_ywfr3"),
+5: ExtResource("7_dtreb")
 })
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
