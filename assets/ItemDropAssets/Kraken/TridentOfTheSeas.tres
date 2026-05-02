@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bflcyn1ytr2ff"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_re223"]
+[ext_resource type="Texture2D" uid="uid://cyv1apmh76rce" path="res://assets/ItemIcons/kraken/Trident_of_the_seas.png" id="1_yjxx5"]
+
+[resource]
+script = ExtResource("1_re223")
+Name = "Trident of the seas"
+Icon = ExtResource("1_yjxx5")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

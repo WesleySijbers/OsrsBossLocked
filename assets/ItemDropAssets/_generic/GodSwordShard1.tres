@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dd0tt03yq8ili"]
+
+[ext_resource type="Texture2D" uid="uid://b6f286kaj6048" path="res://assets/ItemIcons/General_Graardor/Godsword_shard_1.png" id="1_tva1r"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_w1eg0"]
+
+[resource]
+script = ExtResource("1_w1eg0")
+Name = "Godsword shard 1"
+Icon = ExtResource("1_tva1r")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

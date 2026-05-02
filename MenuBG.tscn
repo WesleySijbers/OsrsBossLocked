@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://dxc0od1xo56jy"]
 
-[ext_resource type="Texture2D" uid="uid://c8jbjrgkb3cmu" path="res://assets/BossIcons/BorderBG.jpg" id="1_lh34h"]
+[ext_resource type="Texture2D" uid="uid://c8jbjrgkb3cmu" path="res://assets/ItemIcons/BossIcons/BorderBG.jpg" id="1_lh34h"]
 
 [node name="MenuBG" type="NinePatchRect"]
 anchors_preset = 15

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://biff5rrh6kcgj"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_8lrle"]
+[ext_resource type="Texture2D" uid="uid://d1v7qu8in7qna" path="res://assets/ItemIcons/BossIcons/Baby_mole.png" id="1_vmcao"]
+
+[resource]
+script = ExtResource("1_8lrle")
+Name = "Baby mole"
+Icon = ExtResource("1_vmcao")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

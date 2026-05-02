@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c1vsvnwjwoc7j"]
+
+[ext_resource type="Texture2D" uid="uid://dkvcmtj4cfmm7" path="res://assets/ItemIcons/BossIcons/Pet_chaos_elemental.png" id="1_3unsu"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_38t3t"]
+
+[resource]
+script = ExtResource("1_38t3t")
+Name = "Pet chaos elemental"
+Icon = ExtResource("1_3unsu")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

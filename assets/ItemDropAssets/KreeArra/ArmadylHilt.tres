@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://co82rvwr0m5h4"]
+
+[ext_resource type="Texture2D" uid="uid://qvdlbs4orgvn" path="res://assets/ItemIcons/Kreearra/Armadyl_hilt.png" id="1_b14ar"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_tqth5"]
+
+[resource]
+script = ExtResource("1_tqth5")
+Name = "Armadyl hilt"
+Icon = ExtResource("1_b14ar")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

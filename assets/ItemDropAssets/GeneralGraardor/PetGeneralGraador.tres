@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dl8hiidv3k2i7"]
+
+[ext_resource type="Texture2D" uid="uid://dpwjq4mksdkrj" path="res://assets/ItemIcons/BossIcons/Pet_general_graardor.png" id="1_bllgw"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_j3wcb"]
+
+[resource]
+script = ExtResource("1_j3wcb")
+Name = "pet general Graador"
+Icon = ExtResource("1_bllgw")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

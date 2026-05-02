@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://crrw37lp312ar"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_qo6md"]
+[ext_resource type="Texture2D" uid="uid://bsdbsc503kyyi" path="res://assets/ItemIcons/Scorpia/Odium_shard_3.png" id="1_xvqyq"]
+
+[resource]
+script = ExtResource("1_qo6md")
+Name = "Odium shard 3"
+Icon = ExtResource("1_xvqyq")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

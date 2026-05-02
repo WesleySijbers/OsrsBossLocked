@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c7yja3jk6fopu"]
+
+[ext_resource type="Texture2D" uid="uid://dba8u5gbla36a" path="res://assets/ItemIcons/Tempoross/Spirit_angler_waders.png" id="1_70x6x"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_72d5j"]
+
+[resource]
+script = ExtResource("1_72d5j")
+Name = "Spirit angler waders"
+Icon = ExtResource("1_70x6x")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

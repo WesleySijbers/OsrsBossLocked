@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cln1wb8x0f27r"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_mhdb5"]
+[ext_resource type="Texture2D" uid="uid://b3kay6axdb2sc" path="res://assets/ItemIcons/Barrows/Ahrim's_robeskirt.png" id="1_sd7ib"]
+
+[resource]
+script = ExtResource("1_mhdb5")
+Name = "Ahrim's robeskirt"
+Icon = ExtResource("1_sd7ib")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

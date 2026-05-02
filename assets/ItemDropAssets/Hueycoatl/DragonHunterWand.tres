@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cr0qapt2y7qeh"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_5jxxp"]
+[ext_resource type="Texture2D" uid="uid://bxwif8fc0apm4" path="res://assets/ItemIcons/Hueycoatl/Dragon_hunter_wand.png" id="1_r6xtp"]
+
+[resource]
+script = ExtResource("1_5jxxp")
+Name = "Dragonhunter wand"
+Icon = ExtResource("1_r6xtp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

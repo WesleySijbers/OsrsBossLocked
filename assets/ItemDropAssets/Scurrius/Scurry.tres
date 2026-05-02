@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bfk3mymllhdck"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_gcitr"]
+[ext_resource type="Texture2D" uid="uid://g5380yq2k5a6" path="res://assets/ItemIcons/Scurrius/Scurry.png" id="1_xne0v"]
+
+[resource]
+script = ExtResource("1_gcitr")
+Name = "Scurry"
+Icon = ExtResource("1_xne0v")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

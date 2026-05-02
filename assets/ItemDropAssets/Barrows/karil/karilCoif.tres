@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d1mxrp8qfqk1"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0b6wv"]
+[ext_resource type="Texture2D" uid="uid://bec6k7r42vqmy" path="res://assets/ItemIcons/Barrows/Karil's_coif.png" id="1_bb8m1"]
+
+[resource]
+script = ExtResource("1_0b6wv")
+Name = "Karil's coif"
+Icon = ExtResource("1_bb8m1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

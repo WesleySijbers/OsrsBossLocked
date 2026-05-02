@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d1sfo42mdiyo4"]
+
+[ext_resource type="Texture2D" uid="uid://jbqmkat0kkcb" path="res://assets/ItemIcons/Barrows/Verac's_brassard.png" id="1_fcouj"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_iyqpo"]
+
+[resource]
+script = ExtResource("1_iyqpo")
+Name = "Verac's brassard"
+Icon = ExtResource("1_fcouj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

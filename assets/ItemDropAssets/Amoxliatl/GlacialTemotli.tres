@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://h7ms2hur4qml"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_1ruw2"]
+[ext_resource type="Texture2D" uid="uid://5upr80t1rp0b" path="res://assets/ItemIcons/Amoxliatl/Glacial_temotli.png" id="1_2xyuy"]
+
+[resource]
+script = ExtResource("1_1ruw2")
+Name = "Glacial temotli"
+Icon = ExtResource("1_2xyuy")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

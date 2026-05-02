@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c63rjnhbc3lpc"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_5a4q4"]
+[ext_resource type="Texture2D" uid="uid://dre6udvpkj2u4" path="res://assets/ItemIcons/BossIcons/Hill_giant_club.png" id="1_dk7mf"]
+
+[resource]
+script = ExtResource("1_5a4q4")
+Name = "Hill giant club"
+Icon = ExtResource("1_dk7mf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

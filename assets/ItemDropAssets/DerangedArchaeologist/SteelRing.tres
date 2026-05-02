@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bgh5is5yalph1"]
+
+[ext_resource type="Texture2D" uid="uid://thnuiuvlgavk" path="res://assets/ItemIcons/BossIcons/Steel_ring.png" id="1_kmlwj"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_voj5p"]
+
+[resource]
+script = ExtResource("1_voj5p")
+Name = "Steel ring"
+Icon = ExtResource("1_kmlwj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

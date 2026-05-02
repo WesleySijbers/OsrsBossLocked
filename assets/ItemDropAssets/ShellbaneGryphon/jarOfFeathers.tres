@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dyv1qxg7jq0n3"]
+
+[ext_resource type="Texture2D" uid="uid://bhv73xtio061t" path="res://assets/ItemIcons/Shellbane_Gryphon/Jar_of_feathers.png" id="1_4mahf"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_t4hlg"]
+
+[resource]
+script = ExtResource("1_t4hlg")
+Name = "Jar of feather"
+Icon = ExtResource("1_4mahf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

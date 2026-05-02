@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cu4mo0cr8wcip"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0m73n"]
+[ext_resource type="Texture2D" uid="uid://brt70ssekvsu" path="res://assets/ItemIcons/Barrows/Ahrim's_hood.png" id="1_7bqcp"]
+
+[resource]
+script = ExtResource("1_0m73n")
+Name = "Ahrim's hood"
+Icon = ExtResource("1_7bqcp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://vnbcqckwf4bg"]
+
+[ext_resource type="Texture2D" uid="uid://cbp006nl7wg6q" path="res://assets/ItemIcons/Nex/Zaryte_vambraces.png" id="1_2s3u6"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_6c0ik"]
+
+[resource]
+script = ExtResource("1_6c0ik")
+Name = "Zaryte vambraces"
+Icon = ExtResource("1_2s3u6")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

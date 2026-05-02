@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d1yb35r81ysls"]
+
+[ext_resource type="Texture2D" uid="uid://dlmoh3a762afi" path="res://assets/ItemIcons/Barrows/Dharok's_platelegs.png" id="1_5hxxh"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_q0a3b"]
+
+[resource]
+script = ExtResource("1_q0a3b")
+Name = "Dharok's platelegs"
+Icon = ExtResource("1_5hxxh")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

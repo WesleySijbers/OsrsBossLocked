@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dlip5e4mlkom6"]
+
+[ext_resource type="Texture2D" uid="uid://vvlg4l7dt4a1" path="res://assets/ItemIcons/Kreearra/Pet_kree'arra.png" id="1_3aetj"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_i5aga"]
+
+[resource]
+script = ExtResource("1_i5aga")
+Name = "Pet kree'arra"
+Icon = ExtResource("1_3aetj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

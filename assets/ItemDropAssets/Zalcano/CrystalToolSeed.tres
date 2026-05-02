@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://n675hxsfn1ck"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_8vbvm"]
+[ext_resource type="Texture2D" uid="uid://1efpp3v1im0m" path="res://assets/ItemIcons/Zalcano/Crystal_tool_seed.png" id="1_k4go5"]
+
+[resource]
+script = ExtResource("1_8vbvm")
+Name = "Crystal tool seed"
+Icon = ExtResource("1_k4go5")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

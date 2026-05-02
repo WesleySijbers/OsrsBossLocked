@@ -33,7 +33,9 @@ public partial class BossDisplay : Panel
     [Export]
     public Label CreditsCount;
 
-    public event Action IncreaseCredits;
+    public event Action<int>  IncreaseCredits;
+    public event Action<int> SpendCredits;
+    public event Func<bool> CheckCanSpendCredits;
 
     public override void _Ready()
     {
@@ -45,7 +47,7 @@ public partial class BossDisplay : Panel
             {
                 bossButton.OnBossSelected += UpdateBossDisplay;
                 bossButton.UpdateBossCompletionStatus();
-                bossButton.AwardCredit += IncreasePlayerCredit;
+                bossButton.OnAwardCredit += IncreasePlayerCredit;
             }
         }
 
@@ -55,13 +57,39 @@ public partial class BossDisplay : Panel
 
     private void IncreasePlayerCredit()
     {
-        IncreaseCredits?.Invoke();
+        IncreaseCredits?.Invoke(1);
     }
 
     private void OnBossUnlocked()
     {
+        bool? success = CheckCanSpendCredits?.Invoke();
+        if(success == false) return;
+
+        SpendCredits?.Invoke(1);
+         
+
         currentboss.Unlocked = UnlockedButton.ButtonPressed;
         currentboss.UpdateBossCompletionStatus();
+
+
+        foreach(Node node in DropsList.GetChildren())
+        {
+            if(node is ItemEntry item)
+            {
+                item.SetButtonEnabled(currentboss.Unlocked);
+            }
+        }
+
+        foreach(Node node in CombatTaskList.GetChildren())
+        {
+            if(node is CombatTask task)
+            {
+                task.SetButtonEnabled(currentboss.Unlocked);
+            }
+        }
+
+        BoossDefeated.Disabled = !currentboss.Unlocked;
+
     }
 
     private void OnBossDefeatedPressed()
@@ -81,6 +109,7 @@ public partial class BossDisplay : Panel
         BoossDefeated.ButtonPressed = button.BossBeaten;
         UnlockedButton.ButtonPressed = button.Unlocked;
         currentboss = button;
+        BoossDefeated.Disabled = !currentboss.Unlocked;
     }
 
     private void ClearDrops()
@@ -103,13 +132,36 @@ public partial class BossDisplay : Panel
 
     private void PopulateDrops(BossButton button)
     {
-        foreach(DropData dropData in button.Drops)
+        foreach(DropData dropData in button.Drops.Keys)
         {
             Node newNode = ItemEntry.Instantiate();
             DropsList.AddChild(newNode);
             if(newNode is ItemEntry item)
             {
-                item.SetData(dropData,button);
+                item.SetData(dropData,button.Drops[dropData],button);
+                item.SetButtonEnabled(button.Unlocked);
+            }
+        }
+
+        foreach(DropData dropData in button.Pets.Keys)
+        {
+            Node newNode = ItemEntry.Instantiate();
+            DropsList.AddChild(newNode);
+            if(newNode is ItemEntry item)
+            {
+                item.SetData(dropData,button.Pets[dropData],button);
+                item.SetButtonEnabled(button.Unlocked);
+            }
+        }
+
+        foreach(DropData dropData in button.Jars.Keys)
+        {
+            Node newNode = ItemEntry.Instantiate();
+            DropsList.AddChild(newNode);
+            if(newNode is ItemEntry item)
+            {
+                item.SetData(dropData,button.Jars[dropData],button);
+                item.SetButtonEnabled(button.Unlocked);
             }
         }
     }
@@ -122,6 +174,7 @@ public partial class BossDisplay : Panel
             if(newNode is CombatTask newtask)
             {
                 newtask.SetData(task,button);
+                newtask.SetButtonEnabled(button.Unlocked);
             }
         }
     }

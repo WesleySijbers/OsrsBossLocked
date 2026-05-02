@@ -1,6 +1,9 @@
 using Godot;
 using System;
 using System.Drawing;
+using System.Linq;
+using System.Xml.Serialization;
+using utilEnums;
 
 
 [Tool]
@@ -35,7 +38,13 @@ public partial class BossButton : AspectRatioContainer
     }
 
 	[Export]
-	public Godot.Collections.Array<DropData> Drops = new Godot.Collections.Array<DropData>();
+	public Godot.Collections.Dictionary<DropData,int> Drops = new Godot.Collections.Dictionary<DropData,int>();
+
+    [Export]
+	public new Godot.Collections.Dictionary<DropData,int> Pets = new Godot.Collections.Dictionary<DropData,int>();
+
+    [Export]
+	public new Godot.Collections.Dictionary<DropData,int> Jars = new Godot.Collections.Dictionary<DropData,int>();
 
     [Export]
     public Godot.Collections.Array<CombatTaskData> CombatTasks = new Godot.Collections.Array<CombatTaskData>();
@@ -48,8 +57,20 @@ public partial class BossButton : AspectRatioContainer
 
     public bool BossBeaten;
 
-    public bool AwardedDropCredit;
-    public bool AwardedCombatCredit;
+    /////////// boss credits/////////////
+    [Export]
+    public Godot.Collections.Dictionary<StringName,bool> Credits = new Godot.Collections.Dictionary<StringName,bool>()
+    {
+        {"ItemDrops",false},
+        {"Pet",false},
+        {"Jar",false},
+        {"EasyCombat",false},
+        {"MedCombat",false},
+        {"HardCombat",false},
+        {"EliteCombat",false},
+        {"MasterCombat",false},
+        {"GrandmasterCombat",false},
+    };
 
 
     ///////////////EVENTS////////////////////////
@@ -60,7 +81,7 @@ public partial class BossButton : AspectRatioContainer
 		OnBossSelected?.Invoke(this);
 	}
 
-    public event Action AwardCredit;
+    public event Action OnAwardCredit;
 
 
     /////////////////////FUNCTIONS/////////////////////
@@ -72,73 +93,160 @@ public partial class BossButton : AspectRatioContainer
 
     public void UpdateBossCompletionStatus()
     {
-        if(!Unlocked)
+       UpdateButtonTint();
+
+        UpdateItemDropsState();
+        UpdatePetsDropsState();
+        UpdateJarsDropsState();
+        UpdateCombatTasksState(combatTier.Easy);
+        UpdateCombatTasksState(combatTier.Medium);
+        UpdateCombatTasksState(combatTier.Hard);
+        UpdateCombatTasksState(combatTier.Elite);
+        UpdateCombatTasksState(combatTier.Master);
+        UpdateCombatTasksState(combatTier.Grandmaster);
+
+    }
+
+    private void UpdateButtonTint()
+    {
+         if(!Unlocked)
         {
             Overlay.Color = new Godot.Color(0,0,0,0.5f);
             return;
         }
+        
+        if(!BossBeaten)
+        {
+            Overlay.Color = new Godot.Color(0,0,0,0);
+            return;
+        }
+       
+        int progression = 1;
 
+
+        //if green log + 1
+        bool AllItemsGotten = true;
+        Godot.Collections.Dictionary<DropData,int> AllItems = new Godot.Collections.Dictionary<DropData,int>();
+        AllItems.Merge(Drops);
+        AllItems.Merge(Pets);
+        AllItems.Merge(Jars);
+
+        if(AllItems.Keys.Count > 0)
+        {
+            foreach(DropData data in AllItems.Keys)
+            {
+                if(data.Finished == false)
+                {
+                    AllItemsGotten = false;
+                }
+
+            }
+        }
+
+        progression += AllItemsGotten? 1:0;
+
+
+        //all combats
+        bool allTasksDone = true;
+        foreach(CombatTaskData task in CombatTasks)
+        {
+            if (task.Finished == false)
+            {
+                allTasksDone = false;
+            }
+        }
+
+        progression += allTasksDone? 1:0;
+
+        Overlay.Color = RewardColors[progression];
         
-        
-        //check item drops list
-       bool completedDrops = true;
-        foreach(DropData drop in Drops)
+    }
+
+
+private void UpdateCombatTasksState(combatTier _combatTier)
+{
+    //check combat tasks
+    bool foundOfTier = false;
+        foreach(CombatTaskData data in CombatTasks)
+        {
+            if (data.Tier != _combatTier) continue;
+            foundOfTier = true;
+
+            if(data.Finished == false)
+            {
+                return;
+            }
+        }
+        if(foundOfTier == false) return;
+
+    //award credit
+    Godot.Collections.Dictionary<combatTier,StringName> CreditNames = new Godot.Collections.Dictionary<combatTier,StringName>()
+    {
+        {combatTier.Easy, "EasyCombat"},
+        {combatTier.Medium, "MedCombat"},
+        {combatTier.Hard, "HardCombat"},
+        {combatTier.Elite, "EliteCombat"},
+        {combatTier.Master, "MasterCombat"},
+        {combatTier.Grandmaster, "GrandmasterCombat"},
+    };
+
+    AwardCredit(CreditNames[_combatTier]);
+
+}
+
+private void UpdateItemDropsState()
+    {
+        if (Drops.Keys.Count == 0) return;
+
+        foreach(DropData drop in Drops.Keys)
         {
             if(drop.Finished == false)
             {
-                completedDrops = false;
-                break;
+                return;
             }
         }
-
-        //check combat tasks
-        bool completedTasks = true;
-        foreach(CombatTaskData data in CombatTasks)
-        {
-            if(data.Finished == false)
-            {
-                completedTasks = false;
-                break;
-            }
-        } 
-
-        int progression =0;
-
-        if(Drops.Count > 0 && CombatTasks.Count > 0)
-        {
-            //set icon tint
-            if(completedDrops) progression++;
-            if(completedTasks) progression++;
-            if(BossBeaten) progression++;
-        }
-
-        if(Drops.Count == 0 && CombatTasks.Count == 0)
-        {
-            progression = BossBeaten ? 3 :0;
-        }
-
-        if(Drops.Count > 0 ^ CombatTasks.Count > 0)
-        {
-            //set icon tint
-            if(completedDrops && Drops.Count > 0) progression++;
-            if(completedTasks && CombatTasks.Count > 0) progression++;
-            if(BossBeaten) progression++;
-            if(progression>0) progression++;
-        }
-
-        Overlay.Color = RewardColors[progression];
-
-        if(completedDrops  && !AwardedDropCredit)
-        {
-            AwardedDropCredit = true;
-            AwardCredit?.Invoke();
-        }
-
-        if(completedTasks && !AwardedCombatCredit)
-        {
-            AwardedCombatCredit = true;
-            AwardCredit?.Invoke();
-        }
-
+        AwardCredit("ItemDrops");
     }
+
+    private void UpdatePetsDropsState()
+    {
+        if (Drops.Keys.Count == 0) return;
+
+        foreach(DropData drop in Pets.Keys)
+        {
+            if(drop.Finished == false)
+            {
+                return;
+            }
+        }
+        AwardCredit("Pet");
+    }
+
+    private void UpdateJarsDropsState()
+    {
+        if (Jars.Keys.Count == 0) return; 
+
+        foreach(DropData drop in Jars.Keys)
+        {
+            if(drop.Finished == false)
+            {
+                return;
+            }
+        }
+        AwardCredit("Jar");
+    }
+
+private void AwardCredit(StringName CreditName)
+    {
+        if(!Unlocked) return;
+
+
+        if(Credits.ContainsKey(CreditName) && Credits[CreditName] == false)
+        {
+            OnAwardCredit?.Invoke();
+            Credits[CreditName]= true;
+        }
+    }
+
 }
+

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bp38rkonkxrvp"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_kkwsc"]
+[ext_resource type="Texture2D" uid="uid://jjw1k6s0x2wc" path="res://assets/ItemIcons/Barrows/Guthan's_chainskirt.png" id="1_q1w2e"]
+
+[resource]
+script = ExtResource("1_kkwsc")
+Name = "Guthan's chainskirt"
+Icon = ExtResource("1_q1w2e")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

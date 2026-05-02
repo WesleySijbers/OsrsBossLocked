@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://blph4m42om1gs"]
+
+[ext_resource type="Texture2D" uid="uid://by5j3p28jkspo" path="res://assets/ItemIcons/Kalphite_Queen/Dragon_pickaxe.png" id="1_08fe3"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_rgote"]
+
+[resource]
+script = ExtResource("1_rgote")
+Name = "Dragon pickaxe"
+Icon = ExtResource("1_08fe3")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

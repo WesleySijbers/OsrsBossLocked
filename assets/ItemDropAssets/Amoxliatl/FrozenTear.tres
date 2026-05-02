@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cpyrokxh0uum4"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ac3he"]
+[ext_resource type="Texture2D" uid="uid://cdm8c35nfyks4" path="res://assets/ItemIcons/Amoxliatl/Frozen_tear.png" id="1_njsgp"]
+
+[resource]
+script = ExtResource("1_ac3he")
+Name = "Frozen Tear"
+Icon = ExtResource("1_njsgp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

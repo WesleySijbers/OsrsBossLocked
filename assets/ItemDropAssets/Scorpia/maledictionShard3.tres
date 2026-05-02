@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bpdrxc66i1miy"]
+
+[ext_resource type="Texture2D" uid="uid://wljlhk1siwiu" path="res://assets/ItemIcons/Scorpia/Malediction_shard_3.png" id="1_4q7q3"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_atvr1"]
+
+[resource]
+script = ExtResource("1_atvr1")
+Name = "malediction shard 3"
+Icon = ExtResource("1_4q7q3")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

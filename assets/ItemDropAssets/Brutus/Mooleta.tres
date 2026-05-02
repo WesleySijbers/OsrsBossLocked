@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c6iuoc3ivvhlg"]
+
+[ext_resource type="Texture2D" uid="uid://d0sg4xcqn73qm" path="res://assets/ItemIcons/brutus/Mooleta.png" id="1_fqbmb"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_gb37n"]
+
+[resource]
+script = ExtResource("1_gb37n")
+Name = "Mooleta"
+Icon = ExtResource("1_fqbmb")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

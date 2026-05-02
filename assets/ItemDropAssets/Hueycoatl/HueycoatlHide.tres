@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://qx6n1srtkh5l"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_3vq8i"]
+[ext_resource type="Texture2D" uid="uid://c75j5nfpqwnlu" path="res://assets/ItemIcons/Hueycoatl/Hueycoatl_hide.png" id="1_xxraj"]
+
+[resource]
+script = ExtResource("1_3vq8i")
+Name = "Heuycoatl hide"
+Icon = ExtResource("1_xxraj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dcwmrbu0ey8nl"]
+
+[ext_resource type="Texture2D" uid="uid://8m8dgbddpt2g" path="res://assets/ItemIcons/Nex/Torva_platebody_(damaged).png" id="1_8g5sx"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vyquk"]
+
+[resource]
+script = ExtResource("1_vyquk")
+Name = "Torva platebody"
+Icon = ExtResource("1_8g5sx")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

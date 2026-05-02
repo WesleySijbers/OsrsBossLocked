@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://duclik7c5wxa7"]
+
+[ext_resource type="Texture2D" uid="uid://yv5c4xnqmsw7" path="res://assets/ItemIcons/brutus/Cow_slippers_(1).png" id="1_fulnf"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="2_cf5ru"]
+
+[resource]
+script = ExtResource("2_cf5ru")
+Name = "Cow slippers"
+Icon = ExtResource("1_fulnf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

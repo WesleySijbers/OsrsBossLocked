@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dh8a0wu5v7jk1"]
+
+[ext_resource type="Texture2D" uid="uid://daus22ow0ro70" path="res://assets/ItemIcons/Moons_of_Peril/Eclipse_moon_helm.png" id="1_fqhrd"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="2_ssmb1"]
+
+[resource]
+script = ExtResource("2_ssmb1")
+Name = "Eclipse moon helm"
+Icon = ExtResource("1_fqhrd")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

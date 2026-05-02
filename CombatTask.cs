@@ -38,4 +38,9 @@ public partial class CombatTask : Control
         bossButton.UpdateBossCompletionStatus();
     }
 
+        public void SetButtonEnabled(bool state)
+    {
+        button.Disabled = !state;   
+    }
+
 }

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dskipp1r78yq2"]
+
+[ext_resource type="Texture2D" uid="uid://2mvijlllg0a7" path="res://assets/ItemIcons/Barrows/Verac's_plateskirt.png" id="1_f1s7b"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_rvpim"]
+
+[resource]
+script = ExtResource("1_rvpim")
+Name = "Verac's plateskirt"
+Icon = ExtResource("1_f1s7b")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bdpgunjwxx6v4"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_7ukjr"]
+[ext_resource type="Texture2D" uid="uid://rg8fokim7kph" path="res://assets/ItemIcons/Tempoross/Spirit_angler_boots.png" id="1_cgh2x"]
+
+[resource]
+script = ExtResource("1_7ukjr")
+Name = "Spirit angler boots"
+Icon = ExtResource("1_cgh2x")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

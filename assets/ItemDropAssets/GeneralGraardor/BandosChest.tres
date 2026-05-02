@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cwg6m3pqv6sb3"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_8g55a"]
+[ext_resource type="Texture2D" uid="uid://ceqaxlnln2mob" path="res://assets/ItemIcons/General_Graardor/Bandos_chestplate.png" id="1_maru7"]
+
+[resource]
+script = ExtResource("1_8g55a")
+Name = "Bandos chestplate"
+Icon = ExtResource("1_maru7")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

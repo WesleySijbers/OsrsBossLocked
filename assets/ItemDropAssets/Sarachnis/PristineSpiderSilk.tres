@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://61he6rkafcic"]
+
+[ext_resource type="Texture2D" uid="uid://dg0n08ssxjmfw" path="res://assets/ItemIcons/Sarachnis/Pristine_spider_silk.png" id="1_5h04x"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_oiniw"]
+
+[resource]
+script = ExtResource("1_oiniw")
+Name = "Pristine spider silk"
+Icon = ExtResource("1_5h04x")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

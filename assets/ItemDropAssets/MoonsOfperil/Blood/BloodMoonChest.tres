@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bkd8srehyhlvx"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0hkby"]
+[ext_resource type="Texture2D" uid="uid://dgujpirg80mxl" path="res://assets/ItemIcons/Moons_of_Peril/Blood_moon_chestplate.png" id="1_2b8xl"]
+
+[resource]
+script = ExtResource("1_0hkby")
+Name = "Blood moon chestplate"
+Icon = ExtResource("1_2b8xl")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

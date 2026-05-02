@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d2gvdgxmpocqd"]
+
+[ext_resource type="Texture2D" uid="uid://dmqegbjfy6agt" path="res://assets/ItemIcons/Tempoross/Tackle_box.png" id="1_gq3vo"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_tnqqx"]
+
+[resource]
+script = ExtResource("1_tnqqx")
+Name = "Tackle box"
+Icon = ExtResource("1_gq3vo")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

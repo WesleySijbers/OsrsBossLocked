@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://83icmi4tu7ld"]
+
+[ext_resource type="Texture2D" uid="uid://d23ak66shkgan" path="res://assets/ItemIcons/Barrows/Torag's_platebody.png" id="1_e1rpv"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_jrubg"]
+
+[resource]
+script = ExtResource("1_jrubg")
+Name = "Torag's platebody"
+Icon = ExtResource("1_e1rpv")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

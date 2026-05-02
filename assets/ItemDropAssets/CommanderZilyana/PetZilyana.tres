@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dgmp4sdw42huk"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_4h5b0"]
+[ext_resource type="Texture2D" uid="uid://ds2yx0uayo5ce" path="res://assets/ItemIcons/BossIcons/Pet_zilyana.png" id="1_w3swr"]
+
+[resource]
+script = ExtResource("1_4h5b0")
+Name = "Pet Zyilyana"
+Icon = ExtResource("1_w3swr")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://be31u8hh4r7bk"]
+
+[ext_resource type="Texture2D" uid="uid://bt5jd4t3yq0l7" path="res://assets/ItemIcons/Moons_of_Peril/Blue_moon_chestplate.png" id="1_ky6n7"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vu5oc"]
+
+[resource]
+script = ExtResource("1_vu5oc")
+Name = "Blue moon chestpalte"
+Icon = ExtResource("1_ky6n7")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

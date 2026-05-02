@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dvrcir153xsq1"]
+
+[ext_resource type="Texture2D" uid="uid://gkgrugcok43" path="res://assets/ItemIcons/Tempoross/Tome_of_water_(empty).png" id="1_ct65p"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_q1n2c"]
+
+[resource]
+script = ExtResource("1_q1n2c")
+Name = "Tome of Water"
+Icon = ExtResource("1_ct65p")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

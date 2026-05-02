@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b1884wc1g2dhw"]
+
+[ext_resource type="Texture2D" uid="uid://cq4af1pje48ry" path="res://assets/ItemIcons/BossIcons/Pet_k'ril_tsutsaroth.png" id="1_4vif3"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_r1k5b"]
+
+[resource]
+script = ExtResource("1_r1k5b")
+Name = "Pet k'ril tsutsaroth"
+Icon = ExtResource("1_4vif3")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

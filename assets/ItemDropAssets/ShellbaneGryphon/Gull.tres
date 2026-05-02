@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bbgmn7kravb6s"]
+
+[ext_resource type="Texture2D" uid="uid://dgys5w5n34aj2" path="res://assets/ItemIcons/BossIcons/Gull_(pet).png" id="1_8de1s"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_50cr2"]
+
+[resource]
+script = ExtResource("1_50cr2")
+Name = "Gull"
+Icon = ExtResource("1_8de1s")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

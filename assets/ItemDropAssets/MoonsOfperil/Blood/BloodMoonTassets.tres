@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bme02uiqdb7u0"]
+
+[ext_resource type="Texture2D" uid="uid://dc288p3c7c2v0" path="res://assets/ItemIcons/Moons_of_Peril/Blood_moon_tassets.png" id="1_1s008"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_rq4va"]
+
+[resource]
+script = ExtResource("1_rq4va")
+Name = "Blood moon tassets"
+Icon = ExtResource("1_1s008")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

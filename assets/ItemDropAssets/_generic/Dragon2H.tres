@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ba8ghx38calu8"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_2afph"]
+[ext_resource type="Texture2D" uid="uid://dkqp6m6icg8n4" path="res://assets/ItemIcons/Chaos_Elemental/Dragon_2h_sword.png" id="1_ls43g"]
+
+[resource]
+script = ExtResource("1_2afph")
+Name = "Dragon 2h Sword"
+Icon = ExtResource("1_ls43g")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ca6h8cj00ka5g"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_1jpp2"]
+[ext_resource type="Texture2D" uid="uid://dua3k4q2y304q" path="res://assets/ItemIcons/Hueycoatl/Tome_of_earth_(empty).png" id="1_uohaa"]
+
+[resource]
+script = ExtResource("1_1jpp2")
+Name = "Tome of earth"
+Icon = ExtResource("1_uohaa")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

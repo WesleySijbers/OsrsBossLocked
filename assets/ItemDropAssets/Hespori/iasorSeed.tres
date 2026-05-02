@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d0bkr4yugcns"]
+
+[ext_resource type="Texture2D" uid="uid://d0tnd10wfo1js" path="res://assets/ItemIcons/Hespori/Iasor_seed_5.png" id="1_rowvd"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_s4qe2"]
+
+[resource]
+script = ExtResource("1_s4qe2")
+Name = "Iasor seed"
+Icon = ExtResource("1_rowvd")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

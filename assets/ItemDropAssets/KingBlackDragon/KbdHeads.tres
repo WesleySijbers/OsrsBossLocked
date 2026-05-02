@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://blxccf6cbtjcc"]
+
+[ext_resource type="Texture2D" uid="uid://dqukjumlwwjiw" path="res://assets/ItemIcons/KBD/Kbd_heads.png" id="1_kt4qb"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_mksul"]
+
+[resource]
+script = ExtResource("1_mksul")
+Name = "KBD heads"
+Icon = ExtResource("1_kt4qb")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

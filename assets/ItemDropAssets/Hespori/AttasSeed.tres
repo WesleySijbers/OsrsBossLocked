@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cgpt42vs0ugt2"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_avoh2"]
+[ext_resource type="Texture2D" uid="uid://cnxyyqo5mgyd7" path="res://assets/ItemIcons/Hespori/Attas_seed_5.png" id="1_dw3q2"]
+
+[resource]
+script = ExtResource("1_avoh2")
+Name = "Attas seed"
+Icon = ExtResource("1_dw3q2")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cewr3r53rc70y"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_a6dnp"]
+[ext_resource type="Texture2D" uid="uid://creypcyrcjhm8" path="res://assets/ItemIcons/Moons_of_Peril/Blood_moon_helm.png" id="1_sopop"]
+
+[resource]
+script = ExtResource("1_a6dnp")
+Name = "Blood moon helm"
+Icon = ExtResource("1_sopop")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

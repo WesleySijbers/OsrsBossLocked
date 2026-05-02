@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bxysu04e0g7ja"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_jwgo6"]
+[ext_resource type="Texture2D" uid="uid://hvcxtai7adgd" path="res://assets/ItemIcons/Zulrah/Uncut_onyx.png" id="1_wynqh"]
+
+[resource]
+script = ExtResource("1_jwgo6")
+Name = "Uncut Onyx"
+Icon = ExtResource("1_wynqh")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

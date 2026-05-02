@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dn3cv1w1afyp2"]
+
+[ext_resource type="Texture2D" uid="uid://0v5cghkkpg8f" path="res://assets/ItemIcons/Zalcano/Zalcano_shard.png" id="1_7nkpx"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_neagk"]
+
+[resource]
+script = ExtResource("1_neagk")
+Name = "Zalcano shard"
+Icon = ExtResource("1_7nkpx")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

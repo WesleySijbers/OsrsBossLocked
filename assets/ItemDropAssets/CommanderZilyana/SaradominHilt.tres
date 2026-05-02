@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://xh5va67pr1qi"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_2dd34"]
+[ext_resource type="Texture2D" uid="uid://n3wykd4yoy1n" path="res://assets/ItemIcons/Commander_Zilyana/Saradomin_hilt.png" id="1_gvlbf"]
+
+[resource]
+script = ExtResource("1_2dd34")
+Name = "Saradomin hilt"
+Icon = ExtResource("1_gvlbf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

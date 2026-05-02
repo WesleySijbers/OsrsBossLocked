@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bmo4xcnc5e3h6"]
+
+[ext_resource type="Texture2D" uid="uid://iw5hwube6o72" path="res://assets/ItemIcons/Sarachnis/Giant_egg_sac(full).png" id="1_1l5kl"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_1q2j3"]
+
+[resource]
+script = ExtResource("1_1q2j3")
+Name = "Giant egg sac"
+Icon = ExtResource("1_1l5kl")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

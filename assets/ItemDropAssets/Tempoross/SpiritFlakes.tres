@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d3gby483x0gqi"]
+
+[ext_resource type="Texture2D" uid="uid://b062yjx0v312o" path="res://assets/ItemIcons/Tempoross/Spirit_flakes_9.png" id="1_1xf27"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_y1g88"]
+
+[resource]
+script = ExtResource("1_y1g88")
+Name = "Spirit flakes"
+Icon = ExtResource("1_1xf27")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

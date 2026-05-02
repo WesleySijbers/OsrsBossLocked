@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://crmvxrq6f4mwy"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_et2vq"]
+[ext_resource type="Texture2D" uid="uid://dgml5uf6hncmy" path="res://assets/ItemIcons/Thermonuclear_smoke_devil/Jar_of_smoke.png" id="1_pfs83"]
+
+[resource]
+script = ExtResource("1_et2vq")
+Name = "jar of smoke"
+Icon = ExtResource("1_pfs83")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

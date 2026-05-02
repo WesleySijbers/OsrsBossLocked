@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c3j2ie5wbghgo"]
+
+[ext_resource type="Texture2D" uid="uid://by4042awi5t3d" path="res://assets/ItemIcons/Hueycoatl/Huasca_seed_5.png" id="1_6cywq"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_fblrm"]
+
+[resource]
+script = ExtResource("1_fblrm")
+Name = "Huasca seed"
+Icon = ExtResource("1_6cywq")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

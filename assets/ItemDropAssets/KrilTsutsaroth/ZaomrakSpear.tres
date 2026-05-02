@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bw7yybh0koht2"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_550lc"]
+[ext_resource type="Texture2D" uid="uid://bklwks4bm4b3" path="res://assets/ItemIcons/Kril_Tsutsaroth/Zamorakian_spear.png" id="1_e253g"]
+
+[resource]
+script = ExtResource("1_550lc")
+Name = "Zamorakian spear"
+Icon = ExtResource("1_e253g")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

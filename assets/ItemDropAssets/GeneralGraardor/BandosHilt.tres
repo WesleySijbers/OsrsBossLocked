@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c1lfop6q1icah"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_daqpr"]
+[ext_resource type="Texture2D" uid="uid://buryhbp6io8eo" path="res://assets/ItemIcons/General_Graardor/Bandos_hilt.png" id="1_m1smp"]
+
+[resource]
+script = ExtResource("1_daqpr")
+Name = "Bandos hilt"
+Icon = ExtResource("1_m1smp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

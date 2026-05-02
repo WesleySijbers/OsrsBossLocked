@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cucp5dhwh1ikx"]
+
+[ext_resource type="Texture2D" uid="uid://d12lwojlos0mp" path="res://assets/ItemIcons/Barrows/Guthan's_warspear.png" id="1_2t6kp"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_c301q"]
+
+[resource]
+script = ExtResource("1_c301q")
+Name = "Guthan's warspear"
+Icon = ExtResource("1_2t6kp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

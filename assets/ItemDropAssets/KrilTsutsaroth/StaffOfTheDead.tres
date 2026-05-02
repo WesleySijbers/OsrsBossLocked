@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bkm2ewo3i2hyj"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ids7i"]
+[ext_resource type="Texture2D" uid="uid://dwovn8r5eal5s" path="res://assets/ItemIcons/Kril_Tsutsaroth/Staff_of_the_dead.png" id="1_oha72"]
+
+[resource]
+script = ExtResource("1_ids7i")
+Name = "Staff of the dead"
+Icon = ExtResource("1_oha72")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dhbca7spig0ob"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_81ec7"]
+[ext_resource type="Texture2D" uid="uid://da10r6pgi0b3n" path="res://assets/ItemIcons/KBD/Draconic_visage.png" id="1_3210j"]
+
+[resource]
+script = ExtResource("1_81ec7")
+Name = "Draconic Visage"
+Icon = ExtResource("1_3210j")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

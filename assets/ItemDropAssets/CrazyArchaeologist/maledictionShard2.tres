@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ck6r3mfb6i8jv"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_m23fr"]
+[ext_resource type="Texture2D" uid="uid://bp5ijsjft7yob" path="res://assets/ItemIcons/Crazy_archaeologist/Malediction_shard_2.png" id="1_mok5s"]
+
+[resource]
+script = ExtResource("1_m23fr")
+Name = "Malediction shard"
+Icon = ExtResource("1_mok5s")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

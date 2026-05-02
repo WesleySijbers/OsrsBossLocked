@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cd1ijhmwq1oh4"]
+
+[ext_resource type="Texture2D" uid="uid://cmwhoby3rea76" path="res://assets/ItemIcons/Scorpia/Scorpia's_offspring.png" id="1_ir42v"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_sqq7s"]
+
+[resource]
+script = ExtResource("1_sqq7s")
+Name = "Scorpia's offspring"
+Icon = ExtResource("1_ir42v")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

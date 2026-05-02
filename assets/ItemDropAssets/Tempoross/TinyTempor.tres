@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cxh4eura50ep0"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_6d06o"]
+[ext_resource type="Texture2D" uid="uid://bk01sipsam1aj" path="res://assets/ItemIcons/BossIcons/Tiny_tempor.png" id="1_f1hwr"]
+
+[resource]
+script = ExtResource("1_6d06o")
+Name = "Tiny tempor"
+Icon = ExtResource("1_f1hwr")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

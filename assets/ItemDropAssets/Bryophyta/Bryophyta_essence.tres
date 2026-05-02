@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bnj4q7fvbswhv"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_6wyku"]
+[ext_resource type="Texture2D" uid="uid://bu5k2rhgmfxqd" path="res://assets/ItemIcons/BossIcons/Bryophyta's_staff.png" id="1_u2gb4"]
+
+[resource]
+script = ExtResource("1_6wyku")
+Name = "Bryophyta's essence"
+Icon = ExtResource("1_u2gb4")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

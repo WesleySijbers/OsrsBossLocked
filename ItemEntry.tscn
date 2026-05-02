@@ -1,7 +1,7 @@
 [gd_scene load_steps=10 format=3 uid="uid://satj2s0icgf"]
 
 [ext_resource type="Script" uid="uid://d2lawylvg1lx0" path="res://ItemEntry.cs" id="1_1d83p"]
-[ext_resource type="Texture2D" uid="uid://ci3ugmvv6rhg4" path="res://assets/BossIcons/Uncut_dragonstone.png" id="1_itjqv"]
+[ext_resource type="Texture2D" uid="uid://ci3ugmvv6rhg4" path="res://assets/ItemIcons/BossIcons/Uncut_dragonstone.png" id="1_itjqv"]
 [ext_resource type="StyleBox" uid="uid://vcwhnfsoqcin" path="res://Styles/DefaultButton.tres" id="3_jl6f7"]
 [ext_resource type="Theme" uid="uid://lw3fyxfqhwa6" path="res://Styles/ToggleButton.tres" id="3_y4p60"]
 [ext_resource type="StyleBox" uid="uid://4gq120rk218w" path="res://Styles/PressedStateButton.tres" id="5_2pl8r"]

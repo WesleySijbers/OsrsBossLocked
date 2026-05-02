@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://44ky0g0m7o3c"]
+
+[ext_resource type="Texture2D" uid="uid://bypoh136h2la6" path="res://assets/ItemIcons/Mole/Mole_claw.png" id="1_j4l4b"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_xoqor"]
+
+[resource]
+script = ExtResource("1_xoqor")
+Name = "Mole claw"
+Icon = ExtResource("1_j4l4b")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b36dh2675rfrp"]
+
+[ext_resource type="Texture2D" uid="uid://m6f5m7hw00x3" path="res://assets/ItemIcons/Kalphite_Queen/Dragon_chainbody.png" id="1_4ylda"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_wn7ic"]
+
+[resource]
+script = ExtResource("1_wn7ic")
+Name = "Dragon chainbody"
+Icon = ExtResource("1_4ylda")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bcpxkmmf02d8u"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_00iv4"]
+[ext_resource type="Texture2D" uid="uid://b88lv1mxdyrq2" path="res://assets/ItemIcons/Shellbane_Gryphon/Belle's_folly_(tarnished).png" id="1_0jirf"]
+
+[resource]
+script = ExtResource("1_00iv4")
+Name = "Belle's folly "
+Icon = ExtResource("1_0jirf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

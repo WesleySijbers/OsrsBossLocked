@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dxgynrvfwlkht"]
+
+[ext_resource type="Texture2D" uid="uid://duajgdwnyiksw" path="res://assets/ItemIcons/Nex/Nihil_shard.png" id="1_hqclr"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_lkh2f"]
+
+[resource]
+script = ExtResource("1_lkh2f")
+Name = "Nihil shard"
+Icon = ExtResource("1_hqclr")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

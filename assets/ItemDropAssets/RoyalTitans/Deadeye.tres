@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cdfkctmfjpjfu"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_jimx8"]
+[ext_resource type="Texture2D" uid="uid://dcu6jnvihikki" path="res://assets/ItemIcons/Royal_Titans/Deadeye_prayer_scroll.png" id="1_nnn5q"]
+
+[resource]
+script = ExtResource("1_jimx8")
+Name = "Deadeye prayer scroll"
+Icon = ExtResource("1_nnn5q")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

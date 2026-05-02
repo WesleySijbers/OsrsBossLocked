@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bxfd68cvn2eqd"]
+
+[ext_resource type="Texture2D" uid="uid://3xi1nxx2duyy" path="res://assets/ItemIcons/Hespori/Bottomless_compost_bucket.png" id="1_5ncq1"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_5sd7o"]
+
+[resource]
+script = ExtResource("1_5sd7o")
+Name = "Bottomless compost bucket"
+Icon = ExtResource("1_5ncq1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

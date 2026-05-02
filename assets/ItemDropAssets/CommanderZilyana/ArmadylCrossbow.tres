@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b42d4s86c4tf1"]
+
+[ext_resource type="Texture2D" uid="uid://ju3i678oq5pv" path="res://assets/ItemIcons/Commander_Zilyana/Armadyl_crossbow.png" id="1_4dqxl"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_jyrly"]
+
+[resource]
+script = ExtResource("1_jyrly")
+Name = "Armadyl crossbow"
+Icon = ExtResource("1_4dqxl")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

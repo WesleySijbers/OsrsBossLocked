@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b55m4743fhqg"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_1gc4y"]
+[ext_resource type="Texture2D" uid="uid://onmwgokn80o6" path="res://assets/ItemIcons/BossIcons/Fedora.png" id="1_w5cbd"]
+
+[resource]
+script = ExtResource("1_1gc4y")
+Name = "Fedora"
+Icon = ExtResource("1_w5cbd")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

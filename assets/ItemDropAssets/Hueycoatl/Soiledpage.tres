@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://qmgsyatkhmvh"]
+
+[ext_resource type="Texture2D" uid="uid://c5gjegxj8tk3x" path="res://assets/ItemIcons/Hueycoatl/Soiled_page.png" id="1_1ewcs"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_iy6bp"]
+
+[resource]
+script = ExtResource("1_iy6bp")
+Name = "Soiled page"
+Icon = ExtResource("1_1ewcs")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

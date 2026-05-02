@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cpqhwli4nyjk6"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_f50fk"]
+[ext_resource type="Texture2D" uid="uid://bvm3v5826c73e" path="res://assets/ItemIcons/Amoxliatl/Pendant_of_ates_(inert).png" id="1_j05a8"]
+
+[resource]
+script = ExtResource("1_f50fk")
+Name = "Pendant of ates"
+Icon = ExtResource("1_j05a8")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

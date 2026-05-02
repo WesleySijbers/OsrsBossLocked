@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dsthkme537y1w"]
+
+[ext_resource type="Texture2D" uid="uid://cg8hlmjnxhrm5" path="res://assets/ItemIcons/Thermonuclear_smoke_devil/Smoke_battlestaff.png" id="1_cptoe"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_xq2an"]
+
+[resource]
+script = ExtResource("1_xq2an")
+Name = "Smoke battlestaff"
+Icon = ExtResource("1_cptoe")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

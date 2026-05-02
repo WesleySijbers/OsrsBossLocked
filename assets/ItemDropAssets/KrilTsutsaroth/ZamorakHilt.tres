@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c3gadmdxfwyyx"]
+
+[ext_resource type="Texture2D" uid="uid://cuco8nsx1drrg" path="res://assets/ItemIcons/Kril_Tsutsaroth/Zamorak_hilt.png" id="1_6fe4v"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_myt8p"]
+
+[resource]
+script = ExtResource("1_myt8p")
+Name = "Zamorak hilt"
+Icon = ExtResource("1_6fe4v")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

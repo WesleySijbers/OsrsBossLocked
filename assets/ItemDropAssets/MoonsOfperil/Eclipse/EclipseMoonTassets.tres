@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://hho0huuxfjrv"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_c4qgb"]
+[ext_resource type="Texture2D" uid="uid://dl5dfxx30dde4" path="res://assets/ItemIcons/Moons_of_Peril/Eclipse_moon_tassets.png" id="1_oky8a"]
+
+[resource]
+script = ExtResource("1_c4qgb")
+Name = "Eclipse moon tassets"
+Icon = ExtResource("1_oky8a")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

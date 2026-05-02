@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cly0wxdqgksa5"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_r6oju"]
+[ext_resource type="Texture2D" uid="uid://d4c2f82o1q7ch" path="res://assets/ItemIcons/Shellbane_Gryphon/Gryphon_feather.png" id="1_uxgxx"]
+
+[resource]
+script = ExtResource("1_r6oju")
+Name = "Gryphon feather"
+Icon = ExtResource("1_uxgxx")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

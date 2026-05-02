@@ -31,13 +31,18 @@ public partial class ItemEntry : Control
         bossButton.UpdateBossCompletionStatus();
     }
 
-    public void SetData(DropData data,BossButton _button)
+    public void SetData(DropData data,int droprate,BossButton _button)
     {
         Icon.Texture = data.Icon;
         ItemName.Text = data.Name;
-        DropRate.Text = "1/" + data.DropRate.ToString();
+        DropRate.Text = "1/" + droprate.ToString();
         button.ButtonPressed = data.Finished;
         Itemdata = data;
         bossButton = _button;
+    }
+
+    public void SetButtonEnabled(bool state)
+    {
+        button.Disabled = !state;   
     }
 }

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b7bth52cgf4h8"]
+
+[ext_resource type="Texture2D" uid="uid://chhugexxndmja" path="res://assets/ItemIcons/Crazy_archaeologist/Odium_shard_2.png" id="1_8lw6s"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_kdd4i"]
+
+[resource]
+script = ExtResource("1_kdd4i")
+Name = "Odium shard 2"
+Icon = ExtResource("1_8lw6s")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

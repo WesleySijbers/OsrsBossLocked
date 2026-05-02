@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://rwarkuwxa4bc"]
+
+[ext_resource type="Texture2D" uid="uid://c1r3xievhus04" path="res://assets/ItemIcons/Royal_Titans/Mystic_vigour_prayer_scroll.png" id="1_2o0nw"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_x6jtm"]
+
+[resource]
+script = ExtResource("1_x6jtm")
+Name = "Mystic vigour prayer scroll"
+Icon = ExtResource("1_2o0nw")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

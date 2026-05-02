@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://4knh6ghkwgga"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_istgb"]
+[ext_resource type="Texture2D" uid="uid://g0w223yvec6v" path="res://assets/ItemIcons/General_Graardor/Bandos_tassets.png" id="1_r5d3e"]
+
+[resource]
+script = ExtResource("1_istgb")
+Name = "Bandos tassets"
+Icon = ExtResource("1_r5d3e")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
