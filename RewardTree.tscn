@@ -1,0 +1,1212 @@
+[gd_scene load_steps=103 format=3 uid="uid://cchaim3q2fx37"]
+
+[ext_resource type="PackedScene" uid="uid://djwpqmmuol27b" path="res://RewardNode.tscn" id="1_h8myb"]
+[ext_resource type="Texture2D" uid="uid://cauc0mv3eu84x" path="res://assets/RewardItems/Icons/Bronze_defender.png" id="2_kn5nc"]
+[ext_resource type="Texture2D" uid="uid://owxj00wv7cgj" path="res://assets/RewardItems/Icons/Anti-dragon_shield.png" id="3_f1h3f"]
+[ext_resource type="Texture2D" uid="uid://iebbtc642eci" path="res://assets/RewardItems/Icons/Ancient_spellbook.png" id="4_33ao1"]
+[ext_resource type="Texture2D" uid="uid://bv2baqi7xg4ed" path="res://assets/RewardItems/Icons/Arceuus_spellbook.png" id="5_ax7gb"]
+[ext_resource type="Texture2D" uid="uid://7vlj51627r2v" path="res://assets/RewardItems/Icons/Ava's_attractor.png" id="6_y6gwr"]
+[ext_resource type="Texture2D" uid="uid://d07gfjunvoon0" path="res://assets/RewardItems/Icons/Ava's_accumulator.png" id="7_2jcxp"]
+[ext_resource type="Texture2D" uid="uid://daodtytthgybk" path="res://assets/RewardItems/Icons/Ava's_assembler.png" id="8_rfagk"]
+[ext_resource type="Texture2D" uid="uid://dkq8dhhrcfrvc" path="res://assets/RewardItems/Icons/Arclight.png" id="9_p0ark"]
+[ext_resource type="Texture2D" uid="uid://bgqgb00ctxr2u" path="res://assets/RewardItems/Icons/Darklight.png" id="10_2h4ff"]
+[ext_resource type="Texture2D" uid="uid://dj153t3v2ymv" path="res://assets/RewardItems/Icons/Emberlight.png" id="11_llf6v"]
+[ext_resource type="Texture2D" uid="uid://00xycda2vkdb" path="res://assets/RewardItems/Icons/Purging_staff.png" id="12_gryhj"]
+[ext_resource type="Texture2D" uid="uid://dfgjq04otijxh" path="res://assets/RewardItems/Icons/Scorching_bow.png" id="13_j8akg"]
+[ext_resource type="Texture2D" uid="uid://ctge4ycwg4yvp" path="res://assets/RewardItems/Icons/Ardougne_cloak_1.png" id="14_70ttr"]
+[ext_resource type="Texture2D" uid="uid://dxm0sr1pjskyj" path="res://assets/RewardItems/Icons/Ardougne_cloak_2.png" id="15_ojvtt"]
+[ext_resource type="Texture2D" uid="uid://cetyhniw34spx" path="res://assets/RewardItems/Icons/Ardougne_cloak_3.png" id="16_ecplo"]
+[ext_resource type="Texture2D" uid="uid://dol1rhv00jwqo" path="res://assets/RewardItems/Icons/Ardougne_cloak_4.png" id="17_12y5b"]
+[ext_resource type="Texture2D" uid="uid://dmjf1ltg0a4qu" path="res://assets/RewardItems/Icons/Falador_shield_1.png" id="18_h3vj7"]
+[ext_resource type="Texture2D" uid="uid://b2dbjpxu66hnc" path="res://assets/RewardItems/Icons/Falador_shield_2.png" id="19_6odqt"]
+[ext_resource type="Texture2D" uid="uid://d37ltmr24rbqc" path="res://assets/RewardItems/Icons/Falador_shield_3.png" id="20_4wqf4"]
+[ext_resource type="Texture2D" uid="uid://buudgxcdarjkq" path="res://assets/RewardItems/Icons/Falador_shield_4.png" id="21_5wv37"]
+[ext_resource type="Texture2D" uid="uid://d3d1kdbjqws3x" path="res://assets/RewardItems/Icons/Iban's_staff.png" id="22_qyxdy"]
+[ext_resource type="Texture2D" uid="uid://cjfvwpmvvsdxm" path="res://assets/RewardItems/Icons/Apprentice_wand.png" id="23_cxyqo"]
+[ext_resource type="Texture2D" uid="uid://cl2kl5f2exoqp" path="res://assets/RewardItems/Icons/Beginner_wand.png" id="24_ghne5"]
+[ext_resource type="Texture2D" uid="uid://cc01k1lquynnk" path="res://assets/RewardItems/Icons/Teacher_wand.png" id="25_k1dad"]
+[ext_resource type="Texture2D" uid="uid://b8282relumlbo" path="res://assets/RewardItems/Icons/Master_wand.png" id="26_1ua8a"]
+[ext_resource type="Texture2D" uid="uid://bgt86jgn2m01x" path="res://assets/RewardItems/Icons/Burning_claws.png" id="27_5tr42"]
+[ext_resource type="Texture2D" uid="uid://bxo31b07lt178" path="res://assets/RewardItems/Icons/Saradomin_cape.png" id="28_i0ol2"]
+[ext_resource type="Texture2D" uid="uid://dx8mpmqjrhiyd" path="res://assets/RewardItems/Icons/Imbued_saradomin_cape.png" id="29_3bp5k"]
+[ext_resource type="Texture2D" uid="uid://cksm3huokwy3r" path="res://assets/RewardItems/Icons/Kandarin_headgear_1.png" id="30_6oqvw"]
+[ext_resource type="Texture2D" uid="uid://0q4tfg8lfnj1" path="res://assets/RewardItems/Icons/Kandarin_headgear_2.png" id="31_jpurb"]
+[ext_resource type="Texture2D" uid="uid://cx64fifko3su8" path="res://assets/RewardItems/Icons/Kandarin_headgear_3.png" id="32_f8hgj"]
+[ext_resource type="Texture2D" uid="uid://dhveyeq5ndpwk" path="res://assets/RewardItems/Icons/Kandarin_headgear_4.png" id="33_sefmh"]
+[ext_resource type="Texture2D" uid="uid://c6iecyj1nsog" path="res://assets/RewardItems/Icons/Morytania_legs_1.png" id="34_pkx7t"]
+[ext_resource type="Texture2D" uid="uid://b6nmhncw0cf3f" path="res://assets/RewardItems/Icons/Morytania_legs_2.png" id="35_bof1r"]
+[ext_resource type="Texture2D" uid="uid://bajg3jpmblkv5" path="res://assets/RewardItems/Icons/Morytania_legs_3.png" id="36_i0ki0"]
+[ext_resource type="Texture2D" uid="uid://0gpkxdkuvd1f" path="res://assets/RewardItems/Icons/Morytania_legs_4.png" id="37_0y6pw"]
+[ext_resource type="Texture2D" uid="uid://bjb800qikdk2x" path="res://assets/RewardItems/Icons/Explorer's_ring_1.png" id="38_wbnev"]
+[ext_resource type="Texture2D" uid="uid://ds1pc15t024t7" path="res://assets/RewardItems/Icons/Explorer's_ring_2.png" id="39_f5iu0"]
+[ext_resource type="Texture2D" uid="uid://dj42w7bqebng" path="res://assets/RewardItems/Icons/Explorer's_ring_3.png" id="40_e88hg"]
+[ext_resource type="Texture2D" uid="uid://de4uttp5xeqp" path="res://assets/RewardItems/Icons/Explorer's_ring_4.png" id="41_5vwl8"]
+[ext_resource type="Texture2D" uid="uid://bgbv0ijivb7ok" path="res://assets/RewardItems/Icons/Rada's_blessing_1.png" id="42_wfi7g"]
+[ext_resource type="Texture2D" uid="uid://cmfl2yni18w3j" path="res://assets/RewardItems/Icons/Rada's_blessing_2.png" id="43_om4f6"]
+[ext_resource type="Texture2D" uid="uid://dwdtevotuwlg3" path="res://assets/RewardItems/Icons/Rada's_blessing_3.png" id="44_uh1id"]
+[ext_resource type="Texture2D" uid="uid://mfr63bdexq57" path="res://assets/RewardItems/Icons/Rada's_blessing_4.png" id="45_loift"]
+[ext_resource type="Texture2D" uid="uid://drr1wqod7ccyq" path="res://assets/RewardItems/Icons/Iron_defender.png" id="46_plycg"]
+[ext_resource type="Texture2D" uid="uid://ds57g5rbb035x" path="res://assets/RewardItems/Icons/Steel_defender.png" id="47_qx7e5"]
+[ext_resource type="Texture2D" uid="uid://c2m1nrtimj82y" path="res://assets/RewardItems/Icons/Black_defender.png" id="48_t0h0r"]
+[ext_resource type="Texture2D" uid="uid://yj0uvcrnwhc7" path="res://assets/RewardItems/Icons/Mithril_defender.png" id="49_kprf3"]
+[ext_resource type="Texture2D" uid="uid://dg62smlj0y3r" path="res://assets/RewardItems/Icons/Adamant_defender.png" id="50_qmvmj"]
+[ext_resource type="Texture2D" uid="uid://bl7yn1jr6osif" path="res://assets/RewardItems/Icons/Rune_defender.png" id="51_645wi"]
+[ext_resource type="Texture2D" uid="uid://delys6uuj2nco" path="res://assets/RewardItems/Icons/Dragon_defender.png" id="52_86ykc"]
+[ext_resource type="Texture2D" uid="uid://pbagrovhmujh" path="res://assets/RewardItems/Icons/Bronze_arrow_5.png" id="53_fex6i"]
+[ext_resource type="Texture2D" uid="uid://cu63j81q2mae" path="res://assets/RewardItems/Icons/Iron_arrow_5.png" id="54_ulcah"]
+[ext_resource type="Texture2D" uid="uid://cau4bsidmvevu" path="res://assets/RewardItems/Icons/Steel_arrow_5.png" id="55_qgpcw"]
+[ext_resource type="Texture2D" uid="uid://copoburwfd2s5" path="res://assets/RewardItems/Icons/Mithril_arrow_5.png" id="56_xyydr"]
+[ext_resource type="Texture2D" uid="uid://crc8g7o6ajurk" path="res://assets/RewardItems/Icons/Adamant_arrow_5.png" id="57_aj1er"]
+[ext_resource type="Texture2D" uid="uid://c2pin55nngq5s" path="res://assets/RewardItems/Icons/Rune_arrow_5.png" id="58_iltrx"]
+[ext_resource type="Texture2D" uid="uid://dvny4tscw51sk" path="res://assets/RewardItems/Icons/Amethyst_arrow_5.png" id="59_m58ol"]
+[ext_resource type="Texture2D" uid="uid://dtkwiv507t6t" path="res://assets/RewardItems/Icons/Dragon_arrow_5.png" id="60_wsym0"]
+[ext_resource type="Texture2D" uid="uid://146s3rulhhhl" path="res://assets/RewardItems/Icons/Ruby_dragon_bolts_(e)_5.png" id="61_s4ic7"]
+[ext_resource type="Texture2D" uid="uid://bbvnrtg3a87op" path="res://assets/RewardItems/Icons/Diamond_dragon_bolts_(e)_5.png" id="62_vmvuo"]
+[ext_resource type="Texture2D" uid="uid://m8a47aaniwcj" path="res://assets/RewardItems/Icons/Hardleather_gloves.png" id="63_utfip"]
+[ext_resource type="Texture2D" uid="uid://b68ta2p2tf56f" path="res://assets/RewardItems/Icons/Bronze_gloves.png" id="64_c2vai"]
+[ext_resource type="Texture2D" uid="uid://cxdl5q55dgqmj" path="res://assets/RewardItems/Icons/Iron_gloves.png" id="65_fg7oi"]
+[ext_resource type="Texture2D" uid="uid://5s4c7onp5grx" path="res://assets/RewardItems/Icons/Steel_gloves.png" id="66_aixw3"]
+[ext_resource type="Texture2D" uid="uid://bm338t2s77o7a" path="res://assets/RewardItems/Icons/Black_gloves.png" id="67_ig2x7"]
+[ext_resource type="Texture2D" uid="uid://ngsoope3f6s" path="res://assets/RewardItems/Icons/Mithril_gloves.png" id="68_20tjs"]
+[ext_resource type="Texture2D" uid="uid://dahf8wuo6ycb0" path="res://assets/RewardItems/Icons/Adamant_gloves.png" id="69_pky1p"]
+[ext_resource type="Texture2D" uid="uid://bqmqi36dj2mdl" path="res://assets/RewardItems/Icons/Rune_gloves.png" id="70_l06i6"]
+[ext_resource type="Texture2D" uid="uid://cwfhe6enuc7ph" path="res://assets/RewardItems/Icons/Dragon_gloves.png" id="71_e4gjv"]
+[ext_resource type="Texture2D" uid="uid://bb47ks2ghuab1" path="res://assets/RewardItems/Icons/Barrows_gloves.png" id="72_e3wm3"]
+[ext_resource type="Texture2D" uid="uid://bdai4jxkrbyy2" path="res://assets/RewardItems/Icons/Void_knight_top.png" id="73_3a8x5"]
+[ext_resource type="Texture2D" uid="uid://dpwkhifj51g3w" path="res://assets/RewardItems/Icons/Void_knight_gloves.png" id="74_ipuv0"]
+[ext_resource type="Texture2D" uid="uid://bnuxs5txm8ct3" path="res://assets/RewardItems/Icons/Void_knight_robe.png" id="75_bl3la"]
+[ext_resource type="Texture2D" uid="uid://bmjjy6pf6eh42" path="res://assets/RewardItems/Icons/Void_melee_helm.png" id="76_1m6kh"]
+[ext_resource type="Texture2D" uid="uid://dk3058np7dvjt" path="res://assets/RewardItems/Icons/Void_mage_helm.png" id="77_mjy7k"]
+[ext_resource type="Texture2D" uid="uid://dk23t1trr1hoc" path="res://assets/RewardItems/Icons/Void_ranger_helm.png" id="78_rj0ei"]
+[ext_resource type="Texture2D" uid="uid://db03fyuvi6ofh" path="res://assets/RewardItems/Icons/Void_seal.png" id="79_stsqo"]
+[ext_resource type="Texture2D" uid="uid://ct2u4da1rhs3x" path="res://assets/RewardItems/Icons/Void_knight_mace.png" id="80_lv3nc"]
+[ext_resource type="Texture2D" uid="uid://f0bv0whcufgl" path="res://assets/RewardItems/Icons/Elite_void_top.png" id="81_wtv73"]
+[ext_resource type="Texture2D" uid="uid://bgge6weopi8mx" path="res://assets/RewardItems/Icons/Elite_void_robe.png" id="82_khjtm"]
+[ext_resource type="Texture2D" uid="uid://infm68sec1i5" path="res://assets/RewardItems/Icons/Strength_potion(4).png" id="83_sxr5h"]
+[ext_resource type="Texture2D" uid="uid://cr8y0mv0puh1y" path="res://assets/RewardItems/Icons/Attack_potion(4).png" id="84_tmnns"]
+[ext_resource type="Texture2D" uid="uid://d3huqjyoyrfiv" path="res://assets/RewardItems/Icons/Combat_potion(4).png" id="85_eprha"]
+[ext_resource type="Texture2D" uid="uid://ckh3y51apljx0" path="res://assets/RewardItems/Icons/Super_attack(4).png" id="86_oewm1"]
+[ext_resource type="Texture2D" uid="uid://duxymtymei6ob" path="res://assets/RewardItems/Icons/Super_defence(4).png" id="87_l2sqf"]
+[ext_resource type="Texture2D" uid="uid://tcswl7iaukqu" path="res://assets/RewardItems/Icons/Super_combat_potion(4).png" id="88_dhtnu"]
+[ext_resource type="Texture2D" uid="uid://ex8pevs0tymn" path="res://assets/RewardItems/Icons/Magic_potion(4).png" id="89_emey7"]
+[ext_resource type="Texture2D" uid="uid://dv1ywd0p4q3" path="res://assets/RewardItems/Icons/Divine_magic_potion(4).png" id="90_i6ah6"]
+[ext_resource type="Texture2D" uid="uid://dbsap110bkp1n" path="res://assets/RewardItems/Icons/Imbued_heart.png" id="91_tcjry"]
+[ext_resource type="Texture2D" uid="uid://7h0s3dvsljw6" path="res://assets/RewardItems/Icons/Saturated_heart.png" id="92_rsfc3"]
+[ext_resource type="Texture2D" uid="uid://216cyfnfi04l" path="res://assets/RewardItems/Icons/Ranging_potion(4).png" id="93_fco3w"]
+[ext_resource type="Texture2D" uid="uid://dapx3u7u5vbap" path="res://assets/RewardItems/Icons/Bastion_potion(4).png" id="94_ffna1"]
+[ext_resource type="Texture2D" uid="uid://c6itxj1o8sdlp" path="res://assets/RewardItems/Icons/Divine_bastion_potion(4).png" id="95_iktse"]
+[ext_resource type="Texture2D" uid="uid://diqp2tlnpnxbb" path="res://assets/RewardItems/Icons/Divine_ranging_potion(4).png" id="96_u3o0k"]
+[ext_resource type="Texture2D" uid="uid://hrbjny27jwmj" path="res://assets/RewardItems/Icons/Divine_super_attack_potion(4).png" id="97_x0ka0"]
+[ext_resource type="Texture2D" uid="uid://dbvmjgij0yds4" path="res://assets/RewardItems/Icons/Divine_super_defence_potion(4).png" id="98_c6k4x"]
+[ext_resource type="Texture2D" uid="uid://bu4v2ghgpa6yj" path="res://assets/RewardItems/Icons/Divine_super_strength_potion(4).png" id="99_33aab"]
+[ext_resource type="Texture2D" uid="uid://cqp4x54me6trb" path="res://assets/RewardItems/Icons/Divine_super_combat_potion(4).png" id="100_yp0o0"]
+[ext_resource type="Texture2D" uid="uid://dqrmnv43gtwsl" path="res://assets/RewardItems/Icons/Super_strength(4).png" id="101_k2gkm"]
+[ext_resource type="Texture2D" uid="uid://dvicaqc03y3hd" path="res://assets/RewardItems/Icons/Defence_potion(4).png" id="102_wau8c"]
+
+[node name="GraphEdit" type="GraphEdit"]
+self_modulate = Color(1, 1, 1, 0)
+z_index = 2
+z_as_relative = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1362.0
+offset_top = -1049.0
+offset_right = 1210.0
+offset_bottom = 1503.0
+grow_horizontal = 2
+grow_vertical = 2
+scroll_offset = Vector2(-1857, -1372)
+show_grid = false
+minimap_enabled = false
+minimap_opacity = 0.48
+show_grid_buttons = false
+show_arrange_button = false
+
+[node name="BronzeDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1871.0
+offset_top = 1134.2964
+offset_right = 1921.0
+offset_bottom = 1184.2964
+position_offset = Vector2(14, -237.70361)
+ItemIcon = ExtResource("2_kn5nc")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Empty" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -228.0
+offset_right = 45.0
+offset_bottom = -178.0
+grow_horizontal = 2
+grow_vertical = 2
+isEnabled = true
+NextNodes = [null, null, null]
+EnablesRquired = 0
+itemname = "Bronze defender"
+
+[node name="Empty2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1542.0
+offset_top = 1845.7178
+offset_right = 1592.0
+offset_bottom = 1895.7178
+position_offset = Vector2(-315, 473.71777)
+isEnabled = true
+EnablesRquired = 0
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="AntiDragonShield" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2176.0
+offset_top = 1261.0
+offset_right = 2226.0
+offset_bottom = 1311.0
+position_offset = Vector2(319, -111)
+ItemIcon = ExtResource("3_f1h3f")
+NextNodes = [null, null, null]
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="AncientMagic" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1692.0
+offset_top = 1448.0
+offset_right = 1742.0
+offset_bottom = 1498.0
+position_offset = Vector2(-165, 76)
+ItemIcon = ExtResource("4_33ao1")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Acreuus" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1679.0
+offset_top = 1250.0
+offset_right = 1729.0
+offset_bottom = 1300.0
+position_offset = Vector2(-178, -122)
+ItemIcon = ExtResource("5_ax7gb")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Ava1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1553.0
+offset_top = 959.0
+offset_right = 1603.0
+offset_bottom = 1009.0
+position_offset = Vector2(-304, -413)
+ItemIcon = ExtResource("6_y6gwr")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Ava2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1553.0
+offset_top = 1065.0
+offset_right = 1603.0
+offset_bottom = 1115.0
+position_offset = Vector2(-304, -307)
+ItemIcon = ExtResource("7_2jcxp")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Ava3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1553.0
+offset_top = 1151.0
+offset_right = 1603.0
+offset_bottom = 1201.0
+position_offset = Vector2(-304, -221)
+ItemIcon = ExtResource("8_rfagk")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Arclight" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2153.0
+offset_top = 871.0
+offset_right = 2203.0
+offset_bottom = 921.0
+position_offset = Vector2(296, -501)
+ItemIcon = ExtResource("9_p0ark")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Darklight" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2165.0
+offset_top = 764.0
+offset_right = 2215.0
+offset_bottom = 814.0
+position_offset = Vector2(308, -608)
+ItemIcon = ExtResource("10_2h4ff")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Emberlight" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2162.0
+offset_top = 648.0
+offset_right = 2212.0
+offset_bottom = 698.0
+position_offset = Vector2(305, -724)
+ItemIcon = ExtResource("11_llf6v")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="PurgingStaff" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2039.0
+offset_top = 708.00024
+offset_right = 2089.0
+offset_bottom = 758.00024
+position_offset = Vector2(182, -663.99976)
+ItemIcon = ExtResource("12_gryhj")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="ScorchBow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2294.0
+offset_top = 725.0
+offset_right = 2344.0
+offset_bottom = 775.0
+position_offset = Vector2(437, -647)
+ItemIcon = ExtResource("13_j8akg")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="ArdyCloak1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1610.0
+offset_top = 1941.7178
+offset_right = 1660.0
+offset_bottom = 1991.7178
+position_offset = Vector2(-247, 569.7178)
+ItemIcon = ExtResource("14_70ttr")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="ArdyCloak2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1675.0
+offset_top = 2016.718
+offset_right = 1725.0
+offset_bottom = 2066.718
+position_offset = Vector2(-182, 644.718)
+ItemIcon = ExtResource("15_ojvtt")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="ArdyCloak3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1741.0
+offset_top = 2087.718
+offset_right = 1791.0
+offset_bottom = 2137.718
+position_offset = Vector2(-116, 715.718)
+ItemIcon = ExtResource("16_ecplo")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="ArdyCloak4" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1808.0
+offset_top = 2159.7178
+offset_right = 1858.0
+offset_bottom = 2209.7178
+position_offset = Vector2(-49, 787.7178)
+ItemIcon = ExtResource("17_12y5b")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="FallyShield1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1610.0
+offset_top = 1752.7178
+offset_right = 1660.0
+offset_bottom = 1802.7178
+position_offset = Vector2(-247, 380.71777)
+ItemIcon = ExtResource("18_h3vj7")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="FallyShield2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1671.0
+offset_top = 1672.718
+offset_right = 1721.0
+offset_bottom = 1722.718
+position_offset = Vector2(-186, 300.71802)
+ItemIcon = ExtResource("19_6odqt")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="FallyShield3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1726.0
+offset_top = 1603.7178
+offset_right = 1776.0
+offset_bottom = 1653.7178
+position_offset = Vector2(-131, 231.71777)
+ItemIcon = ExtResource("20_4wqf4")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="FallyShield4" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1781.0
+offset_top = 1529.7178
+offset_right = 1832.0
+offset_bottom = 1580.7178
+position_offset = Vector2(-76, 157.71777)
+ItemIcon = ExtResource("21_5wv37")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="IbanStaff" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1560.0
+offset_top = 1256.0
+offset_right = 1611.0
+offset_bottom = 1307.0
+position_offset = Vector2(-297, -116)
+ItemIcon = ExtResource("22_qyxdy")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Wand1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1793.0
+offset_top = 1305.0
+offset_right = 1844.0
+offset_bottom = 1356.0
+position_offset = Vector2(-64, -67)
+ItemIcon = ExtResource("23_cxyqo")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Wand2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1688.0
+offset_top = 1358.0
+offset_right = 1739.0
+offset_bottom = 1409.0
+position_offset = Vector2(-169, -14)
+ItemIcon = ExtResource("24_ghne5")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Wand3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1567.0
+offset_top = 1387.0
+offset_right = 1618.0
+offset_bottom = 1438.0
+position_offset = Vector2(-290, 15)
+ItemIcon = ExtResource("25_k1dad")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Wand4" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1454.0
+offset_top = 1377.0002
+offset_right = 1505.0
+offset_bottom = 1429.0002
+position_offset = Vector2(-403, 5.000244)
+ItemIcon = ExtResource("26_1ua8a")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="BurningClaws" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2393.0
+offset_top = 1268.2964
+offset_right = 2444.0
+offset_bottom = 1319.2964
+position_offset = Vector2(536, -103.70361)
+ItemIcon = ExtResource("27_5tr42")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Godcape" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1399.0
+offset_top = 1287.0
+offset_right = 1450.0
+offset_bottom = 1338.0
+position_offset = Vector2(-458, -85)
+ItemIcon = ExtResource("28_i0ol2")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Godcape2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1407.0
+offset_top = 1165.0
+offset_right = 1458.0
+offset_bottom = 1216.0
+position_offset = Vector2(-450, -207)
+ItemIcon = ExtResource("29_3bp5k")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Kandarin1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1471.0
+offset_top = 1748.7178
+offset_right = 1521.0
+offset_bottom = 1798.7178
+position_offset = Vector2(-386, 376.71777)
+ItemIcon = ExtResource("30_6oqvw")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Kandarin2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1405.0
+offset_top = 1679.7178
+offset_right = 1455.0
+offset_bottom = 1729.7178
+position_offset = Vector2(-452, 307.71777)
+ItemIcon = ExtResource("31_jpurb")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Kandarin3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1333.0
+offset_top = 1606.7178
+offset_right = 1383.0
+offset_bottom = 1657.7178
+position_offset = Vector2(-524, 234.71777)
+ItemIcon = ExtResource("32_f8hgj")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="Kandarin4" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1260.0
+offset_top = 1538.7178
+offset_right = 1310.0
+offset_bottom = 1588.7178
+position_offset = Vector2(-597, 166.71777)
+ItemIcon = ExtResource("33_sefmh")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="MortyLegs1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1660.0
+offset_top = 1848.7178
+offset_right = 1710.0
+offset_bottom = 1898.7178
+position_offset = Vector2(-197, 476.71777)
+ItemIcon = ExtResource("34_pkx7t")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="MortyLegs2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1749.0
+offset_top = 1849.7178
+offset_right = 1799.0
+offset_bottom = 1900.7178
+position_offset = Vector2(-108, 477.71777)
+ItemIcon = ExtResource("35_bof1r")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="MortyLegs3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1842.0
+offset_top = 1851.7178
+offset_right = 1892.0
+offset_bottom = 1901.7178
+position_offset = Vector2(-15, 479.71777)
+ItemIcon = ExtResource("36_i0ki0")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="MortyLegs4" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1933.0
+offset_top = 1849.718
+offset_right = 1983.0
+offset_bottom = 1899.718
+position_offset = Vector2(76, 477.71802)
+ItemIcon = ExtResource("37_0y6pw")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="LumbyRing1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1430.0
+offset_top = 1844.7178
+offset_right = 1481.0
+offset_bottom = 1894.7178
+position_offset = Vector2(-427, 472.71777)
+ItemIcon = ExtResource("38_wbnev")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="LumbyRing2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1339.0
+offset_top = 1843.7178
+offset_right = 1390.0
+offset_bottom = 1893.7178
+position_offset = Vector2(-518, 471.71777)
+ItemIcon = ExtResource("39_f5iu0")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="LumbyRing3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1250.0
+offset_top = 1847.718
+offset_right = 1301.0
+offset_bottom = 1897.718
+position_offset = Vector2(-607, 475.71802)
+ItemIcon = ExtResource("40_e88hg")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="LumbyRing4" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1152.0
+offset_top = 1846.718
+offset_right = 1203.0
+offset_bottom = 1896.718
+position_offset = Vector2(-705, 474.71802)
+ItemIcon = ExtResource("41_5vwl8")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="RadasBlessing1" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1465.0
+offset_top = 1944.718
+offset_right = 1515.0
+offset_bottom = 1994.718
+position_offset = Vector2(-392, 572.718)
+ItemIcon = ExtResource("42_wfi7g")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="RadasBlessing2" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1394.0
+offset_top = 2008.718
+offset_right = 1444.0
+offset_bottom = 2058.718
+position_offset = Vector2(-463, 636.718)
+ItemIcon = ExtResource("43_om4f6")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="RadasBlessing3" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1320.0
+offset_top = 2074.718
+offset_right = 1370.0
+offset_bottom = 2124.718
+position_offset = Vector2(-537, 702.718)
+ItemIcon = ExtResource("44_uh1id")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="RadasBlessing4" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1248.0
+offset_top = 2136.7178
+offset_right = 1298.0
+offset_bottom = 2186.7178
+position_offset = Vector2(-609, 764.7178)
+ItemIcon = ExtResource("45_loift")
+itemname = "Bronze defender"
+Cost = 1
+
+[node name="IronDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1856.0
+offset_top = 1049.0
+offset_right = 1906.0
+offset_bottom = 1099.0
+position_offset = Vector2(-1, -323)
+ItemIcon = ExtResource("46_plycg")
+itemname = "Iron defender"
+Cost = 1
+
+[node name="SteelDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1835.0
+offset_top = 944.0
+offset_right = 1885.0
+offset_bottom = 994.0
+position_offset = Vector2(-22, -428)
+ItemIcon = ExtResource("47_qx7e5")
+itemname = "Steel defender"
+Cost = 1
+
+[node name="BlackDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1835.0
+offset_top = 845.0
+offset_right = 1885.0
+offset_bottom = 895.0
+position_offset = Vector2(-22, -527)
+ItemIcon = ExtResource("48_t0h0r")
+itemname = "Black defender"
+Cost = 1
+
+[node name="MithrilDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1927.0
+offset_top = 808.0
+offset_right = 1977.0
+offset_bottom = 858.0
+position_offset = Vector2(70, -564)
+ItemIcon = ExtResource("49_kprf3")
+itemname = "Mithril defender"
+Cost = 1
+
+[node name="AdamantDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2011.0
+offset_top = 833.0
+offset_right = 2061.0
+offset_bottom = 883.0
+position_offset = Vector2(154, -539)
+ItemIcon = ExtResource("50_qmvmj")
+itemname = "Adamant defender"
+Cost = 1
+
+[node name="RuneDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2047.0
+offset_top = 919.0
+offset_right = 2097.0
+offset_bottom = 969.0
+position_offset = Vector2(190, -453)
+ItemIcon = ExtResource("51_645wi")
+itemname = "Rune defender"
+Cost = 1
+
+[node name="DragonDefender" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1952.0
+offset_top = 937.0
+offset_right = 2002.0
+offset_bottom = 987.0
+position_offset = Vector2(95, -435)
+ItemIcon = ExtResource("52_86ykc")
+itemname = "Dragon defender"
+Cost = 1
+
+[node name="BronzeArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1772.0
+offset_top = 1187.3708
+offset_right = 1823.0
+offset_bottom = 1237.3708
+position_offset = Vector2(-85, -184.62915)
+ItemIcon = ExtResource("53_fex6i")
+
+[node name="IronArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1703.0
+offset_top = 1127.3708
+offset_right = 1754.0
+offset_bottom = 1177.3708
+position_offset = Vector2(-154, -244.62915)
+ItemIcon = ExtResource("54_ulcah")
+
+[node name="SteelArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1665.0
+offset_top = 1041.3708
+offset_right = 1716.0
+offset_bottom = 1091.3708
+position_offset = Vector2(-192, -330.62915)
+ItemIcon = ExtResource("55_qgpcw")
+
+[node name="MithrilArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1703.0
+offset_top = 968.37085
+offset_right = 1754.0
+offset_bottom = 1018.37085
+position_offset = Vector2(-154, -403.62915)
+ItemIcon = ExtResource("56_xyydr")
+
+[node name="AdamantArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1660.0
+offset_top = 896.0
+offset_right = 1711.0
+offset_bottom = 946.0
+position_offset = Vector2(-197, -476)
+ItemIcon = ExtResource("57_aj1er")
+
+[node name="RuneArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1567.0
+offset_top = 843.0
+offset_right = 1618.0
+offset_bottom = 893.0
+position_offset = Vector2(-290, -529)
+ItemIcon = ExtResource("58_iltrx")
+
+[node name="AmathystArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1463.0
+offset_top = 868.0
+offset_right = 1514.0
+offset_bottom = 918.0
+position_offset = Vector2(-394, -504)
+ItemIcon = ExtResource("59_m58ol")
+
+[node name="DragonArrow" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1390.0
+offset_top = 936.0
+offset_right = 1440.0
+offset_bottom = 986.0
+position_offset = Vector2(-467, -436)
+ItemIcon = ExtResource("60_wsym0")
+
+[node name="RubyBolts" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1283.0
+offset_top = 971.0
+offset_right = 1333.0
+offset_bottom = 1022.0
+position_offset = Vector2(-574, -401)
+ItemIcon = ExtResource("61_s4ic7")
+
+[node name="DiamondBolts" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1420.0
+offset_top = 1025.0
+offset_right = 1470.0
+offset_bottom = 1076.0
+position_offset = Vector2(-437, -347)
+ItemIcon = ExtResource("62_vmvuo")
+
+[node name="LeatherGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1968.0
+offset_top = 1283.2964
+offset_right = 2018.0
+offset_bottom = 1333.2964
+position_offset = Vector2(111, -88.70361)
+ItemIcon = ExtResource("63_utfip")
+NextNodes = [null]
+
+[node name="BronzeGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2045.0
+offset_top = 1214.2964
+offset_right = 2095.0
+offset_bottom = 1264.2964
+position_offset = Vector2(188, -157.70361)
+ItemIcon = ExtResource("64_c2vai")
+NextNodes = [null]
+
+[node name="IronGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2095.0
+offset_top = 1105.2964
+offset_right = 2145.0
+offset_bottom = 1155.2964
+position_offset = Vector2(238, -266.7036)
+ItemIcon = ExtResource("65_fg7oi")
+NextNodes = [null, null]
+
+[node name="SteelGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2165.0
+offset_top = 989.0
+offset_right = 2215.0
+offset_bottom = 1039.0
+position_offset = Vector2(308, -383)
+ItemIcon = ExtResource("66_aixw3")
+NextNodes = [null]
+
+[node name="BlackGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2233.0
+offset_top = 933.0
+offset_right = 2283.0
+offset_bottom = 983.0
+position_offset = Vector2(376, -439)
+ItemIcon = ExtResource("67_ig2x7")
+NextNodes = [null]
+
+[node name="MithrilGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2314.0
+offset_top = 933.0
+offset_right = 2364.0
+offset_bottom = 983.0
+position_offset = Vector2(457, -439)
+ItemIcon = ExtResource("68_20tjs")
+NextNodes = [null]
+
+[node name="AdamantGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2410.0
+offset_top = 979.2964
+offset_right = 2460.0
+offset_bottom = 1029.2964
+position_offset = Vector2(553, -392.7036)
+ItemIcon = ExtResource("69_pky1p")
+NextNodes = [null]
+
+[node name="RuneGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2366.0
+offset_top = 1085.2964
+offset_right = 2416.0
+offset_bottom = 1135.2964
+position_offset = Vector2(509, -286.7036)
+ItemIcon = ExtResource("70_l06i6")
+NextNodes = [null, null]
+
+[node name="DragonGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2327.0
+offset_top = 1181.2964
+offset_right = 2377.0
+offset_bottom = 1231.2964
+position_offset = Vector2(470, -190.70361)
+ItemIcon = ExtResource("71_e4gjv")
+NextNodes = [null, null]
+
+[node name="BarrowsGloves" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2257.0
+offset_top = 1096.0
+offset_right = 2307.0
+offset_bottom = 1146.0
+position_offset = Vector2(400, -276)
+ItemIcon = ExtResource("72_e3wm3")
+
+[node name="VoidTop" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2567.0
+offset_top = 983.99976
+offset_right = 2617.0
+offset_bottom = 1033.9998
+position_offset = Vector2(710, -388.00024)
+ItemIcon = ExtResource("73_3a8x5")
+NextNodes = [null]
+
+[node name="VoidGloves" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2465.0
+offset_top = 1090.2964
+offset_right = 2515.0
+offset_bottom = 1140.2964
+position_offset = Vector2(608, -281.7036)
+ItemIcon = ExtResource("74_ipuv0")
+NextNodes = [null, null, null, null, null, null]
+
+[node name="VoidBottom" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2563.0
+offset_top = 1120.9998
+offset_right = 2613.0
+offset_bottom = 1170.9998
+position_offset = Vector2(706, -251.00024)
+ItemIcon = ExtResource("75_bl3la")
+NextNodes = [null]
+
+[node name="VoidMelee" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2565.0
+offset_top = 915.0
+offset_right = 2615.0
+offset_bottom = 965.0
+position_offset = Vector2(708, -457)
+ItemIcon = ExtResource("76_1m6kh")
+NextNodes = [null]
+
+[node name="Voidmagic" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2563.0
+offset_top = 1243.9998
+offset_right = 2613.0
+offset_bottom = 1293.9998
+position_offset = Vector2(706, -128.00024)
+ItemIcon = ExtResource("77_mjy7k")
+NextNodes = [null]
+
+[node name="VoidRange" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2565.0
+offset_top = 1052.9998
+offset_right = 2615.0
+offset_bottom = 1102.9998
+position_offset = Vector2(708, -319.00024)
+ItemIcon = ExtResource("78_rj0ei")
+NextNodes = [null]
+
+[node name="VoidSeal" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2707.0
+offset_top = 1089.2964
+offset_right = 2757.0
+offset_bottom = 1139.2964
+position_offset = Vector2(850, -282.7036)
+ItemIcon = ExtResource("79_stsqo")
+NextNodes = [null, null]
+EnablesRquired = 6
+
+[node name="VoidMace" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2566.0
+offset_top = 1180.9998
+offset_right = 2616.0
+offset_bottom = 1230.9998
+position_offset = Vector2(709, -191.00024)
+ItemIcon = ExtResource("80_lv3nc")
+NextNodes = [null]
+
+[node name="EliteVoidTop" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2822.0
+offset_top = 1153.9998
+offset_right = 2872.0
+offset_bottom = 1203.9998
+position_offset = Vector2(965, -218.00024)
+ItemIcon = ExtResource("81_wtv73")
+
+[node name="EliteVoidBottom" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2818.0
+offset_top = 1041.2964
+offset_right = 2868.0
+offset_bottom = 1091.2964
+position_offset = Vector2(961, -330.7036)
+ItemIcon = ExtResource("82_khjtm")
+
+[node name="StrengthPot" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2286.0
+offset_top = 1386.0
+offset_right = 2336.0
+offset_bottom = 1436.0
+position_offset = Vector2(429, 14)
+ItemIcon = ExtResource("83_sxr5h")
+NextNodes = [null]
+Cost = 1
+
+[node name="attack pot" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2046.0
+offset_top = 1392.0
+offset_right = 2096.0
+offset_bottom = 1442.0
+position_offset = Vector2(189, 20)
+ItemIcon = ExtResource("84_tmnns")
+NextNodes = [null]
+Cost = 1
+
+[node name="CombatPot" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2165.0
+offset_top = 1481.0
+offset_right = 2215.0
+offset_bottom = 1531.0
+position_offset = Vector2(308, 109)
+ItemIcon = ExtResource("85_eprha")
+NextNodes = [null, null, null]
+EnablesRquired = 3
+Cost = 1
+
+[node name="SuperAttack" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2047.0
+offset_top = 1587.0
+offset_right = 2097.0
+offset_bottom = 1637.0
+position_offset = Vector2(190, 215)
+ItemIcon = ExtResource("86_oewm1")
+NextNodes = [null]
+Cost = 1
+
+[node name="SuperDefencepot" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2163.0
+offset_top = 1592.2964
+offset_right = 2213.0
+offset_bottom = 1642.2964
+position_offset = Vector2(306, 220.29639)
+ItemIcon = ExtResource("87_l2sqf")
+NextNodes = [null]
+Cost = 1
+
+[node name="SuperCombatPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2163.0
+offset_top = 1712.2964
+offset_right = 2213.0
+offset_bottom = 1762.2964
+position_offset = Vector2(306, 340.2964)
+ItemIcon = ExtResource("88_dhtnu")
+Cost = 1
+
+[node name="magicPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2271.0
+offset_top = 1706.0
+offset_right = 2321.0
+offset_bottom = 1756.0
+position_offset = Vector2(414, 334)
+ItemIcon = ExtResource("89_emey7")
+Cost = 1
+
+[node name="DivineMagicPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2356.0
+offset_top = 1710.0
+offset_right = 2407.0
+offset_bottom = 1761.0
+position_offset = Vector2(499, 338)
+ItemIcon = ExtResource("90_i6ah6")
+Cost = 1
+
+[node name="ImbuedHeart" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2453.0
+offset_top = 1709.0
+offset_right = 2504.0
+offset_bottom = 1760.0
+position_offset = Vector2(596, 337)
+ItemIcon = ExtResource("91_tcjry")
+Cost = 1
+
+[node name="Saturatedheart" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2543.0
+offset_top = 1711.0
+offset_right = 2594.0
+offset_bottom = 1762.0
+position_offset = Vector2(686, 339)
+ItemIcon = ExtResource("92_rsfc3")
+Cost = 1
+
+[node name="RangingPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2050.0
+offset_top = 1713.0
+offset_right = 2100.0
+offset_bottom = 1763.0
+position_offset = Vector2(193, 341)
+ItemIcon = ExtResource("93_fco3w")
+Cost = 1
+
+[node name="BastionPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1946.0
+offset_top = 1713.0
+offset_right = 1996.0
+offset_bottom = 1763.0
+position_offset = Vector2(89, 341)
+ItemIcon = ExtResource("94_ffna1")
+Cost = 1
+
+[node name="Divinebastion" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1844.0
+offset_top = 1713.0
+offset_right = 1895.0
+offset_bottom = 1764.0
+position_offset = Vector2(-13, 341)
+ItemIcon = ExtResource("95_iktse")
+Cost = 1
+
+[node name="DivineRangingPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 1944.0
+offset_top = 1625.0
+offset_right = 1995.0
+offset_bottom = 1676.0
+position_offset = Vector2(87, 253)
+ItemIcon = ExtResource("96_u3o0k")
+Cost = 1
+
+[node name="DivineSuperAttack" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2063.0
+offset_top = 1808.0
+offset_right = 2114.0
+offset_bottom = 1859.0
+position_offset = Vector2(206, 436)
+ItemIcon = ExtResource("97_x0ka0")
+Cost = 1
+
+[node name="DivineSuperDefencePot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2160.0
+offset_top = 1797.0
+offset_right = 2211.0
+offset_bottom = 1848.0
+position_offset = Vector2(303, 425)
+ItemIcon = ExtResource("98_c6k4x")
+Cost = 1
+
+[node name="DivineSuperStrengthPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2276.0
+offset_top = 1804.0
+offset_right = 2327.0
+offset_bottom = 1855.0
+position_offset = Vector2(419, 432)
+ItemIcon = ExtResource("99_33aab")
+Cost = 1
+
+[node name="DivineSupercombatPot" parent="." instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2164.0
+offset_top = 1912.0
+offset_right = 2215.0
+offset_bottom = 1963.0
+position_offset = Vector2(307, 540)
+ItemIcon = ExtResource("100_yp0o0")
+Cost = 1
+
+[node name="SuperStrengthPot" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2282.0
+offset_top = 1588.2964
+offset_right = 2332.0
+offset_bottom = 1638.2964
+position_offset = Vector2(425, 216.29639)
+ItemIcon = ExtResource("101_k2gkm")
+NextNodes = [null]
+Cost = 1
+
+[node name="DefencePot" parent="." node_paths=PackedStringArray("NextNodes") instance=ExtResource("1_h8myb")]
+layout_mode = 0
+offset_left = 2166.0
+offset_top = 1373.0
+offset_right = 2216.0
+offset_bottom = 1423.0
+position_offset = Vector2(309, 1)
+ItemIcon = ExtResource("102_wau8c")
+NextNodes = [null]
+Cost = 1

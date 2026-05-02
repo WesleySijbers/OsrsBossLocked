@@ -2724,31 +2724,31 @@ layout_mode = 2
 BossName = "Barrows"
 BossIcon = ExtResource("12_gdb40")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
-ExtResource("41_jdtyp"): 350,
-ExtResource("42_owb1o"): 350,
-ExtResource("43_2l42k"): 350,
-ExtResource("44_s1eck"): 350,
-ExtResource("45_rngq8"): 350,
-ExtResource("46_k08b2"): 350,
-ExtResource("47_qwha1"): 350,
-ExtResource("48_7luwo"): 350,
-ExtResource("49_nsoiq"): 350,
-ExtResource("50_mlps3"): 350,
-ExtResource("51_0tmpl"): 350,
-ExtResource("52_mixfv"): 350,
-ExtResource("53_8hdu8"): 350,
-ExtResource("54_s0vbp"): 350,
-ExtResource("55_ergdg"): 350,
-ExtResource("56_xnlf2"): 350,
-ExtResource("57_3may0"): 350,
-ExtResource("58_obdul"): 350,
-ExtResource("59_aon1w"): 350,
-ExtResource("60_qeds0"): 350,
-ExtResource("61_alj7c"): 350,
-ExtResource("62_t7kw1"): 350,
-ExtResource("63_elw4l"): 350,
+ExtResource("65_biiag"): 2,
 ExtResource("64_pxy3g"): 350,
-ExtResource("65_biiag"): 2
+ExtResource("63_elw4l"): 350,
+ExtResource("62_t7kw1"): 350,
+ExtResource("61_alj7c"): 350,
+ExtResource("60_qeds0"): 350,
+ExtResource("59_aon1w"): 350,
+ExtResource("58_obdul"): 350,
+ExtResource("57_3may0"): 350,
+ExtResource("56_xnlf2"): 350,
+ExtResource("55_ergdg"): 350,
+ExtResource("54_s0vbp"): 350,
+ExtResource("53_8hdu8"): 350,
+ExtResource("52_mixfv"): 350,
+ExtResource("51_0tmpl"): 350,
+ExtResource("50_mlps3"): 350,
+ExtResource("49_nsoiq"): 350,
+ExtResource("48_7luwo"): 350,
+ExtResource("47_qwha1"): 350,
+ExtResource("46_k08b2"): 350,
+ExtResource("45_rngq8"): 350,
+ExtResource("44_s1eck"): 350,
+ExtResource("43_2l42k"): 350,
+ExtResource("42_owb1o"): 350,
+ExtResource("41_jdtyp"): 350
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a70tg"), SubResource("Resource_uf2n2"), SubResource("Resource_xurl6"), SubResource("Resource_hjwua"), SubResource("Resource_ush3o"), SubResource("Resource_j3xfc"), SubResource("Resource_livak")])
 
@@ -3335,7 +3335,7 @@ theme_override_constants/margin_bottom = 15
 [node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Credits/Details/MarginContainer" node_paths=PackedStringArray("Canvas", "CreditsCounter")]
 layout_mode = 2
 script = ExtResource("213_bbw0l")
-Canvas = NodePath("../../../Items/GraphEdit")
+Canvas = NodePath("../../../PanelContainer/GraphEdit")
 CreditsCounter = NodePath("CreditCount")
 
 [node name="CreditCount" type="Label" parent="TabContainer/Credits/Details/MarginContainer/VBoxContainer"]
@@ -3377,2180 +3377,1126 @@ size_flags_vertical = 10
 disabled = true
 text = "Unlock"
 
-[node name="Items" parent="TabContainer/Credits" instance=ExtResource("1_yf3a2")]
+[node name="PanelContainer" type="PanelContainer" parent="TabContainer/Credits"]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="GraphEdit" type="GraphEdit" parent="TabContainer/Credits/Items"]
+[node name="Items" parent="TabContainer/Credits/PanelContainer" instance=ExtResource("1_yf3a2")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GraphEdit" type="GraphEdit" parent="TabContainer/Credits/PanelContainer"]
 self_modulate = Color(1, 1, 1, 0)
 z_index = 2
 z_as_relative = false
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.009000001
-anchor_top = 0.019000001
-anchor_right = 0.98700005
-anchor_bottom = 0.98600006
-offset_left = -0.92000055
-offset_top = -2.1530008
-offset_right = 4.4399414
-offset_bottom = 0.21795654
+layout_mode = 2
 show_grid = false
 minimap_enabled = false
 minimap_opacity = 0.48
 show_grid_buttons = false
 show_arrange_button = false
 
-[node name="BronzeDefender" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BronzeDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 412.00006
-offset_top = 138.70377
-offset_right = 462.00006
-offset_bottom = 188.70377
-rotation = -0.0140734315
-position_offset = Vector2(412.00006, 138.70377)
+offset_left = 367.0
+offset_top = 147.29639
+offset_right = 417.0
+offset_bottom = 197.29639
+position_offset = Vector2(367, 147.29639)
 ItemIcon = ExtResource("214_xpnqb")
-NextNodes = {
-NodePath("../IronDefender"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../IronDefender")]
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/BronzeDefender"]
-points = PackedVector2Array(25, 25, -11.000061, -67.00012)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Empty" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Empty" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 406.00006
-offset_top = 240.0
-offset_right = 456.00006
-offset_bottom = 290.0
-rotation = -0.0140734315
-position_offset = Vector2(406.00006, 240)
+offset_left = 367.0
+offset_top = 237.0
+offset_right = 417.00024
+offset_bottom = 287.0
+position_offset = Vector2(367, 237)
 isEnabled = true
-NextNodes = {
-NodePath("../BronzeDefender"): NodePath("Line2D"),
-NodePath("../BronzeArrow"): NodePath("Line2D2"),
-NodePath("../LeatherGloves"): NodePath("Line2D3"),
-NodePath("../Wand1"): NodePath("Line2D4")
-}
+NextNodes = [NodePath("../BronzeDefender"), NodePath("../LeatherGloves"), null]
 itemname = "Bronze defender"
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty"]
-points = PackedVector2Array(25, 25, 31, -76.296234)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty"]
-points = PackedVector2Array(25, 25, 103.99994, 68.70364)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D4" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty"]
-points = PackedVector2Array(25, 25, -67.5, 88.203766)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty"]
-points = PackedVector2Array(25, 25, -88.50006, -29.925385)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Empty2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Empty2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 62.0
-offset_top = 843.4214
-offset_right = 112.0
-offset_bottom = 893.4214
-rotation = -0.0140734315
-position_offset = Vector2(62, 843.4214)
+offset_left = 38.0
+offset_top = 858.7178
+offset_right = 88.0
+offset_bottom = 908.7178
+position_offset = Vector2(38, 858.7178)
 isEnabled = true
-NextNodes = {
-NodePath("../LumbyRing1"): NodePath("Line2D"),
-NodePath("../ArdyCloak1"): NodePath("Line2D3"),
-NodePath("../FallyShield1"): NodePath("Line2D4"),
-NodePath("../Kandarin1"): NodePath("Line2D5"),
-NodePath("../MortyLegs1"): NodePath("Line2D2"),
-NodePath("../RadasBlessing1"): NodePath("Line2D6")
-}
+EnablesRquired = -17
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty2"]
-points = PackedVector2Array(25, 25, -86.49994, 24)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty2"]
-points = PackedVector2Array(25, 25, 93.00006, 121)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D4" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty2"]
-points = PackedVector2Array(25, 25, 93.00006, -68)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D5" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty2"]
-points = PackedVector2Array(25, 25, -46, -72)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D6" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty2"]
-points = PackedVector2Array(25, 25, -51.99994, 124.000244)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Empty2"]
-points = PackedVector2Array(25, 25, 143, 28)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="AntiDragonShield" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="AntiDragonShield" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 696.0001
-offset_top = 258.70364
-offset_right = 746.0001
-offset_bottom = 308.70364
-rotation = -0.0140734315
-position_offset = Vector2(696.0001, 258.70364)
+offset_left = 672.0
+offset_top = 274.0
+offset_right = 722.0
+offset_bottom = 324.0
+position_offset = Vector2(672, 274)
 ItemIcon = ExtResource("216_d40j1")
-NextNodes = {
-NodePath("../attack pot"): NodePath("Line2D"),
-NodePath("../DefencePot"): NodePath("Line2D3"),
-NodePath("../StrengthPot"): NodePath("Line2D4")
-}
+NextNodes = [null, null, null]
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/AntiDragonShield"]
-points = PackedVector2Array(25, 25, -105.00012, 156)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/AntiDragonShield"]
-points = PackedVector2Array(25, 25, 14.999878, 137)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D4" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/AntiDragonShield"]
-points = PackedVector2Array(25, 25, 134.99988, 150)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="AncientMagic" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="AncientMagic" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 212.00006
-offset_top = 445.70377
-offset_right = 262.00006
-offset_bottom = 495.70377
-rotation = -0.0140734315
-position_offset = Vector2(212.00006, 445.70377)
+offset_left = 188.0
+offset_top = 461.0
+offset_right = 238.0
+offset_bottom = 511.0
+position_offset = Vector2(188, 461)
 ItemIcon = ExtResource("217_sfwua")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Acreuus" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Acreuus" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 198.99994
-offset_top = 247.70364
-offset_right = 248.99994
-offset_bottom = 297.70364
-rotation = -0.0140734315
-position_offset = Vector2(198.99994, 247.70364)
+offset_left = 175.0
+offset_top = 263.0
+offset_right = 225.0
+offset_bottom = 313.0
+position_offset = Vector2(175, 263)
 ItemIcon = ExtResource("218_hp6l0")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Ava1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Ava1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 73.0
-offset_top = -43.296356
-offset_right = 123.0
-offset_bottom = 6.703644
-rotation = -0.0140734315
-position_offset = Vector2(73, -43.296356)
+offset_left = 49.0
+offset_top = -28.0
+offset_right = 99.0
+offset_bottom = 22.0
+position_offset = Vector2(49, -28)
 ItemIcon = ExtResource("217_y1fbs")
-NextNodes = {
-NodePath("../Ava2"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Ava1"]
-points = PackedVector2Array(25, 25, 24.999939, 131)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Ava2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Ava2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 72.99994
-offset_top = 62.703644
-offset_right = 122.99994
-offset_bottom = 112.70364
-rotation = -0.0140734315
-position_offset = Vector2(72.99994, 62.703644)
+offset_left = 49.0
+offset_top = 78.0
+offset_right = 99.0
+offset_bottom = 128.0
+position_offset = Vector2(49, 78)
 ItemIcon = ExtResource("218_svgun")
-NextNodes = {
-NodePath("../Ava3"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Ava2"]
-points = PackedVector2Array(25, 25, 25.000122, 111)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Ava3" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Ava3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 73.00006
-offset_top = 148.70364
-offset_right = 123.00006
-offset_bottom = 198.70364
-rotation = -0.0140734315
-position_offset = Vector2(73.00006, 148.70364)
+offset_left = 49.0
+offset_top = 164.0
+offset_right = 99.0
+offset_bottom = 214.0
+position_offset = Vector2(49, 164)
 ItemIcon = ExtResource("219_k6yq1")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Arclight" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Arclight" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 673.0001
-offset_top = -131.29636
-offset_right = 723.0001
-offset_bottom = -81.29636
-rotation = -0.0140734315
-position_offset = Vector2(673.0001, -131.29636)
+offset_left = 649.0
+offset_top = -116.0
+offset_right = 699.0
+offset_bottom = -66.0
+position_offset = Vector2(649, -116)
 ItemIcon = ExtResource("220_p4j1n")
-NextNodes = {
-NodePath("../Darklight"): NodePath("Line2D2")
-}
+NextNodes = [NodePath("../Darklight")]
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Arclight"]
-points = PackedVector2Array(25, 25, 36.999878, -82)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Darklight" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Darklight" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 685.0
-offset_top = -238.29636
-offset_right = 735.0
-offset_bottom = -188.29636
-rotation = -0.0140734315
-position_offset = Vector2(685, -238.29636)
+offset_left = 661.0
+offset_top = -223.0
+offset_right = 711.0
+offset_bottom = -173.0
+position_offset = Vector2(661, -223)
 ItemIcon = ExtResource("221_7wera")
-NextNodes = {
-NodePath("../Emberlight"): NodePath("Line2D2"),
-NodePath("../ScorchBow"): NodePath("Line2D3"),
-NodePath("../PurgingStaff"): NodePath("Line2D4")
-}
+NextNodes = [NodePath("../Emberlight"), NodePath("../PurgingStaff"), NodePath("../ScorchBow")]
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Darklight"]
-points = PackedVector2Array(25, 25, 22, -91)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Darklight"]
-points = PackedVector2Array(25, 25, 154.00012, -14)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D4" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Darklight"]
-points = PackedVector2Array(25, 25, -100.99988, -30.999878)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Emberlight" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Emberlight" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 682.0
-offset_top = -354.29636
-offset_right = 732.0
-offset_bottom = -304.29636
-rotation = -0.0140734315
-position_offset = Vector2(682, -354.29636)
+offset_left = 658.0
+offset_top = -339.0
+offset_right = 708.0
+offset_bottom = -289.0
+position_offset = Vector2(658, -339)
 ItemIcon = ExtResource("222_qinu5")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="PurgingStaff" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="PurgingStaff" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 559.0001
-offset_top = -294.29623
-offset_right = 609.0001
-offset_bottom = -244.29623
-rotation = -0.0140734315
-position_offset = Vector2(559.0001, -294.29623)
+offset_left = 535.0
+offset_top = -278.99976
+offset_right = 585.0
+offset_bottom = -228.99976
+position_offset = Vector2(535, -278.99976)
 ItemIcon = ExtResource("223_uu5u3")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="ScorchBow" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="ScorchBow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 814.0001
-offset_top = -277.29636
-offset_right = 864.0001
-offset_bottom = -227.29636
-rotation = -0.0140734315
-position_offset = Vector2(814.0001, -277.29636)
+offset_left = 790.0
+offset_top = -250.0
+offset_right = 840.0
+offset_bottom = -200.0
+position_offset = Vector2(790, -250)
 ItemIcon = ExtResource("224_1mm7m")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="ArdyCloak1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="ArdyCloak1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 130.00006
-offset_top = 939.4214
-offset_right = 180.00006
-offset_bottom = 989.4214
-rotation = -0.0140734315
-position_offset = Vector2(130.00006, 939.4214)
+offset_left = 106.0
+offset_top = 954.7178
+offset_right = 156.0
+offset_bottom = 1004.7178
+position_offset = Vector2(106, 954.7178)
 ItemIcon = ExtResource("225_rrjbx")
-NextNodes = {
-NodePath("../ArdyCloak2"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/ArdyCloak1"]
-points = PackedVector2Array(25, 25, 89.99994, 100.000244)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="ArdyCloak2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="ArdyCloak2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 195.0
-offset_top = 1014.42163
-offset_right = 245.0
-offset_bottom = 1064.4216
-rotation = -0.0140734315
-position_offset = Vector2(195, 1014.42163)
+offset_left = 171.0
+offset_top = 1029.718
+offset_right = 221.0
+offset_bottom = 1079.718
+position_offset = Vector2(171, 1029.718)
 ItemIcon = ExtResource("226_s6jpq")
-NextNodes = {
-NodePath("../ArdyCloak3"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/ArdyCloak2"]
-points = PackedVector2Array(25, 25, 91, 96)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="ArdyCloak3" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="ArdyCloak3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 261.0
-offset_top = 1085.4216
-offset_right = 311.0
-offset_bottom = 1135.4216
-rotation = -0.0140734315
-position_offset = Vector2(261, 1085.4216)
+offset_left = 237.0
+offset_top = 1100.718
+offset_right = 287.0
+offset_bottom = 1150.718
+position_offset = Vector2(237, 1100.718)
 ItemIcon = ExtResource("227_6r5l6")
-NextNodes = {
-NodePath("../ArdyCloak4"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/ArdyCloak3"]
-points = PackedVector2Array(25, 25, 92, 96.999756)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="ArdyCloak4" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="ArdyCloak4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 328.0
-offset_top = 1157.4214
-offset_right = 378.0
-offset_bottom = 1207.4214
-rotation = -0.0140734315
-position_offset = Vector2(328, 1157.4214)
+offset_left = 304.0
+offset_top = 1172.7178
+offset_right = 354.0
+offset_bottom = 1222.7178
+position_offset = Vector2(304, 1172.7178)
 ItemIcon = ExtResource("228_kmjw6")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="FallyShield1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="FallyShield1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 130.00006
-offset_top = 750.4214
-offset_right = 180.00006
-offset_bottom = 800.4214
-rotation = -0.0140734315
-position_offset = Vector2(130.00006, 750.4214)
+offset_left = 106.0
+offset_top = 765.7178
+offset_right = 156.0
+offset_bottom = 815.7178
+position_offset = Vector2(106, 765.7178)
 ItemIcon = ExtResource("229_kj5hv")
-NextNodes = {
-NodePath("../FallyShield2"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/FallyShield1"]
-points = PackedVector2Array(25, 25, 86, -54.999756)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="FallyShield2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="FallyShield2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 191.00006
-offset_top = 670.42163
-offset_right = 241.00006
-offset_bottom = 720.42163
-rotation = -0.0140734315
-position_offset = Vector2(191.00006, 670.42163)
+offset_left = 167.0
+offset_top = 685.718
+offset_right = 217.0
+offset_bottom = 735.718
+position_offset = Vector2(167, 685.718)
 ItemIcon = ExtResource("230_7gpnt")
-NextNodes = {
-NodePath("../FallyShield3"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/FallyShield2"]
-points = PackedVector2Array(25, 25, 80, -44.000244)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="FallyShield3" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="FallyShield3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 246.00006
-offset_top = 601.4214
-offset_right = 296.00006
-offset_bottom = 651.4214
-rotation = -0.0140734315
-position_offset = Vector2(246.00006, 601.4214)
+offset_left = 222.0
+offset_top = 616.7178
+offset_right = 272.0
+offset_bottom = 666.7178
+position_offset = Vector2(222, 616.7178)
 ItemIcon = ExtResource("231_vs3tq")
-NextNodes = {
-NodePath("../FallyShield4"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/FallyShield3"]
-points = PackedVector2Array(25, 25, 80.49994, -48.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="FallyShield4" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="FallyShield4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 301.0
-offset_top = 527.4214
-offset_right = 352.0
-offset_bottom = 578.4214
-rotation = -0.0140734315
-position_offset = Vector2(301, 527.4214)
+offset_left = 277.0
+offset_top = 542.7178
+offset_right = 328.0
+offset_bottom = 593.7178
+position_offset = Vector2(277, 542.7178)
 ItemIcon = ExtResource("232_sfwua")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="IbanStaff" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="IbanStaff" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 80.0
-offset_top = 253.70364
-offset_right = 131.0
-offset_bottom = 304.70364
-rotation = -0.0140734315
-position_offset = Vector2(80, 253.70364)
+offset_left = 56.0
+offset_top = 269.0
+offset_right = 107.0
+offset_bottom = 320.0
+position_offset = Vector2(56, 269)
 ItemIcon = ExtResource("235_c11pv")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Wand1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Wand1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 313.00006
-offset_top = 302.70377
-offset_right = 364.00006
-offset_bottom = 353.70377
-rotation = -0.0140734315
-position_offset = Vector2(313.00006, 302.70377)
+offset_left = 289.0
+offset_top = 318.0
+offset_right = 340.0
+offset_bottom = 369.0
+position_offset = Vector2(289, 318)
 ItemIcon = ExtResource("236_ftk7n")
-NextNodes = {
-NodePath("../Wand2"): NodePath("Line2D2"),
-NodePath("../Acreuus"): NodePath("Line2D3")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Wand1"]
-points = PackedVector2Array(25.5, 25.5, -79.50006, 78.49988)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Wand1"]
-points = PackedVector2Array(25.5, 25.5, -89.00012, -30.000122)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Wand2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Wand2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 208.0
-offset_top = 355.70364
-offset_right = 259.0
-offset_bottom = 406.70364
-rotation = -0.0140734315
-position_offset = Vector2(208, 355.70364)
+offset_left = 184.0
+offset_top = 371.0
+offset_right = 235.0
+offset_bottom = 422.0
+position_offset = Vector2(184, 371)
 ItemIcon = ExtResource("237_uchpx")
-NextNodes = {
-NodePath("../Wand3"): NodePath("Line2D2"),
-NodePath("../AncientMagic"): NodePath("Line2D3")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Wand2"]
-points = PackedVector2Array(25.5, 25.5, -95.49994, 54.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Wand2"]
-points = PackedVector2Array(25.5, 25.5, 29.000061, 115.00012)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Wand3" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Wand3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 87.00006
-offset_top = 384.70364
-offset_right = 138.00006
-offset_bottom = 435.70364
-rotation = -0.0140734315
-position_offset = Vector2(87.00006, 384.70364)
+offset_left = 63.0
+offset_top = 400.0
+offset_right = 114.0
+offset_bottom = 451.0
+position_offset = Vector2(63, 400)
 ItemIcon = ExtResource("238_w77cc")
-NextNodes = {
-NodePath("../Wand4"): NodePath("Line2D2"),
-NodePath("../IbanStaff"): NodePath("Line2D3")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Wand3"]
-points = PackedVector2Array(25.5, 25.5, -87.50006, 16.000244)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Wand3"]
-points = PackedVector2Array(25.5, 25.5, 18.499939, -105.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Wand4" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Wand4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -26.0
-offset_top = 374.7039
-offset_right = 25.0
-offset_bottom = 426.7039
-rotation = -0.0140734315
-position_offset = Vector2(-26, 374.7039)
+offset_left = -50.0
+offset_top = 390.00024
+offset_right = 1.0
+offset_bottom = 442.00024
+position_offset = Vector2(-50, 390.00024)
 ItemIcon = ExtResource("239_8lb32")
-NextNodes = {
-NodePath("../Godcape"): NodePath("Line2D3")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Wand4"]
-points = PackedVector2Array(25.5, 26, -29.499939, -64.50012)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="BurningClaws" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="BurningClaws" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 916.0
-offset_top = 267.70364
-offset_right = 967.0
-offset_bottom = 318.70364
-rotation = -0.0140734315
-position_offset = Vector2(916, 267.70364)
+offset_left = 889.0
+offset_top = 281.2964
+offset_right = 940.0
+offset_bottom = 332.2964
+position_offset = Vector2(889, 281.2964)
 ItemIcon = ExtResource("240_n0ek8")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Godcape" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Godcape" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -80.99994
-offset_top = 284.70377
-offset_right = -29.999939
-offset_bottom = 335.70377
-rotation = -0.0140734315
-position_offset = Vector2(-80.99994, 284.70377)
+offset_left = -105.0
+offset_top = 300.0
+offset_right = -54.0
+offset_bottom = 351.0
+position_offset = Vector2(-105, 300)
 ItemIcon = ExtResource("241_ixtw3")
-NextNodes = {
-NodePath("../Godcape2"): NodePath("Line2D3")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Godcape"]
-points = PackedVector2Array(25.5, 25.5, 33.49994, -96.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Godcape2" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Godcape2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -73.0
-offset_top = 162.70377
-offset_right = -22.0
-offset_bottom = 213.70377
-rotation = -0.0140734315
-position_offset = Vector2(-73, 162.70377)
+offset_left = -97.0
+offset_top = 178.0
+offset_right = -46.0
+offset_bottom = 229.0
+position_offset = Vector2(-97, 178)
 ItemIcon = ExtResource("242_f6xhr")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Kandarin1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Kandarin1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -9.0
-offset_top = 746.4214
-offset_right = 41.0
-offset_bottom = 796.4214
-rotation = -0.0140734315
-position_offset = Vector2(-9, 746.4214)
+offset_left = -33.0
+offset_top = 761.7178
+offset_right = 17.0
+offset_bottom = 811.7178
+position_offset = Vector2(-33, 761.7178)
 ItemIcon = ExtResource("233_hp6l0")
-NextNodes = {
-NodePath("../Kandarin2"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Kandarin1"]
-points = PackedVector2Array(25, 25, -41, -44)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Kandarin2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Kandarin2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -75.0
-offset_top = 677.4214
-offset_right = -25.0
-offset_bottom = 727.4214
-rotation = -0.0140734315
-position_offset = Vector2(-75, 677.4214)
+offset_left = -99.0
+offset_top = 692.7178
+offset_right = -49.0
+offset_bottom = 742.7178
+position_offset = Vector2(-99, 692.7178)
 ItemIcon = ExtResource("234_c11pv")
-NextNodes = {
-NodePath("../Kandarin3"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Kandarin2"]
-points = PackedVector2Array(25, 25, -47, -47.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Kandarin3" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Kandarin3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -147.0
-offset_top = 604.4214
-offset_right = -97.0
-offset_bottom = 655.4214
-rotation = -0.0140734315
-position_offset = Vector2(-147, 604.4214)
+offset_left = -171.0
+offset_top = 619.7178
+offset_right = -121.0
+offset_bottom = 670.7178
+position_offset = Vector2(-171, 619.7178)
 ItemIcon = ExtResource("235_ftk7n")
-NextNodes = {
-NodePath("../Kandarin4"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Kandarin3"]
-points = PackedVector2Array(25, 25.5, -48, -43)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Kandarin4" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Kandarin4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -220.0
-offset_top = 536.4214
-offset_right = -170.0
-offset_bottom = 586.4214
-rotation = -0.0140734315
-position_offset = Vector2(-220, 536.4214)
+offset_left = -244.0
+offset_top = 551.7178
+offset_right = -194.0
+offset_bottom = 601.7178
+position_offset = Vector2(-244, 551.7178)
 ItemIcon = ExtResource("236_uchpx")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="MortyLegs1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MortyLegs1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 180.0
-offset_top = 846.4214
-offset_right = 230.0
-offset_bottom = 896.4214
-rotation = -0.0140734315
-position_offset = Vector2(180, 846.4214)
+offset_left = 156.0
+offset_top = 861.7178
+offset_right = 206.0
+offset_bottom = 911.7178
+position_offset = Vector2(156, 861.7178)
 ItemIcon = ExtResource("237_w77cc")
-NextNodes = {
-NodePath("../MortyLegs2"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/MortyLegs1"]
-points = PackedVector2Array(25, 25, 114.00006, 26.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="MortyLegs2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MortyLegs2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 269.00006
-offset_top = 847.4214
-offset_right = 319.00006
-offset_bottom = 898.4214
-rotation = -0.0140734315
-position_offset = Vector2(269.00006, 847.4214)
+offset_left = 245.0
+offset_top = 862.7178
+offset_right = 295.0
+offset_bottom = 913.7178
+position_offset = Vector2(245, 862.7178)
 ItemIcon = ExtResource("238_8lb32")
-NextNodes = {
-NodePath("../MortyLegs3"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/MortyLegs2"]
-points = PackedVector2Array(25, 25.5, 117.99994, 27)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="MortyLegs3" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MortyLegs3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 362.0
-offset_top = 849.4214
-offset_right = 412.0
-offset_bottom = 899.4214
-rotation = -0.0140734315
-position_offset = Vector2(362, 849.4214)
+offset_left = 338.0
+offset_top = 864.7178
+offset_right = 388.0
+offset_bottom = 914.7178
+position_offset = Vector2(338, 864.7178)
 ItemIcon = ExtResource("239_n0ek8")
-NextNodes = {
-NodePath("../MortyLegs4"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/MortyLegs3"]
-points = PackedVector2Array(25, 25, 116, 23.000244)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="MortyLegs4" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="MortyLegs4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 453.0
-offset_top = 847.42163
-offset_right = 503.0
-offset_bottom = 897.42163
-rotation = -0.0140734315
-position_offset = Vector2(453, 847.42163)
+offset_left = 429.0
+offset_top = 862.718
+offset_right = 479.0
+offset_bottom = 912.718
+position_offset = Vector2(429, 862.718)
 ItemIcon = ExtResource("240_ixtw3")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="LumbyRing1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="LumbyRing1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -49.99994
-offset_top = 842.4214
-offset_right = 1.000061
-offset_bottom = 892.4214
-rotation = -0.0140734315
-position_offset = Vector2(-49.99994, 842.4214)
+offset_left = -74.0
+offset_top = 857.7178
+offset_right = -23.0
+offset_bottom = 907.7178
+position_offset = Vector2(-74, 857.7178)
 ItemIcon = ExtResource("251_3yc0b")
-NextNodes = {
-NodePath("../LumbyRing2"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/LumbyRing1"]
-points = PackedVector2Array(25.5, 25, -65.50006, 24)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="LumbyRing2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="LumbyRing2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -141.0
-offset_top = 841.4214
-offset_right = -90.0
-offset_bottom = 891.4214
-rotation = -0.0140734315
-position_offset = Vector2(-141, 841.4214)
+offset_left = -165.0
+offset_top = 856.7178
+offset_right = -114.0
+offset_bottom = 906.7178
+position_offset = Vector2(-165, 856.7178)
 ItemIcon = ExtResource("252_by8td")
-NextNodes = {
-NodePath("../LumbyRing3"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/LumbyRing2"]
-points = PackedVector2Array(25.5, 25, -63.5, 29.000244)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="LumbyRing3" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="LumbyRing3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -230.0
-offset_top = 845.42163
-offset_right = -179.0
-offset_bottom = 895.42163
-rotation = -0.0140734315
-position_offset = Vector2(-230, 845.42163)
+offset_left = -254.0
+offset_top = 860.718
+offset_right = -203.0
+offset_bottom = 910.718
+position_offset = Vector2(-254, 860.718)
 ItemIcon = ExtResource("253_r4l5y")
-NextNodes = {
-NodePath("../LumbyRing4"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/LumbyRing3"]
-points = PackedVector2Array(25.5, 25, -72.5, 24)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="LumbyRing4" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="LumbyRing4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -328.0
-offset_top = 844.42163
-offset_right = -277.0
-offset_bottom = 894.42163
-rotation = -0.0140734315
-position_offset = Vector2(-328, 844.42163)
+offset_left = -352.0
+offset_top = 859.718
+offset_right = -301.0
+offset_bottom = 909.718
+position_offset = Vector2(-352, 859.718)
 ItemIcon = ExtResource("254_a0suy")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="RadasBlessing1" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RadasBlessing1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -14.999939
-offset_top = 942.42163
-offset_right = 35.00006
-offset_bottom = 992.42163
-rotation = -0.0140734315
-position_offset = Vector2(-14.999939, 942.42163)
+offset_left = -39.0
+offset_top = 957.718
+offset_right = 11.0
+offset_bottom = 1007.718
+position_offset = Vector2(-39, 957.718)
 ItemIcon = ExtResource("241_f6xhr")
-NextNodes = {
-NodePath("../RadasBlessing2"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RadasBlessing1"]
-points = PackedVector2Array(25, 25, -46.00006, 89)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="RadasBlessing2" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RadasBlessing2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -86.0
-offset_top = 1006.42163
-offset_right = -36.0
-offset_bottom = 1056.4216
-rotation = -0.0140734315
-position_offset = Vector2(-86, 1006.42163)
+offset_left = -110.0
+offset_top = 1021.718
+offset_right = -60.0
+offset_bottom = 1071.718
+position_offset = Vector2(-110, 1021.718)
 ItemIcon = ExtResource("242_3yc0b")
-NextNodes = {
-NodePath("../RadasBlessing3"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RadasBlessing2"]
-points = PackedVector2Array(25, 25, -49, 91)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="RadasBlessing3" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RadasBlessing3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -160.0
-offset_top = 1072.4216
-offset_right = -110.0
-offset_bottom = 1122.4216
-rotation = -0.0140734315
-position_offset = Vector2(-160, 1072.4216)
+offset_left = -184.0
+offset_top = 1087.718
+offset_right = -134.0
+offset_bottom = 1137.718
+position_offset = Vector2(-184, 1087.718)
 ItemIcon = ExtResource("243_by8td")
-NextNodes = {
-NodePath("../RadasBlessing4"): NodePath("Line2D2")
-}
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RadasBlessing3"]
-points = PackedVector2Array(25, 25, -47, 86.999756)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="RadasBlessing4" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RadasBlessing4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -232.0
-offset_top = 1134.4214
-offset_right = -182.0
-offset_bottom = 1184.4214
-rotation = -0.0140734315
-position_offset = Vector2(-232, 1134.4214)
+offset_left = -256.0
+offset_top = 1149.7178
+offset_right = -206.0
+offset_bottom = 1199.7178
+position_offset = Vector2(-256, 1149.7178)
 ItemIcon = ExtResource("244_r4l5y")
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="IronDefender" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="IronDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 376.0
-offset_top = 46.703644
-offset_right = 426.0
-offset_bottom = 96.70364
-position_offset = Vector2(376, 46.703644)
+offset_left = 352.0
+offset_top = 62.0
+offset_right = 402.0
+offset_bottom = 112.0
+position_offset = Vector2(352, 62)
 ItemIcon = ExtResource("215_bbw0l")
-NextNodes = {
-NodePath("../SteelDefender"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../SteelDefender")]
 itemname = "Iron defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/IronDefender"]
-points = PackedVector2Array(25, 25, 4, -80)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="SteelDefender" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="SteelDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 355.0
-offset_top = -58.296356
-offset_right = 405.0
-offset_bottom = -8.296356
-position_offset = Vector2(355, -58.296356)
+offset_left = 331.0
+offset_top = -43.0
+offset_right = 381.0
+offset_bottom = 7.0
+position_offset = Vector2(331, -43)
 ItemIcon = ExtResource("216_bcjhn")
-NextNodes = {
-NodePath("../BlackDefender"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../BlackDefender")]
 itemname = "Steel defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SteelDefender"]
-points = PackedVector2Array(25, 25, 25, -74)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="BlackDefender" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BlackDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 355.0
-offset_top = -157.29636
-offset_right = 405.0
-offset_bottom = -107.29636
-position_offset = Vector2(355, -157.29636)
+offset_left = 331.0
+offset_top = -142.0
+offset_right = 381.0
+offset_bottom = -92.0
+position_offset = Vector2(331, -142)
 ItemIcon = ExtResource("217_k5qk0")
-NextNodes = {
-NodePath("../MithrilDefender"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../MithrilDefender")]
 itemname = "Black defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/BlackDefender"]
-points = PackedVector2Array(25, 25, 117, -12)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="MithrilDefender" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MithrilDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 447.0
-offset_top = -194.29636
-offset_right = 497.0
-offset_bottom = -144.29636
-position_offset = Vector2(447, -194.29636)
+offset_left = 423.0
+offset_top = -179.0
+offset_right = 473.0
+offset_bottom = -129.0
+position_offset = Vector2(423, -179)
 ItemIcon = ExtResource("218_vm52a")
-NextNodes = {
-NodePath("../AdamantDefender"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../AdamantDefender")]
 itemname = "Mithril defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/MithrilDefender"]
-points = PackedVector2Array(25, 25, 109, 50)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="AdamantDefender" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="AdamantDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 531.0
-offset_top = -169.29636
-offset_right = 581.0
-offset_bottom = -119.29636
-position_offset = Vector2(531, -169.29636)
+offset_left = 507.0
+offset_top = -154.0
+offset_right = 557.0
+offset_bottom = -104.0
+position_offset = Vector2(507, -154)
 ItemIcon = ExtResource("219_qr1df")
-NextNodes = {
-NodePath("../RuneDefender"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../RuneDefender")]
 itemname = "Adamant defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/AdamantDefender"]
-points = PackedVector2Array(25, 25, 61, 111)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="RuneDefender" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RuneDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 567.0
-offset_top = -83.29636
-offset_right = 617.0
-offset_bottom = -33.296356
-position_offset = Vector2(567, -83.29636)
+offset_left = 543.0
+offset_top = -68.0
+offset_right = 593.0
+offset_bottom = -18.0
+position_offset = Vector2(543, -68)
 ItemIcon = ExtResource("220_aquj3")
-NextNodes = {
-NodePath("../DragonDefender"): NodePath("Line2D"),
-NodePath("../Arclight"): NodePath("Line2D2")
-}
+NextNodes = [NodePath("../DragonDefender"), NodePath("../Arclight")]
 itemname = "Rune defender"
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RuneDefender"]
-points = PackedVector2Array(25, 25, -70, 43)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RuneDefender"]
-points = PackedVector2Array(25, 25, 131.00012, -23)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DragonDefender" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DragonDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 472.0
-offset_top = -65.29636
-offset_right = 522.0
-offset_bottom = -15.296356
-position_offset = Vector2(472, -65.29636)
+offset_left = 448.0
+offset_top = -50.0
+offset_right = 498.0
+offset_bottom = 0.0
+position_offset = Vector2(448, -50)
 ItemIcon = ExtResource("221_wed7b")
 itemname = "Dragon defender"
 Cost = 1
 
-[node name="BronzeArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BronzeArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 292.0
-offset_top = 185.07462
-offset_right = 343.0
-offset_bottom = 235.07462
-position_offset = Vector2(292, 185.07462)
+offset_left = 268.0
+offset_top = 200.37085
+offset_right = 319.0
+offset_bottom = 250.37085
+position_offset = Vector2(268, 200.37085)
 ItemIcon = ExtResource("223_mwwwv")
-NextNodes = {
-NodePath("../IronArrow"): NodePath("Line2D")
-}
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/BronzeArrow"]
-points = PackedVector2Array(25.5, 25, -43.5, -35)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="IronArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="IronArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 223.0
-offset_top = 125.074615
-offset_right = 274.0
-offset_bottom = 175.07462
-position_offset = Vector2(223, 125.074615)
+offset_left = 199.0
+offset_top = 140.37085
+offset_right = 250.0
+offset_bottom = 190.37085
+position_offset = Vector2(199, 140.37085)
 ItemIcon = ExtResource("224_6qefh")
-NextNodes = {
-NodePath("../SteelArrow"): NodePath("Line2D")
-}
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/IronArrow"]
-points = PackedVector2Array(25.5, 25, -12.5, -61)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="SteelArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="SteelArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 185.0
-offset_top = 39.074615
-offset_right = 236.0
-offset_bottom = 89.074615
-position_offset = Vector2(185, 39.074615)
+offset_left = 161.0
+offset_top = 54.37085
+offset_right = 212.0
+offset_bottom = 104.37085
+position_offset = Vector2(161, 54.37085)
 ItemIcon = ExtResource("225_ahqe7")
-NextNodes = {
-NodePath("../MithrilArrow"): NodePath("Line2D")
-}
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SteelArrow"]
-points = PackedVector2Array(25.5, 25, 63.5, -48)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="MithrilArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MithrilArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 223.0
-offset_top = -33.925385
-offset_right = 274.0
-offset_bottom = 16.074615
-position_offset = Vector2(223, -33.925385)
+offset_left = 199.0
+offset_top = -18.62915
+offset_right = 250.0
+offset_bottom = 31.37085
+position_offset = Vector2(199, -18.62915)
 ItemIcon = ExtResource("226_eu17p")
-NextNodes = {
-NodePath("../AdamantArrow"): NodePath("Line2D")
-}
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/MithrilArrow"]
-points = PackedVector2Array(25.5, 25, -17.5, -47.37097)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="AdamantArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="AdamantArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 180.0
-offset_top = -106.29636
-offset_right = 231.0
-offset_bottom = -56.296356
-position_offset = Vector2(180, -106.29636)
+offset_left = 156.0
+offset_top = -91.0
+offset_right = 207.0
+offset_bottom = -41.0
+position_offset = Vector2(156, -91)
 ItemIcon = ExtResource("227_4w1tx")
-NextNodes = {
-NodePath("../RuneArrow"): NodePath("Line2D")
-}
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/AdamantArrow"]
-points = PackedVector2Array(25.5, 25, -67.5, -28)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="RuneArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RuneArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 87.0
-offset_top = -159.29636
-offset_right = 138.0
-offset_bottom = -109.29636
-position_offset = Vector2(87, -159.29636)
+offset_left = 63.0
+offset_top = -144.0
+offset_right = 114.0
+offset_bottom = -94.0
+position_offset = Vector2(63, -144)
 ItemIcon = ExtResource("228_khllu")
-NextNodes = {
-NodePath("../AmathystArrow"): NodePath("Line2D"),
-NodePath("../Ava1"): NodePath("Line2D2")
-}
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RuneArrow"]
-points = PackedVector2Array(25.5, 25, -78.5, 50)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RuneArrow"]
-points = PackedVector2Array(25.5, 25, 11, 141)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="AmathystArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="AmathystArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -17.0
-offset_top = -134.29636
-offset_right = 34.0
-offset_bottom = -84.29636
-position_offset = Vector2(-17, -134.29636)
+offset_left = -41.0
+offset_top = -119.0
+offset_right = 10.0
+offset_bottom = -69.0
+position_offset = Vector2(-41, -119)
 ItemIcon = ExtResource("229_e1qi0")
-NextNodes = {
-NodePath("../DragonArrow"): NodePath("Line2D")
-}
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/AmathystArrow"]
-points = PackedVector2Array(25.5, 25, -48, 93)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DragonArrow" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="DragonArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -90.0
-offset_top = -66.29636
-offset_right = -40.0
-offset_bottom = -16.296356
-position_offset = Vector2(-90, -66.29636)
+offset_left = -114.0
+offset_top = -51.0
+offset_right = -64.0
+offset_bottom = -1.0
+position_offset = Vector2(-114, -51)
 ItemIcon = ExtResource("230_p3bv2")
-NextNodes = {
-NodePath("../RubyBolts"): NodePath("Line2D2"),
-NodePath("../DiamondBolts"): NodePath("Line2D3")
-}
+Cost = 1
 
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DragonArrow"]
-points = PackedVector2Array(25, 25, -82, 60.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DragonArrow"]
-points = PackedVector2Array(25, 25, 55, 114.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="RubyBolts" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RubyBolts" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -197.0
-offset_top = -31.296356
-offset_right = -147.0
-offset_bottom = 19.703644
-position_offset = Vector2(-197, -31.296356)
+offset_left = -221.0
+offset_top = -16.0
+offset_right = -171.0
+offset_bottom = 35.0
+position_offset = Vector2(-221, -16)
 ItemIcon = ExtResource("274_uq243")
+Cost = 1
 
-[node name="DiamondBolts" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DiamondBolts" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -60.0
-offset_top = 22.703644
-offset_right = -10.0
-offset_bottom = 73.70364
-position_offset = Vector2(-60, 22.703644)
+offset_left = -84.0
+offset_top = 38.0
+offset_right = -34.0
+offset_bottom = 89.0
+position_offset = Vector2(-84, 38)
 ItemIcon = ExtResource("275_fvwem")
+Cost = 1
 
-[node name="LeatherGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="LeatherGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 485.0
-offset_top = 283.70364
-offset_right = 535.0
-offset_bottom = 333.70364
-position_offset = Vector2(485, 283.70364)
+offset_left = 464.0
+offset_top = 296.2964
+offset_right = 514.0
+offset_bottom = 346.2964
+position_offset = Vector2(464, 296.2964)
 ItemIcon = ExtResource("231_if2br")
-NextNodes = {
-NodePath("../BronzeGloves"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../BronzeGloves")]
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/LeatherGloves"]
-points = PackedVector2Array(25, 25, 103, -43)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="BronzeGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BronzeGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 563.0
-offset_top = 215.70364
-offset_right = 613.0
-offset_bottom = 265.70364
-position_offset = Vector2(563, 215.70364)
+offset_left = 541.0
+offset_top = 227.29639
+offset_right = 591.0
+offset_bottom = 277.2964
+position_offset = Vector2(541, 227.29639)
 ItemIcon = ExtResource("232_7xt71")
-NextNodes = {
-NodePath("../IronGloves"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../IronGloves")]
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/BronzeGloves"]
-points = PackedVector2Array(25, 25, 76, -88)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="IronGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="IronGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 614.0
-offset_top = 102.70364
-offset_right = 664.0
-offset_bottom = 152.70364
-position_offset = Vector2(614, 102.70364)
+offset_left = 591.0
+offset_top = 118.29639
+offset_right = 641.0
+offset_bottom = 168.29639
+position_offset = Vector2(591, 118.29639)
 ItemIcon = ExtResource("233_f22gq")
-NextNodes = {
-NodePath("../SteelGloves"): NodePath("Line2D"),
-NodePath("../AntiDragonShield"): NodePath("Line2D2")
-}
+NextNodes = [NodePath("../SteelGloves"), NodePath("../AntiDragonShield")]
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/IronGloves"]
-points = PackedVector2Array(25, 25, 96, -91)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/IronGloves"]
-points = PackedVector2Array(25, 25, 107.00012, 181)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="SteelGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="SteelGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 685.0
-offset_top = -13.296356
-offset_right = 735.0
-offset_bottom = 36.703644
-position_offset = Vector2(685, -13.296356)
+offset_left = 661.0
+offset_top = 2.0
+offset_right = 711.0
+offset_bottom = 52.0
+position_offset = Vector2(661, 2)
 ItemIcon = ExtResource("234_26864")
-NextNodes = {
-NodePath("../BlackGloves"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../BlackGloves")]
+Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SteelGloves"]
-points = PackedVector2Array(25, 25, 93, -31)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="BlackGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BlackGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 753.0
-offset_top = -69.29636
-offset_right = 803.0
-offset_bottom = -19.296356
-position_offset = Vector2(753, -69.29636)
+offset_left = 729.0
+offset_top = -54.0
+offset_right = 779.0
+offset_bottom = -4.0
+position_offset = Vector2(729, -54)
 ItemIcon = ExtResource("235_8jnh4")
-NextNodes = {
-NodePath("../MithrilGloves"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../MithrilGloves")]
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/BlackGloves"]
-points = PackedVector2Array(25, 25, 106, 25)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="MithrilGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MithrilGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = 834.0
-offset_top = -69.29636
+offset_top = -42.0
 offset_right = 884.0
-offset_bottom = -19.296356
-position_offset = Vector2(834, -69.29636)
+offset_bottom = 8.0
+position_offset = Vector2(834, -42)
 ItemIcon = ExtResource("236_6vb1k")
-NextNodes = {
-NodePath("../AdamantGloves"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../AdamantGloves")]
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/MithrilGloves"]
-points = PackedVector2Array(25, 25, 109, 60)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="AdamantGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="AdamantGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 918.0
-offset_top = -34.296356
-offset_right = 968.0
-offset_bottom = 15.703644
-position_offset = Vector2(918, -34.296356)
+offset_left = 901.0
+offset_top = 13.0
+offset_right = 951.0
+offset_bottom = 63.0
+position_offset = Vector2(901, 13)
 ItemIcon = ExtResource("237_jjbne")
-NextNodes = {
-NodePath("../RuneGloves"): NodePath("Line2D")
-}
+NextNodes = [NodePath("../RuneGloves")]
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/AdamantGloves"]
-points = PackedVector2Array(25, 25, 7, 147)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="RuneGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RuneGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 900.0
-offset_top = 87.70364
-offset_right = 950.0
-offset_bottom = 137.70364
-position_offset = Vector2(900, 87.70364)
+offset_left = 862.0
+offset_top = 98.29639
+offset_right = 912.0
+offset_bottom = 148.29639
+position_offset = Vector2(862, 98.29639)
 ItemIcon = ExtResource("238_s7vad")
-NextNodes = {
-NodePath("../DragonGloves"): NodePath("Line2D"),
-NodePath("../VoidGloves"): NodePath("Line2D2")
-}
+NextNodes = [NodePath("../DragonGloves"), NodePath("../VoidGloves")]
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RuneGloves"]
-points = PackedVector2Array(25, 25, -17, 119)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RuneGloves"]
-points = PackedVector2Array(25, 25, 95, 28)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DragonGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="DragonGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 858.0
-offset_top = 181.70364
-offset_right = 908.0
-offset_bottom = 231.70364
-position_offset = Vector2(858, 181.70364)
+offset_left = 823.0
+offset_top = 194.29639
+offset_right = 873.0
+offset_bottom = 244.29639
+position_offset = Vector2(823, 194.29639)
 ItemIcon = ExtResource("239_rvsj3")
-NextNodes = {
-NodePath("../BarrowsGloves"): NodePath("Line2D"),
-NodePath("../BurningClaws"): NodePath("Line2D2")
-}
+NextNodes = [NodePath("../BarrowsGloves"), NodePath("../BurningClaws")]
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DragonGloves"]
-points = PackedVector2Array(25, 25, -56, -63)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DragonGloves"]
-points = PackedVector2Array(25, 25, 83.5, 111.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="BarrowsGloves" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="BarrowsGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 777.0
-offset_top = 93.70364
-offset_right = 827.0
-offset_bottom = 143.70364
-position_offset = Vector2(777, 93.70364)
+offset_left = 753.0
+offset_top = 109.0
+offset_right = 803.0
+offset_bottom = 159.0
+position_offset = Vector2(753, 109)
 ItemIcon = ExtResource("240_8pj8q")
 
-[node name="VoidTop" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1087.0
-offset_top = -18.296478
-offset_right = 1137.0
-offset_bottom = 31.703522
-position_offset = Vector2(1087, -18.296478)
-ItemIcon = ExtResource("241_f22gq")
-NextNodes = {
-NodePath("../VoidSeal"): NodePath("Line2D")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidTop"]
-points = PackedVector2Array(25, 25, 206, 133)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="VoidGloves" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 970.0
-offset_top = 90.70364
-offset_right = 1020.0
-offset_bottom = 140.70364
-position_offset = Vector2(970, 90.70364)
-ItemIcon = ExtResource("242_26864")
-NextNodes = {
-NodePath("../VoidMelee"): NodePath("Line2D"),
-NodePath("../Voidmagic"): NodePath("Line2D2"),
-NodePath("../VoidRange"): NodePath("Line2D3"),
-NodePath("../VoidMace"): NodePath("Line2D4"),
-NodePath("../VoidTop"): NodePath("Line2D5"),
-NodePath("../VoidBottom"): NodePath("Line2D6")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidGloves"]
-points = PackedVector2Array(25, 25, 140, -153.00012)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidGloves"]
-points = PackedVector2Array(25, 25, 138, 175.99988)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidGloves"]
-points = PackedVector2Array(25, 25, 140, -15.000122)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D4" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidGloves"]
-points = PackedVector2Array(25, 25, 141, 112.99988)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D5" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidGloves"]
-points = PackedVector2Array(25, 25, 142, -84.00012)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D6" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidGloves"]
-points = PackedVector2Array(25, 25, 138, 52.999878)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="VoidBottom" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1083.0
-offset_top = 118.70352
-offset_right = 1133.0
-offset_bottom = 168.70352
-position_offset = Vector2(1083, 118.70352)
-ItemIcon = ExtResource("243_8jnh4")
-NextNodes = {
-NodePath("../VoidSeal"): NodePath("Line2D")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidBottom"]
-points = PackedVector2Array(25, 25, 210, -4)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="VoidMelee" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1085.0
-offset_top = -87.29648
-offset_right = 1135.0
-offset_bottom = -37.29648
-position_offset = Vector2(1085, -87.29648)
-ItemIcon = ExtResource("244_6vb1k")
-NextNodes = {
-NodePath("../VoidSeal"): NodePath("Line2D")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidMelee"]
-points = PackedVector2Array(25, 25, 208, 202)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Voidmagic" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1083.0
-offset_top = 241.70352
-offset_right = 1133.0
-offset_bottom = 291.70352
-position_offset = Vector2(1083, 241.70352)
-ItemIcon = ExtResource("245_jjbne")
-NextNodes = {
-NodePath("../VoidSeal"): NodePath("Line2D")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/Voidmagic"]
-points = PackedVector2Array(25, 25, 210, -127)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="VoidRange" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1085.0
-offset_top = 50.70352
-offset_right = 1135.0
-offset_bottom = 100.70352
-position_offset = Vector2(1085, 50.70352)
-ItemIcon = ExtResource("246_s7vad")
-NextNodes = {
-NodePath("../VoidSeal"): NodePath("Line2D")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidRange"]
-points = PackedVector2Array(25, 25, 208, 64)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="VoidSeal" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1268.0
-offset_top = 89.70352
-offset_right = 1318.0
-offset_bottom = 139.70352
-position_offset = Vector2(1268, 89.70352)
-ItemIcon = ExtResource("247_rvsj3")
-NextNodes = {
-NodePath("../EliteVoidTop"): NodePath("Line2D2"),
-NodePath("../EliteVoidBottom"): NodePath("Line2D")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidSeal"]
-points = PackedVector2Array(25, 25, 114, -23)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidSeal"]
-points = PackedVector2Array(25, 25, 99, 87)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="VoidMace" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1086.0
-offset_top = 178.70352
-offset_right = 1136.0
-offset_bottom = 228.70352
-position_offset = Vector2(1086, 178.70352)
-ItemIcon = ExtResource("248_8pj8q")
-NextNodes = {
-NodePath("../VoidSeal"): NodePath("Line2D")
-}
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/VoidMace"]
-points = PackedVector2Array(25, 25, 207, -64)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="EliteVoidTop" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1342.0
-offset_top = 151.70352
-offset_right = 1392.0
-offset_bottom = 201.70352
-position_offset = Vector2(1342, 151.70352)
-ItemIcon = ExtResource("249_rjsjs")
-
-[node name="EliteVoidBottom" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 1357.0
-offset_top = 41.70352
-offset_right = 1407.0
-offset_bottom = 91.70352
-position_offset = Vector2(1357, 41.70352)
-ItemIcon = ExtResource("250_uemax")
-
-[node name="StrengthPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 806.0
-offset_top = 383.70364
-offset_right = 856.0
-offset_bottom = 433.70364
-position_offset = Vector2(806, 383.70364)
-ItemIcon = ExtResource("251_21y2k")
-NextNodes = {
-NodePath("../CombatPot"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/StrengthPot"]
-points = PackedVector2Array(25, 25, -96, 120)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="attack pot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 566.0
-offset_top = 389.70364
-offset_right = 616.0
-offset_bottom = 439.70364
-position_offset = Vector2(566, 389.70364)
-ItemIcon = ExtResource("252_pgs3b")
-NextNodes = {
-NodePath("../CombatPot"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/attack pot"]
-points = PackedVector2Array(25, 25, 144, 114)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="CombatPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 685.0
-offset_top = 478.70364
-offset_right = 735.0
-offset_bottom = 528.7036
-position_offset = Vector2(685, 478.70364)
-ItemIcon = ExtResource("253_5mesw")
-NextNodes = {
-NodePath("../SuperDefencepot"): NodePath("Line2D2"),
-NodePath("../SuperStrengthPot"): NodePath("Line2D3"),
-NodePath("../SuperAttack"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/CombatPot"]
-points = PackedVector2Array(25, 25, -93, 131.00003)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/CombatPot"]
-points = PackedVector2Array(25, 25, 18, 137.99997)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/CombatPot"]
-points = PackedVector2Array(25, 25, 119, 133.00003)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="SuperAttack" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 567.0
-offset_top = 584.7036
-offset_right = 617.0
-offset_bottom = 634.70374
-position_offset = Vector2(567, 584.7036)
-ItemIcon = ExtResource("254_nm6pc")
-NextNodes = {
-NodePath("../SuperCombatPot"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperAttack"]
-points = PackedVector2Array(25, 25.000061, 137, 151)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="SuperDefencepot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 678.0
-offset_top = 591.7036
-offset_right = 728.0
-offset_bottom = 641.7036
-position_offset = Vector2(678, 591.7036)
-ItemIcon = ExtResource("255_j1ib5")
-NextNodes = {
-NodePath("../SuperCombatPot"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperDefencepot"]
-points = PackedVector2Array(25, 25, 26, 144)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="SuperCombatPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 679.0
-offset_top = 710.7036
-offset_right = 729.0
-offset_bottom = 760.7036
-position_offset = Vector2(679, 710.7036)
-ItemIcon = ExtResource("256_g5ode")
-NextNodes = {
-NodePath("../DivineSuperAttack"): NodePath("Line2D"),
-NodePath("../DivineSuperDefencePot"): NodePath("Line2D2"),
-NodePath("../DivineSuperStrengthPot"): NodePath("Line2D3"),
-NodePath("../magicPot"): NodePath("Line2D5"),
-NodePath("../RangingPot"): NodePath("Line2D4")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperCombatPot"]
-points = PackedVector2Array(25, 25, -70.5, 120.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperCombatPot"]
-points = PackedVector2Array(25, 25, 26.5, 109.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D3" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperCombatPot"]
-points = PackedVector2Array(25, 25, 142.5, 116.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D4" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperCombatPot"]
-points = PackedVector2Array(25, 25, -84, 25)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D5" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperCombatPot"]
-points = PackedVector2Array(25, 25, 137, 18)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_group_ = true
-metadata/_edit_lock_ = true
-
-[node name="magicPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 791.0
-offset_top = 703.7036
-offset_right = 841.0
-offset_bottom = 753.7036
-position_offset = Vector2(791, 703.7036)
-ItemIcon = ExtResource("257_k8m32")
-NextNodes = {
-NodePath("../DivineMagicPot"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/magicPot"]
-points = PackedVector2Array(25, 25, 110.5, 29.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DivineMagicPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 876.0
-offset_top = 707.7036
-offset_right = 927.0
-offset_bottom = 758.7036
-position_offset = Vector2(876, 707.7036)
-ItemIcon = ExtResource("258_gode4")
-NextNodes = {
-NodePath("../ImbuedHeart"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DivineMagicPot"]
-points = PackedVector2Array(25.5, 25.5, 122.5, 24.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="ImbuedHeart" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 973.0
-offset_top = 706.7036
-offset_right = 1024.0
-offset_bottom = 757.7036
-position_offset = Vector2(973, 706.7036)
-ItemIcon = ExtResource("259_yuii8")
-NextNodes = {
-NodePath("../Saturatedheart"): NodePath("Line2D")
-}
-Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/ImbuedHeart"]
-points = PackedVector2Array(25.5, 25.5, 115.5, 27.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Saturatedheart" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="VoidTop" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = 1063.0
-offset_top = 708.7036
-offset_right = 1114.0
-offset_bottom = 759.7036
-position_offset = Vector2(1063, 708.7036)
+offset_top = -3.0002441
+offset_right = 1113.0
+offset_bottom = 46.999756
+position_offset = Vector2(1063, -3.0002441)
+ItemIcon = ExtResource("241_f22gq")
+NextNodes = [NodePath("../VoidSeal")]
+
+[node name="VoidGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 961.0
+offset_top = 103.29639
+offset_right = 1011.0
+offset_bottom = 153.29639
+position_offset = Vector2(961, 103.29639)
+ItemIcon = ExtResource("242_26864")
+NextNodes = [NodePath("../VoidTop"), NodePath("../VoidBottom"), NodePath("../VoidMelee"), NodePath("../Voidmagic"), NodePath("../VoidRange"), NodePath("../VoidMace")]
+
+[node name="VoidBottom" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1059.0
+offset_top = 133.99976
+offset_right = 1109.0
+offset_bottom = 183.99976
+position_offset = Vector2(1059, 133.99976)
+ItemIcon = ExtResource("243_8jnh4")
+NextNodes = [NodePath("../VoidSeal")]
+
+[node name="VoidMelee" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1061.0
+offset_top = -72.0
+offset_right = 1111.0
+offset_bottom = -22.0
+position_offset = Vector2(1061, -72)
+ItemIcon = ExtResource("244_6vb1k")
+NextNodes = [NodePath("../VoidSeal")]
+
+[node name="Voidmagic" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1059.0
+offset_top = 256.99976
+offset_right = 1109.0
+offset_bottom = 306.99976
+position_offset = Vector2(1059, 256.99976)
+ItemIcon = ExtResource("245_jjbne")
+NextNodes = [NodePath("../VoidSeal")]
+
+[node name="VoidRange" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1061.0
+offset_top = 65.999756
+offset_right = 1111.0
+offset_bottom = 115.999756
+position_offset = Vector2(1061, 65.999756)
+ItemIcon = ExtResource("246_s7vad")
+NextNodes = [NodePath("../VoidSeal")]
+
+[node name="VoidSeal" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1203.0
+offset_top = 102.29639
+offset_right = 1253.0
+offset_bottom = 152.29639
+position_offset = Vector2(1203, 102.29639)
+ItemIcon = ExtResource("247_rvsj3")
+NextNodes = [NodePath("../EliteVoidTop"), NodePath("../EliteVoidBottom")]
+EnablesRquired = 6
+
+[node name="VoidMace" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1062.0
+offset_top = 193.99976
+offset_right = 1112.0
+offset_bottom = 243.99976
+position_offset = Vector2(1062, 193.99976)
+ItemIcon = ExtResource("248_8pj8q")
+NextNodes = [NodePath("../VoidSeal")]
+
+[node name="EliteVoidTop" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1318.0
+offset_top = 166.99976
+offset_right = 1368.0
+offset_bottom = 216.99976
+position_offset = Vector2(1318, 166.99976)
+ItemIcon = ExtResource("249_rjsjs")
+
+[node name="EliteVoidBottom" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1314.0
+offset_top = 54.296387
+offset_right = 1364.0
+offset_bottom = 104.29639
+position_offset = Vector2(1314, 54.296387)
+ItemIcon = ExtResource("250_uemax")
+
+[node name="StrengthPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 399.0
+offset_right = 832.0
+offset_bottom = 449.0
+position_offset = Vector2(782, 399)
+ItemIcon = ExtResource("251_21y2k")
+NextNodes = [null]
+Cost = 1
+
+[node name="attack pot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 542.0
+offset_top = 405.0
+offset_right = 592.0
+offset_bottom = 455.0
+position_offset = Vector2(542, 405)
+ItemIcon = ExtResource("252_pgs3b")
+NextNodes = [null]
+Cost = 1
+
+[node name="CombatPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 661.0
+offset_top = 494.0
+offset_right = 711.0
+offset_bottom = 544.0
+position_offset = Vector2(661, 494)
+ItemIcon = ExtResource("253_5mesw")
+NextNodes = [null, null, null]
+EnablesRquired = 3
+Cost = 1
+
+[node name="SuperAttack" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 543.0
+offset_top = 600.0
+offset_right = 593.0
+offset_bottom = 650.0
+position_offset = Vector2(543, 600)
+ItemIcon = ExtResource("254_nm6pc")
+NextNodes = [null]
+Cost = 1
+
+[node name="SuperDefencepot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 659.0
+offset_top = 605.2964
+offset_right = 709.0
+offset_bottom = 655.2964
+position_offset = Vector2(659, 605.2964)
+ItemIcon = ExtResource("255_j1ib5")
+NextNodes = [null]
+Cost = 1
+
+[node name="SuperCombatPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 659.0
+offset_top = 725.2964
+offset_right = 709.0
+offset_bottom = 775.2964
+position_offset = Vector2(659, 725.2964)
+ItemIcon = ExtResource("256_g5ode")
+Cost = 1
+
+[node name="magicPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 767.0
+offset_top = 719.0
+offset_right = 817.0
+offset_bottom = 769.0
+position_offset = Vector2(767, 719)
+ItemIcon = ExtResource("257_k8m32")
+Cost = 1
+
+[node name="DivineMagicPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 852.0
+offset_top = 723.0
+offset_right = 903.0
+offset_bottom = 774.0
+position_offset = Vector2(852, 723)
+ItemIcon = ExtResource("258_gode4")
+Cost = 1
+
+[node name="ImbuedHeart" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 949.0
+offset_top = 722.0
+offset_right = 1000.0
+offset_bottom = 773.0
+position_offset = Vector2(949, 722)
+ItemIcon = ExtResource("259_yuii8")
+Cost = 1
+
+[node name="Saturatedheart" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 1039.0
+offset_top = 724.0
+offset_right = 1090.0
+offset_bottom = 775.0
+position_offset = Vector2(1039, 724)
 ItemIcon = ExtResource("260_ivnhw")
 Cost = 1
 
-[node name="RangingPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RangingPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 570.0
-offset_top = 710.7036
-offset_right = 620.0
-offset_bottom = 760.7036
-position_offset = Vector2(570, 710.7036)
+offset_left = 546.0
+offset_top = 726.0
+offset_right = 596.0
+offset_bottom = 776.0
+position_offset = Vector2(546, 726)
 ItemIcon = ExtResource("261_rae3k")
-NextNodes = {
-NodePath("../DivineRangingPot"): NodePath("Line2D"),
-NodePath("../BastionPot"): NodePath("Line2D2")
-}
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RangingPot"]
-points = PackedVector2Array(25, 25, -80.5, -62.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Line2D2" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/RangingPot"]
-points = PackedVector2Array(25, 25, -79, 25)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="BastionPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BastionPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 466.0
-offset_top = 710.7036
-offset_right = 516.0
-offset_bottom = 760.7036
-position_offset = Vector2(466, 710.7036)
+offset_left = 442.0
+offset_top = 726.0
+offset_right = 492.0
+offset_bottom = 776.0
+position_offset = Vector2(442, 726)
 ItemIcon = ExtResource("262_37kty")
-NextNodes = {
-NodePath("../Divinebastion"): NodePath("Line2D")
-}
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/BastionPot"]
-points = PackedVector2Array(25, 25, -76.5, 25.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="Divinebastion" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Divinebastion" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 364.0
-offset_top = 710.7036
-offset_right = 415.0
-offset_bottom = 761.7036
-position_offset = Vector2(364, 710.7036)
+offset_left = 340.0
+offset_top = 726.0
+offset_right = 391.0
+offset_bottom = 777.0
+position_offset = Vector2(340, 726)
 ItemIcon = ExtResource("263_885yc")
 Cost = 1
 
-[node name="DivineRangingPot" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DivineRangingPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 464.0
-offset_top = 622.7036
-offset_right = 515.0
-offset_bottom = 673.7036
-position_offset = Vector2(464, 622.7036)
+offset_left = 440.0
+offset_top = 638.0
+offset_right = 491.0
+offset_bottom = 689.0
+position_offset = Vector2(440, 638)
 ItemIcon = ExtResource("264_5imdm")
 Cost = 1
 
-[node name="DivineSuperAttack" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="DivineSuperAttack" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 583.0
-offset_top = 805.7036
-offset_right = 634.0
-offset_bottom = 856.7036
-position_offset = Vector2(583, 805.7036)
+offset_left = 559.0
+offset_top = 821.0
+offset_right = 610.0
+offset_bottom = 872.0
+position_offset = Vector2(559, 821)
 ItemIcon = ExtResource("265_yawk4")
-NextNodes = {
-NodePath("../DivineSupercombatPot"): NodePath("Line2D")
-}
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DivineSuperAttack"]
-points = PackedVector2Array(25.5, 25.5, 126.5, 129.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DivineSuperDefencePot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="DivineSuperDefencePot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 680.0
-offset_top = 794.7036
-offset_right = 731.0
-offset_bottom = 845.7036
-position_offset = Vector2(680, 794.7036)
+offset_left = 656.0
+offset_top = 810.0
+offset_right = 707.0
+offset_bottom = 861.0
+position_offset = Vector2(656, 810)
 ItemIcon = ExtResource("266_44fi5")
-NextNodes = {
-NodePath("../DivineSupercombatPot"): NodePath("Line2D")
-}
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DivineSuperDefencePot"]
-points = PackedVector2Array(25.5, 25.5, 29.5, 140.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DivineSuperStrengthPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="DivineSuperStrengthPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 796.0
-offset_top = 801.7036
-offset_right = 847.0
-offset_bottom = 852.7036
-position_offset = Vector2(796, 801.7036)
+offset_left = 772.0
+offset_top = 817.0
+offset_right = 823.0
+offset_bottom = 868.0
+position_offset = Vector2(772, 817)
 ItemIcon = ExtResource("267_d3eug")
-NextNodes = {
-NodePath("../DivineSupercombatPot"): NodePath("Line2D")
-}
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DivineSuperStrengthPot"]
-points = PackedVector2Array(25.5, 25.5, -86.5, 133.5)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DivineSupercombatPot" parent="TabContainer/Credits/Items/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DivineSupercombatPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 684.0
-offset_top = 909.7036
-offset_right = 735.0
-offset_bottom = 960.7036
-position_offset = Vector2(684, 909.7036)
+offset_left = 660.0
+offset_top = 925.0
+offset_right = 711.0
+offset_bottom = 976.0
+position_offset = Vector2(660, 925)
 ItemIcon = ExtResource("268_cwb7a")
 Cost = 1
 
-[node name="SuperStrengthPot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="SuperStrengthPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 779.0
-offset_top = 586.7036
-offset_right = 829.0
-offset_bottom = 636.70374
-position_offset = Vector2(779, 586.7036)
+offset_left = 778.0
+offset_top = 601.2964
+offset_right = 828.0
+offset_bottom = 651.2964
+position_offset = Vector2(778, 601.2964)
 ItemIcon = ExtResource("269_y5dcv")
-NextNodes = {
-NodePath("../SuperCombatPot"): NodePath("Line2D")
-}
+NextNodes = [null]
 Cost = 1
 
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/SuperStrengthPot"]
-points = PackedVector2Array(25, 25.000061, -75, 149)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
-
-[node name="DefencePot" parent="TabContainer/Credits/Items/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="DefencePot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 686.0
-offset_top = 370.70364
-offset_right = 736.0
-offset_bottom = 420.70364
-position_offset = Vector2(686, 370.70364)
+offset_left = 662.0
+offset_top = 386.0
+offset_right = 712.0
+offset_bottom = 436.0
+position_offset = Vector2(662, 386)
 ItemIcon = ExtResource("270_ler6j")
-NextNodes = {
-NodePath("../CombatPot"): NodePath("Line2D")
-}
+NextNodes = [null]
 Cost = 1
-
-[node name="Line2D" type="Line2D" parent="TabContainer/Credits/Items/GraphEdit/DefencePot"]
-points = PackedVector2Array(25, 25, 24, 133)
-width = 5.0
-default_color = Color(0.4, 0.4, 0.4, 1)
-antialiased = true
-metadata/_edit_lock_ = true
 
 [node name="LOAD" type="Button" parent="."]
 layout_mode = 1

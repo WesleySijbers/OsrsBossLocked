@@ -23,7 +23,13 @@ public partial class RewardNode : GraphElement
     private Godot.Collections.Array<RewardNode> _nextNodes = new();
 
     [Export]
-    Godot.Collections.Dictionary<RewardNode,Line2D> NextNodes = new Godot.Collections.Dictionary<RewardNode,Line2D>();
+    Godot.Collections.Array<RewardNode> NextNodes = new Godot.Collections.Array<RewardNode>();
+
+    bool IsUnlocked;
+
+
+    [Export]
+    int EnablesRquired =1;
 
 
 [Export]
@@ -56,28 +62,45 @@ public partial class RewardNode : GraphElement
 
     public void EnableNode()
     {
-        GetNode<ColorRect>("ColorRect").Color = new Godot.Color(0,0,0,0);
-        isEnabled= true;
+        EnablesRquired--;
+        if(EnablesRquired<=0)
+        {
+            GetNode<ColorRect>("ColorRect").Color = new Godot.Color(0,0,0,0);
+            isEnabled= true;
+        }
+        QueueRedraw();
     }
 
        public void unlockNode()
     {
         GetNode<ColorRect>("ColorRect").Color = new Godot.Color(1,1,1,0.5f);
 
-        foreach(RewardNode node in NextNodes.Keys)
+        foreach(RewardNode node in NextNodes)
         {
             node.EnableNode();
+        }
+        IsUnlocked=true;
+        QueueRedraw();
+    }
+
+    public override void _Draw()
+    {
+        base._Draw();
+        foreach(RewardNode node in NextNodes)
+        {
+            if (!Node.IsInstanceValid(node)) continue;
+
+            Godot.Color LineColor = IsUnlocked? new Godot.Color(1,1,1,1) : new Godot.Color(0.4f,0.4f,0.4f,1);
+            DrawLine(Size/2,node.PositionOffset - PositionOffset + node.Size/2,LineColor,5,true);
         }
     }
 
     public override void _Process(double delta)
     {
         base._Process(delta);
-        foreach(RewardNode node in NextNodes.Keys)
+        if(Engine.IsEditorHint())
         {
-            NextNodes[node].SetPointPosition(0,Size/2);
-            NextNodes[node].SetPointPosition(1,node.PositionOffset - PositionOffset + node.Size/2);
-            NextNodes[node].DefaultColor = node.isEnabled ? new Godot.Color(1,1,1,1) : new Godot.Color(0.4f,0.4f,0.4f,1);
+            QueueRedraw();
         }
     }
 
