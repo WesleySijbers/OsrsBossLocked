@@ -16,6 +16,9 @@ public partial class GameManger : Control
     [Export]
     Button LoadButton;
 
+     [Export]
+     RewardDetails rewards;
+
 
     public override void _Ready()
     {
@@ -25,14 +28,20 @@ public partial class GameManger : Control
         bossDisplay.SpendCredits += DecreaseCredit;
         OnCreditsUpdated+= RefreshCredits;
 
+        rewards.unlockNodeAttempt += HasCredits;
+        rewards.PayCredits += DecreaseCredit;
+
 
         SaveButton.Pressed += SaveData;
         LoadButton.Pressed += LoadSaveData;
+
+        RefreshCredits(Credits);
     }
 
     private void RefreshCredits(int obj)
     {
         bossDisplay.CreditsCount.Text = "Credits : " + Credits.ToString();
+        rewards.CreditsCounter.Text = "Credits : " + Credits.ToString();
     }
 
     private void IncreaseCredit(int amount)
@@ -52,9 +61,9 @@ public partial class GameManger : Control
         return Credits;
     }
 
-    public bool HasCredits()
+    public bool HasCredits(int amount)
     {
-        return Credits > 0;
+        return Credits >= amount;
     }
 
     

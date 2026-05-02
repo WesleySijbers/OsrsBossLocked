@@ -35,7 +35,7 @@ public partial class BossDisplay : Panel
 
     public event Action<int>  IncreaseCredits;
     public event Action<int> SpendCredits;
-    public event Func<bool> CheckCanSpendCredits;
+    public event Func<int,bool> CheckCanSpendCredits;
 
     public override void _Ready()
     {
@@ -62,7 +62,7 @@ public partial class BossDisplay : Panel
 
     private void OnBossUnlocked()
     {
-        bool? success = CheckCanSpendCredits?.Invoke();
+        bool? success = CheckCanSpendCredits?.Invoke(1);
         if(success == false) return;
 
         SpendCredits?.Invoke(1);

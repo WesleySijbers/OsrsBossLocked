@@ -1,0 +1,44 @@
+[gd_scene load_steps=3 format=3 uid="uid://djwpqmmuol27b"]
+
+[ext_resource type="Texture2D" uid="uid://cvkx282b62qji" path="res://assets/ItemIcons/BossIcons/BG.png" id="1_jmdij"]
+[ext_resource type="Script" uid="uid://bujsl4q4ode8e" path="res://Scripts/CS/RewardNode.cs" id="1_ntoqt"]
+
+[node name="GraphElement" type="GraphElement"]
+z_as_relative = false
+offset_left = 43.0
+offset_top = 45.0
+offset_right = 93.0
+offset_bottom = 95.0
+draggable = false
+script = ExtResource("1_ntoqt")
+Cost = 0
+
+[node name="IconContainer" type="AspectRatioContainer" parent="."]
+z_index = 1
+layout_mode = 2
+
+[node name="BG" type="TextureRect" parent="IconContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_jmdij")
+stretch_mode = 4
+
+[node name="Padding" type="MarginContainer" parent="IconContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Icon" type="TextureRect" parent="IconContainer/Padding"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+stretch_mode = 4
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = 2
+layout_mode = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.3647059)
