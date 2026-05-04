@@ -1,4 +1,4 @@
-[gd_scene load_steps=692 format=3 uid="uid://11epao7oc83w"]
+[gd_scene load_steps=825 format=3 uid="uid://11epao7oc83w"]
 
 [ext_resource type="PackedScene" uid="uid://dck7csxc1c367" path="res://BossButton.tscn" id="1_glv2v"]
 [ext_resource type="Script" uid="uid://qtlhh0277p0u" path="res://GameManger.cs" id="1_marsu"]
@@ -52,6 +52,7 @@
 [ext_resource type="Resource" uid="uid://qj74fh43gyin" path="res://assets/ItemDropAssets/Tempoross/SPiritAnglerTop.tres" id="26_ep5lf"]
 [ext_resource type="Resource" uid="uid://c7yja3jk6fopu" path="res://assets/ItemDropAssets/Tempoross/SpiritAnglerWaders.tres" id="27_sh8xt"]
 [ext_resource type="Resource" uid="uid://bdpgunjwxx6v4" path="res://assets/ItemDropAssets/Tempoross/SpiritAnglerBoots.tres" id="28_h7qxs"]
+[ext_resource type="Resource" uid="uid://cxh4eura50ep0" path="res://assets/ItemDropAssets/Tempoross/TinyTempor.tres" id="29_rrjbx"]
 [ext_resource type="Texture2D" uid="uid://n35phnt3dv35" path="res://assets/ItemIcons/BossIcons/Pet_kree'arra.png" id="30_fykug"]
 [ext_resource type="Resource" uid="uid://c63rjnhbc3lpc" path="res://assets/ItemDropAssets/Obor/GiantClub.tres" id="30_vq823"]
 [ext_resource type="Texture2D" uid="uid://d1ryytmhswrpd" path="res://assets/ItemIcons/BossIcons/Scorpia's_offspring.png" id="32_wrbn1"]
@@ -61,6 +62,7 @@
 [ext_resource type="Texture2D" uid="uid://bp0kucbc34r6b" path="res://assets/ItemIcons/BossIcons/Vet'ion_jr..png" id="34_mplfx"]
 [ext_resource type="Texture2D" uid="uid://d6dmh6rrtbgp" path="res://assets/ItemIcons/BossIcons/Venenatis_spiderling.png" id="35_gyych"]
 [ext_resource type="Resource" uid="uid://bgh5is5yalph1" path="res://assets/ItemDropAssets/DerangedArchaeologist/SteelRing.tres" id="36_evvf3"]
+[ext_resource type="Resource" uid="uid://biff5rrh6kcgj" path="res://assets/ItemDropAssets/Giant Mole/babyMole.tres" id="36_s6jpq"]
 [ext_resource type="Texture2D" uid="uid://dp1mpdqrbdwmh" path="res://assets/ItemIcons/BossIcons/Callisto_cub.png" id="36_xncey"]
 [ext_resource type="Texture2D" uid="uid://cx1rqekb18w8v" path="res://assets/ItemIcons/BossIcons/Pet_dagannoth_supreme.png" id="37_skfvt"]
 [ext_resource type="Texture2D" uid="uid://jq7kxdu3wgvr" path="res://assets/ItemIcons/BossIcons/Noon.png" id="38_nn00d"]
@@ -132,6 +134,7 @@
 [ext_resource type="Texture2D" uid="uid://dr4yg7s7a8dbc" path="res://assets/ItemIcons/UIIcons/A_small_key.png" id="76_ytdkf"]
 [ext_resource type="Resource" uid="uid://cgpt42vs0ugt2" path="res://assets/ItemDropAssets/Hespori/AttasSeed.tres" id="78_xnlf2"]
 [ext_resource type="Resource" uid="uid://d0bkr4yugcns" path="res://assets/ItemDropAssets/Hespori/iasorSeed.tres" id="79_3may0"]
+[ext_resource type="Resource" uid="uid://dv6186d175qkt" path="res://assets/ItemDropAssets/Hueycoatl/Huberte.tres" id="79_s6jpq"]
 [ext_resource type="Resource" uid="uid://bkwa0rxmtqrca" path="res://assets/ItemDropAssets/Hespori/KronosSeed.tres" id="80_obdul"]
 [ext_resource type="Resource" uid="uid://bxfd68cvn2eqd" path="res://assets/ItemDropAssets/Hespori/CompostBucket.tres" id="81_aon1w"]
 [ext_resource type="Resource" uid="uid://b7bth52cgf4h8" path="res://assets/ItemDropAssets/CrazyArchaeologist/OdiumShard2.tres" id="83_qeds0"]
@@ -141,16 +144,20 @@
 [ext_resource type="Resource" uid="uid://b3qo2640sq14j" path="res://assets/ItemDropAssets/ChaosFanatic/OdiumShard1.tres" id="88_pxy3g"]
 [ext_resource type="Resource" uid="uid://da7ueavtpyr3l" path="res://assets/ItemDropAssets/Kraken/krakententacle.tres" id="90_biiag"]
 [ext_resource type="Resource" uid="uid://bflcyn1ytr2ff" path="res://assets/ItemDropAssets/Kraken/TridentOfTheSeas.tres" id="91_05tku"]
+[ext_resource type="Resource" uid="uid://c1vsvnwjwoc7j" path="res://assets/ItemDropAssets/ChaosElemental/PetChaosElelemtal.tres" id="92_sfwua"]
 [ext_resource type="Resource" uid="uid://dgvpitlk0up0u" path="res://assets/ItemDropAssets/Sarachnis/SarachnisCudgel.tres" id="93_fkiyk"]
 [ext_resource type="Resource" uid="uid://61he6rkafcic" path="res://assets/ItemDropAssets/Sarachnis/PristineSpiderSilk.tres" id="94_cwp32"]
 [ext_resource type="Resource" uid="uid://bmo4xcnc5e3h6" path="res://assets/ItemDropAssets/Sarachnis/GiantEggSack.tres" id="95_6ibml"]
+[ext_resource type="Resource" uid="uid://cs4vmnp8ibd2" path="res://assets/ItemDropAssets/Kraken/PetKraken.tres" id="96_hp6l0"]
 [ext_resource type="Resource" uid="uid://bcpxkmmf02d8u" path="res://assets/ItemDropAssets/ShellbaneGryphon/BellesFolly.tres" id="97_tldl8"]
 [ext_resource type="Resource" uid="uid://cly0wxdqgksa5" path="res://assets/ItemDropAssets/ShellbaneGryphon/GryphonFeather.tres" id="98_xnuy3"]
 [ext_resource type="Resource" uid="uid://blxccf6cbtjcc" path="res://assets/ItemDropAssets/KingBlackDragon/KbdHeads.tres" id="100_c0c5d"]
+[ext_resource type="Resource" uid="uid://d24x7l4r3l8b4" path="res://assets/ItemDropAssets/Sarachnis/Sraracha.tres" id="101_c11pv"]
 [ext_resource type="Resource" uid="uid://blph4m42om1gs" path="res://assets/ItemDropAssets/_generic/DragonPickaxe.tres" id="101_hoo0a"]
 [ext_resource type="Resource" uid="uid://dhbca7spig0ob" path="res://assets/ItemDropAssets/_generic/DraconicVisage.tres" id="102_iiua1"]
 [ext_resource type="Resource" uid="uid://dh2cb7k7h43he" path="res://assets/ItemDropAssets/KingBlackDragon/PrinceBlackDragon.tres" id="103_6qke2"]
 [ext_resource type="Resource" uid="uid://n675hxsfn1ck" path="res://assets/ItemDropAssets/Zalcano/CrystalToolSeed.tres" id="105_8um1n"]
+[ext_resource type="Resource" uid="uid://bbgmn7kravb6s" path="res://assets/ItemDropAssets/ShellbaneGryphon/Gull.tres" id="105_ftk7n"]
 [ext_resource type="Resource" uid="uid://dn3cv1w1afyp2" path="res://assets/ItemDropAssets/Zalcano/ZalcanoShard.tres" id="106_myh4s"]
 [ext_resource type="Resource" uid="uid://bxysu04e0g7ja" path="res://assets/ItemDropAssets/_generic/UncutOnyx.tres" id="107_5qs2s"]
 [ext_resource type="Resource" uid="uid://mux0ngt4pwcu" path="res://assets/ItemDropAssets/Zalcano/Smolcano.tres" id="108_s2bl2"]
@@ -163,6 +170,7 @@
 [ext_resource type="Resource" uid="uid://rwarkuwxa4bc" path="res://assets/ItemDropAssets/RoyalTitans/mysticVigour.tres" id="118_uf2n2"]
 [ext_resource type="Resource" uid="uid://bnmgor3kykx56" path="res://assets/ItemDropAssets/RoyalTitans/IceElementalStaffCrown.tres" id="119_xurl6"]
 [ext_resource type="Resource" uid="uid://cdfkctmfjpjfu" path="res://assets/ItemDropAssets/RoyalTitans/Deadeye.tres" id="120_hjwua"]
+[ext_resource type="Resource" uid="uid://b4st7jd4iq8ga" path="res://assets/ItemDropAssets/ThermonuclearSmokeDevil/petSmokeDevil.tres" id="120_uchpx"]
 [ext_resource type="Resource" uid="uid://c7hummlt2ripr" path="res://assets/ItemDropAssets/RoyalTitans/Bran.tres" id="121_ush3o"]
 [ext_resource type="Resource" uid="uid://dq60x2428meij" path="res://assets/ItemDropAssets/MoonsOfperil/Eclipse/AtlatlDart.tres" id="123_j3xfc"]
 [ext_resource type="Resource" uid="uid://biionw7qfot4e" path="res://assets/ItemDropAssets/MoonsOfperil/Eclipse/EclipseMoonAtlatl.tres" id="124_livak"]
@@ -207,6 +215,7 @@
 [ext_resource type="Resource" uid="uid://cwj32jwwhep4t" path="res://assets/ItemDropAssets/Nex/TorvaLegs.tres" id="168_aquj3"]
 [ext_resource type="Resource" uid="uid://ba0waicul44j8" path="res://assets/ItemDropAssets/Nex/AncientHilt.tres" id="169_wed7b"]
 [ext_resource type="Resource" uid="uid://fysjy38b875l" path="res://assets/ItemDropAssets/Nex/Nexling.tres" id="170_eminm"]
+[ext_resource type="Resource" uid="uid://dlip5e4mlkom6" path="res://assets/ItemDropAssets/KreeArra/PetKreeArra.tres" id="170_w77cc"]
 [ext_resource type="Resource" uid="uid://bpdrxc66i1miy" path="res://assets/ItemDropAssets/Scorpia/maledictionShard3.tres" id="172_upd3q"]
 [ext_resource type="Resource" uid="uid://crrw37lp312ar" path="res://assets/ItemDropAssets/Scorpia/OdiumShard3.tres" id="173_7lw36"]
 [ext_resource type="Resource" uid="uid://ba8ghx38calu8" path="res://assets/ItemDropAssets/_generic/Dragon2H.tres" id="174_5k0po"]
@@ -222,6 +231,7 @@
 [ext_resource type="Texture2D" uid="uid://7vlj51627r2v" path="res://assets/RewardItems/Icons/Ava's_attractor.png" id="217_y1fbs"]
 [ext_resource type="Texture2D" uid="uid://bv2baqi7xg4ed" path="res://assets/RewardItems/Icons/Arceuus_spellbook.png" id="218_hp6l0"]
 [ext_resource type="Texture2D" uid="uid://d07gfjunvoon0" path="res://assets/RewardItems/Icons/Ava's_accumulator.png" id="218_svgun"]
+[ext_resource type="Texture2D" uid="uid://jewk841xod0h" path="res://assets/RewardItems/Icons/Tumeken's_shadow.png" id="218_uu5u3"]
 [ext_resource type="Texture2D" uid="uid://yj0uvcrnwhc7" path="res://assets/RewardItems/Icons/Mithril_defender.png" id="218_vm52a"]
 [ext_resource type="Texture2D" uid="uid://daodtytthgybk" path="res://assets/RewardItems/Icons/Ava's_assembler.png" id="219_k6yq1"]
 [ext_resource type="Texture2D" uid="uid://dg62smlj0y3r" path="res://assets/RewardItems/Icons/Adamant_defender.png" id="219_qr1df"]
@@ -235,13 +245,9 @@
 [ext_resource type="Texture2D" uid="uid://dfgjq04otijxh" path="res://assets/RewardItems/Icons/Scorching_bow.png" id="224_1mm7m"]
 [ext_resource type="Texture2D" uid="uid://cu63j81q2mae" path="res://assets/RewardItems/Icons/Iron_arrow_5.png" id="224_6qefh"]
 [ext_resource type="Texture2D" uid="uid://cau4bsidmvevu" path="res://assets/RewardItems/Icons/Steel_arrow_5.png" id="225_ahqe7"]
-[ext_resource type="Texture2D" uid="uid://ctge4ycwg4yvp" path="res://assets/RewardItems/Icons/Ardougne_cloak_1.png" id="225_rrjbx"]
 [ext_resource type="Texture2D" uid="uid://copoburwfd2s5" path="res://assets/RewardItems/Icons/Mithril_arrow_5.png" id="226_eu17p"]
-[ext_resource type="Texture2D" uid="uid://dxm0sr1pjskyj" path="res://assets/RewardItems/Icons/Ardougne_cloak_2.png" id="226_s6jpq"]
 [ext_resource type="Texture2D" uid="uid://crc8g7o6ajurk" path="res://assets/RewardItems/Icons/Adamant_arrow_5.png" id="227_4w1tx"]
-[ext_resource type="Texture2D" uid="uid://cetyhniw34spx" path="res://assets/RewardItems/Icons/Ardougne_cloak_3.png" id="227_6r5l6"]
 [ext_resource type="Texture2D" uid="uid://c2pin55nngq5s" path="res://assets/RewardItems/Icons/Rune_arrow_5.png" id="228_khllu"]
-[ext_resource type="Texture2D" uid="uid://dol1rhv00jwqo" path="res://assets/RewardItems/Icons/Ardougne_cloak_4.png" id="228_kmjw6"]
 [ext_resource type="Texture2D" uid="uid://dvny4tscw51sk" path="res://assets/RewardItems/Icons/Amethyst_arrow_5.png" id="229_e1qi0"]
 [ext_resource type="Texture2D" uid="uid://dmjf1ltg0a4qu" path="res://assets/RewardItems/Icons/Falador_shield_1.png" id="229_kj5hv"]
 [ext_resource type="Texture2D" uid="uid://b2dbjpxu66hnc" path="res://assets/RewardItems/Icons/Falador_shield_2.png" id="230_7gpnt"]
@@ -251,27 +257,19 @@
 [ext_resource type="Texture2D" uid="uid://b68ta2p2tf56f" path="res://assets/RewardItems/Icons/Bronze_gloves.png" id="232_7xt71"]
 [ext_resource type="Texture2D" uid="uid://buudgxcdarjkq" path="res://assets/RewardItems/Icons/Falador_shield_4.png" id="232_sfwua"]
 [ext_resource type="Texture2D" uid="uid://cxdl5q55dgqmj" path="res://assets/RewardItems/Icons/Iron_gloves.png" id="233_f22gq"]
-[ext_resource type="Texture2D" uid="uid://cksm3huokwy3r" path="res://assets/RewardItems/Icons/Kandarin_headgear_1.png" id="233_hp6l0"]
 [ext_resource type="Texture2D" uid="uid://cdxs1v1o72a25" path="res://assets/ItemIcons/Fight_Caves/Fire_cape.png" id="234_7gpnt"]
 [ext_resource type="Texture2D" uid="uid://5s4c7onp5grx" path="res://assets/RewardItems/Icons/Steel_gloves.png" id="234_26864"]
-[ext_resource type="Texture2D" uid="uid://0q4tfg8lfnj1" path="res://assets/RewardItems/Icons/Kandarin_headgear_2.png" id="234_c11pv"]
 [ext_resource type="Texture2D" uid="uid://bm338t2s77o7a" path="res://assets/RewardItems/Icons/Black_gloves.png" id="235_8jnh4"]
 [ext_resource type="Texture2D" uid="uid://d3d1kdbjqws3x" path="res://assets/RewardItems/Icons/Iban's_staff.png" id="235_c11pv"]
-[ext_resource type="Texture2D" uid="uid://cx64fifko3su8" path="res://assets/RewardItems/Icons/Kandarin_headgear_3.png" id="235_ftk7n"]
 [ext_resource type="Texture2D" uid="uid://ngsoope3f6s" path="res://assets/RewardItems/Icons/Mithril_gloves.png" id="236_6vb1k"]
 [ext_resource type="Texture2D" uid="uid://cjfvwpmvvsdxm" path="res://assets/RewardItems/Icons/Apprentice_wand.png" id="236_ftk7n"]
-[ext_resource type="Texture2D" uid="uid://dhveyeq5ndpwk" path="res://assets/RewardItems/Icons/Kandarin_headgear_4.png" id="236_uchpx"]
 [ext_resource type="Texture2D" uid="uid://dahf8wuo6ycb0" path="res://assets/RewardItems/Icons/Adamant_gloves.png" id="237_jjbne"]
 [ext_resource type="Texture2D" uid="uid://cl2kl5f2exoqp" path="res://assets/RewardItems/Icons/Beginner_wand.png" id="237_uchpx"]
-[ext_resource type="Texture2D" uid="uid://c6iecyj1nsog" path="res://assets/RewardItems/Icons/Morytania_legs_1.png" id="237_w77cc"]
-[ext_resource type="Texture2D" uid="uid://b6nmhncw0cf3f" path="res://assets/RewardItems/Icons/Morytania_legs_2.png" id="238_8lb32"]
 [ext_resource type="Texture2D" uid="uid://bqmqi36dj2mdl" path="res://assets/RewardItems/Icons/Rune_gloves.png" id="238_s7vad"]
 [ext_resource type="Texture2D" uid="uid://cc01k1lquynnk" path="res://assets/RewardItems/Icons/Teacher_wand.png" id="238_w77cc"]
 [ext_resource type="Texture2D" uid="uid://b8282relumlbo" path="res://assets/RewardItems/Icons/Master_wand.png" id="239_8lb32"]
-[ext_resource type="Texture2D" uid="uid://bajg3jpmblkv5" path="res://assets/RewardItems/Icons/Morytania_legs_3.png" id="239_n0ek8"]
 [ext_resource type="Texture2D" uid="uid://cwfhe6enuc7ph" path="res://assets/RewardItems/Icons/Dragon_gloves.png" id="239_rvsj3"]
 [ext_resource type="Texture2D" uid="uid://bb47ks2ghuab1" path="res://assets/RewardItems/Icons/Barrows_gloves.png" id="240_8pj8q"]
-[ext_resource type="Texture2D" uid="uid://0gpkxdkuvd1f" path="res://assets/RewardItems/Icons/Morytania_legs_4.png" id="240_ixtw3"]
 [ext_resource type="Texture2D" uid="uid://bgt86jgn2m01x" path="res://assets/RewardItems/Icons/Burning_claws.png" id="240_n0ek8"]
 [ext_resource type="Texture2D" uid="uid://bgbv0ijivb7ok" path="res://assets/RewardItems/Icons/Rada's_blessing_1.png" id="241_f6xhr"]
 [ext_resource type="Texture2D" uid="uid://bdai4jxkrbyy2" path="res://assets/RewardItems/Icons/Void_knight_top.png" id="241_f22gq"]
@@ -289,30 +287,10 @@
 [ext_resource type="Texture2D" uid="uid://ct2u4da1rhs3x" path="res://assets/RewardItems/Icons/Void_knight_mace.png" id="248_8pj8q"]
 [ext_resource type="Texture2D" uid="uid://f0bv0whcufgl" path="res://assets/RewardItems/Icons/Elite_void_top.png" id="249_rjsjs"]
 [ext_resource type="Texture2D" uid="uid://bgge6weopi8mx" path="res://assets/RewardItems/Icons/Elite_void_robe.png" id="250_uemax"]
-[ext_resource type="Texture2D" uid="uid://bjb800qikdk2x" path="res://assets/RewardItems/Icons/Explorer's_ring_1.png" id="251_3yc0b"]
-[ext_resource type="Texture2D" uid="uid://infm68sec1i5" path="res://assets/RewardItems/Icons/Strength_potion(4).png" id="251_21y2k"]
-[ext_resource type="Texture2D" uid="uid://ds1pc15t024t7" path="res://assets/RewardItems/Icons/Explorer's_ring_2.png" id="252_by8td"]
-[ext_resource type="Texture2D" uid="uid://cr8y0mv0puh1y" path="res://assets/RewardItems/Icons/Attack_potion(4).png" id="252_pgs3b"]
-[ext_resource type="Texture2D" uid="uid://d3huqjyoyrfiv" path="res://assets/RewardItems/Icons/Combat_potion(4).png" id="253_5mesw"]
-[ext_resource type="Texture2D" uid="uid://dj42w7bqebng" path="res://assets/RewardItems/Icons/Explorer's_ring_3.png" id="253_r4l5y"]
-[ext_resource type="Texture2D" uid="uid://de4uttp5xeqp" path="res://assets/RewardItems/Icons/Explorer's_ring_4.png" id="254_a0suy"]
-[ext_resource type="Texture2D" uid="uid://ckh3y51apljx0" path="res://assets/RewardItems/Icons/Super_attack(4).png" id="254_nm6pc"]
-[ext_resource type="Texture2D" uid="uid://duxymtymei6ob" path="res://assets/RewardItems/Icons/Super_defence(4).png" id="255_j1ib5"]
-[ext_resource type="Texture2D" uid="uid://tcswl7iaukqu" path="res://assets/RewardItems/Icons/Super_combat_potion(4).png" id="256_g5ode"]
-[ext_resource type="Texture2D" uid="uid://ex8pevs0tymn" path="res://assets/RewardItems/Icons/Magic_potion(4).png" id="257_k8m32"]
-[ext_resource type="Texture2D" uid="uid://dv1ywd0p4q3" path="res://assets/RewardItems/Icons/Divine_magic_potion(4).png" id="258_gode4"]
+[ext_resource type="Texture2D" uid="uid://20uvwn30ubho" path="res://assets/RewardItems/Icons/Scythe_of_vitur.png" id="255_1mm7m"]
 [ext_resource type="Texture2D" uid="uid://dbsap110bkp1n" path="res://assets/RewardItems/Icons/Imbued_heart.png" id="259_yuii8"]
 [ext_resource type="Texture2D" uid="uid://7h0s3dvsljw6" path="res://assets/RewardItems/Icons/Saturated_heart.png" id="260_ivnhw"]
-[ext_resource type="Texture2D" uid="uid://216cyfnfi04l" path="res://assets/RewardItems/Icons/Ranging_potion(4).png" id="261_rae3k"]
-[ext_resource type="Texture2D" uid="uid://dapx3u7u5vbap" path="res://assets/RewardItems/Icons/Bastion_potion(4).png" id="262_37kty"]
-[ext_resource type="Texture2D" uid="uid://c6itxj1o8sdlp" path="res://assets/RewardItems/Icons/Divine_bastion_potion(4).png" id="263_885yc"]
-[ext_resource type="Texture2D" uid="uid://diqp2tlnpnxbb" path="res://assets/RewardItems/Icons/Divine_ranging_potion(4).png" id="264_5imdm"]
-[ext_resource type="Texture2D" uid="uid://hrbjny27jwmj" path="res://assets/RewardItems/Icons/Divine_super_attack_potion(4).png" id="265_yawk4"]
-[ext_resource type="Texture2D" uid="uid://dbvmjgij0yds4" path="res://assets/RewardItems/Icons/Divine_super_defence_potion(4).png" id="266_44fi5"]
-[ext_resource type="Texture2D" uid="uid://bu4v2ghgpa6yj" path="res://assets/RewardItems/Icons/Divine_super_strength_potion(4).png" id="267_d3eug"]
-[ext_resource type="Texture2D" uid="uid://cqp4x54me6trb" path="res://assets/RewardItems/Icons/Divine_super_combat_potion(4).png" id="268_cwb7a"]
-[ext_resource type="Texture2D" uid="uid://dqrmnv43gtwsl" path="res://assets/RewardItems/Icons/Super_strength(4).png" id="269_y5dcv"]
-[ext_resource type="Texture2D" uid="uid://dvicaqc03y3hd" path="res://assets/RewardItems/Icons/Defence_potion(4).png" id="270_ler6j"]
+[ext_resource type="Texture2D" uid="uid://h8ms0m6gptmo" path="res://assets/RewardItems/Icons/Twisted_bow.png" id="264_rrjbx"]
 [ext_resource type="Texture2D" uid="uid://146s3rulhhhl" path="res://assets/RewardItems/Icons/Ruby_dragon_bolts_(e)_5.png" id="274_uq243"]
 [ext_resource type="Texture2D" uid="uid://bbvnrtg3a87op" path="res://assets/RewardItems/Icons/Diamond_dragon_bolts_(e)_5.png" id="275_fvwem"]
 
@@ -2535,6 +2513,936 @@ Name = "Vardorvis Speed-Runner"
 Tier = 5
 metadata/_custom_type_script = "uid://cvvofdn8j1inh"
 
+[sub_resource type="Resource" id="Resource_uchpx"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric Veteran"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_w77cc"]
+script = ExtResource("11_oy6xi")
+Name = "Dancing with Statues"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_8lb32"]
+script = ExtResource("11_oy6xi")
+Name = "Blizzard Dodger"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_n0ek8"]
+script = ExtResource("11_oy6xi")
+Name = "Together We'll Fall"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ixtw3"]
+script = ExtResource("11_oy6xi")
+Name = "Perfectly Balanced"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_f6xhr"]
+script = ExtResource("11_oy6xi")
+Name = "Kill It with Fire"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3yc0b"]
+script = ExtResource("11_oy6xi")
+Name = "Mutta-diet"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_by8td"]
+script = ExtResource("11_oy6xi")
+Name = "Cryo No More"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_r4l5y"]
+script = ExtResource("11_oy6xi")
+Name = "Shayzien Specialist"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_a0suy"]
+script = ExtResource("11_oy6xi")
+Name = "Undying Raid Team"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_uq243"]
+script = ExtResource("11_oy6xi")
+Name = "Redemption Enthusiast"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_fvwem"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric (Solo) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_cexpb"]
+script = ExtResource("11_oy6xi")
+Name = "Stop Drop and Roll"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3fgw6"]
+script = ExtResource("11_oy6xi")
+Name = "No Time for Death"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_spkrm"]
+script = ExtResource("11_oy6xi")
+Name = "Undying Raider"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_kq445"]
+script = ExtResource("11_oy6xi")
+Name = "Playing with Lasers"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_r15k5"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric (5-Scale) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3b7lf"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Olm (Trio)"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_suda2"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric (Trio) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_t7f7l"]
+script = ExtResource("11_oy6xi")
+Name = "A Not So Special Lizard"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_nnlqo"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric Master"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_lyung"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Olm (Solo)"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3nh33"]
+script = ExtResource("11_oy6xi")
+Name = "Blind Spot"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0cr2v"]
+script = ExtResource("11_oy6xi")
+Name = "Putting It Olm on the Line"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_21333"]
+script = ExtResource("11_oy6xi")
+Name = "Anvil No More"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_7w4pf"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric (Trio) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_n8kau"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric (Solo) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_fm58o"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric (5-Scale) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_hve0h"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric Grandmaster"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_b4x2c"]
+script = ExtResource("11_oy6xi")
+Name = "Dust Seeker"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_2bc30"]
+script = ExtResource("11_oy6xi")
+Name = "Immortal Raider"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_epjpo"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM (Trio) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_iyjlv"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM (5-Scale) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_tmohf"]
+script = ExtResource("11_oy6xi")
+Name = "Immortal Raid Team"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_kbylg"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM Master"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_vw3qv"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM (Solo) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_y17vc"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM (5-Scale) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_yq48g"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM (Solo) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_xf3yn"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM Grandmaster"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_16jvh"]
+script = ExtResource("11_oy6xi")
+Name = "Chambers of Xeric: CM (Trio) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ymiro"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare Adept"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ov0yk"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare Veteran"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_gw6qm"]
+script = ExtResource("11_oy6xi")
+Name = "Sleep Tight"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_nfndr"]
+script = ExtResource("11_oy6xi")
+Name = "Explosion!"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_t3vkg"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare (5-Scale) Speed-Trialist"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_tyak0"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare (Solo) Speed-Trialist"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_54ygi"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Nightmare"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_hb13n"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare (5-Scale) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_th0hc"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare Master"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_n8sqq"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare (Solo) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_k7mta"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare (Solo) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_f18sf"]
+script = ExtResource("11_oy6xi")
+Name = "Nightmare (5-Scale) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_mw3sy"]
+script = ExtResource("11_oy6xi")
+Name = "Terrible Parent"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_wp6vc"]
+script = ExtResource("11_oy6xi")
+Name = "A Long Trip"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_yskoy"]
+script = ExtResource("11_oy6xi")
+Name = "Back so soon?"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_hnp5b"]
+script = ExtResource("11_oy6xi")
+Name = "Yama Speed-Trialist"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_bn8u8"]
+script = ExtResource("11_oy6xi")
+Name = "Yama Adept"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_pu13t"]
+script = ExtResource("11_oy6xi")
+Name = "Yama Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_kyhtw"]
+script = ExtResource("11_oy6xi")
+Name = "Yama Veteran"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ej4br"]
+script = ExtResource("11_oy6xi")
+Name = "Shadow dancer"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_pj2tl"]
+script = ExtResource("11_oy6xi")
+Name = "Fire fighter"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_xwo3h"]
+script = ExtResource("11_oy6xi")
+Name = "No toppings, no drinks, thanks"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_bxdf2"]
+script = ExtResource("11_oy6xi")
+Name = "Contract Choreographer"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_w7sda"]
+script = ExtResource("11_oy6xi")
+Name = "Contractually Unbound"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_7p8w1"]
+script = ExtResource("11_oy6xi")
+Name = "Yama Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_su0ag"]
+script = ExtResource("11_oy6xi")
+Name = "Doom Adept"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_owu4d"]
+script = ExtResource("11_oy6xi")
+Name = "Doom Crawler"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_fll8n"]
+script = ExtResource("11_oy6xi")
+Name = "Exposed Doom"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_uwdui"]
+script = ExtResource("11_oy6xi")
+Name = "Mokhaiotl Drift"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_wltuo"]
+script = ExtResource("11_oy6xi")
+Name = "Grub Patrol"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_pua7c"]
+script = ExtResource("11_oy6xi")
+Name = "Doom Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_q21f0"]
+script = ExtResource("11_oy6xi")
+Name = "Mine's Better"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_pb3ec"]
+script = ExtResource("11_oy6xi")
+Name = "Doom Veteran"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_kl0v7"]
+script = ExtResource("11_oy6xi")
+Name = "Duel of Mokhaiotl"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_4rftv"]
+script = ExtResource("11_oy6xi")
+Name = "Darkness Is Your Ally?"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_kg5lr"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Doom"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_mbbc0"]
+script = ExtResource("11_oy6xi")
+Name = "The Praying Mantis"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ejefe"]
+script = ExtResource("11_oy6xi")
+Name = "Doom Racer"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3bxma"]
+script = ExtResource("11_oy6xi")
+Name = "It's Dark Down Here"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_g2ywl"]
+script = ExtResource("11_oy6xi")
+Name = "Mopping up"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_r1r8g"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre of Blood: SM Adept"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_jj4jt"]
+script = ExtResource("11_oy6xi")
+Name = "Anticoagulants"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_4tx6h"]
+script = ExtResource("11_oy6xi")
+Name = "Chally Time"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_nwor0"]
+script = ExtResource("11_oy6xi")
+Name = "Don't Look at Me!"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_prh85"]
+script = ExtResource("11_oy6xi")
+Name = "Attack, Step, Wait"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_oha1o"]
+script = ExtResource("11_oy6xi")
+Name = "Appropriate Tools"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_xtkml"]
+script = ExtResource("11_oy6xi")
+Name = "Just To Be Safe"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ttjgy"]
+script = ExtResource("11_oy6xi")
+Name = "No-Pillar"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_vdffo"]
+script = ExtResource("11_oy6xi")
+Name = "Nylocas, On the Rocks"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_05jdh"]
+script = ExtResource("11_oy6xi")
+Name = "They Won't Expect This"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_vt4af"]
+script = ExtResource("11_oy6xi")
+Name = "Pass It On"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_orynf"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre of Blood: SM Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_53hfx"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre of Blood Veteran"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3l46r"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Nylocas"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_vasa5"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre of Blood Master"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ctqwf"]
+script = ExtResource("11_oy6xi")
+Name = "Back in My Day..."
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ld2ed"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Verzik"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_pgl8h"]
+script = ExtResource("11_oy6xi")
+Name = "A Timely Snack"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_wpkoh"]
+script = ExtResource("11_oy6xi")
+Name = "Two-Down"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_gi5jg"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Maiden"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_2v1mg"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Sotetseg"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3rj41"]
+script = ExtResource("11_oy6xi")
+Name = "Can't Drain This"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_4prlv"]
+script = ExtResource("11_oy6xi")
+Name = "Pop It"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_08v1w"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre (5-Scale) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_dsadj"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre (Trio) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_y4eqv"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre (4-Scale) Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_fdq02"]
+script = ExtResource("11_oy6xi")
+Name = "Can You Dance?"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_bvhdu"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Bloat"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_8ucfp"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Xarpus"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_rlgfl"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre (5-Scale) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_lwv7h"]
+script = ExtResource("11_oy6xi")
+Name = "Morytania Only"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_sosvc"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre of Blood Grandmaster"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_bcw86"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre (Trio) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_c8wtd"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre (Duo) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_4q0a3"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Theatre"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_p7bdv"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre (4-Scale) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_yixf2"]
+script = ExtResource("11_oy6xi")
+Name = "Hard Mode? Completed It"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_mf5je"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre: HM (Trio) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_n5kh3"]
+script = ExtResource("11_oy6xi")
+Name = "Royal Affairs"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0sbe6"]
+script = ExtResource("11_oy6xi")
+Name = "Harder Mode II"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_2cr2g"]
+script = ExtResource("11_oy6xi")
+Name = "Nylo Sniper"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_5kfsc"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre of Blood: HM Grandmaster"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_lp18d"]
+script = ExtResource("11_oy6xi")
+Name = "Team Work Makes the Dream Work"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_surv0"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre: HM (5-Scale) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_pfkds"]
+script = ExtResource("11_oy6xi")
+Name = "Theatre: HM (4-Scale) Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_c5wiy"]
+script = ExtResource("11_oy6xi")
+Name = "Harder Mode III"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ilwkc"]
+script = ExtResource("11_oy6xi")
+Name = "Personal Space"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_yhrd0"]
+script = ExtResource("11_oy6xi")
+Name = "Pack Like a Yak"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_16h5k"]
+script = ExtResource("11_oy6xi")
+Name = "Stop Right There!"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_pwocq"]
+script = ExtResource("11_oy6xi")
+Name = "Harder Mode I"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_qt6mx"]
+script = ExtResource("11_oy6xi")
+Name = "Half-Way There"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_21bd7"]
+script = ExtResource("11_oy6xi")
+Name = "Nibblers, Begone!"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_sn5v3"]
+script = ExtResource("11_oy6xi")
+Name = "Wasn't Even Close"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_duax1"]
+script = ExtResource("11_oy6xi")
+Name = "Budget Setup"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0sjo5"]
+script = ExtResource("11_oy6xi")
+Name = "No Luck Required"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_u7bae"]
+script = ExtResource("11_oy6xi")
+Name = "Inferno Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_m0ufv"]
+script = ExtResource("11_oy6xi")
+Name = "Playing with Jads"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ayef5"]
+script = ExtResource("11_oy6xi")
+Name = "Inferno Grandmaster"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_t5ac6"]
+script = ExtResource("11_oy6xi")
+Name = "Facing Jad Head-on II"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_enyhs"]
+script = ExtResource("11_oy6xi")
+Name = "Jad? What Are You Doing Here?"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0vs4a"]
+script = ExtResource("11_oy6xi")
+Name = "Nibbler Chaser"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ok2um"]
+script = ExtResource("11_oy6xi")
+Name = "The Floor Is Lava"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_rpp5m"]
+script = ExtResource("11_oy6xi")
+Name = "Denied"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ti5g4"]
+script = ExtResource("11_oy6xi")
+Name = "Furball"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ukisr"]
+script = ExtResource("11_oy6xi")
+Name = "I was here first!"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_s8ov2"]
+script = ExtResource("11_oy6xi")
+Name = "Sportsmanship"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0ijuh"]
+script = ExtResource("11_oy6xi")
+Name = "One-off"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_0h45e"]
+script = ExtResource("11_oy6xi")
+Name = "Colosseum Speed-Chaser"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_mq1k5"]
+script = ExtResource("11_oy6xi")
+Name = "Showboating"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_po1gs"]
+script = ExtResource("11_oy6xi")
+Name = "I Brought Mine Too"
+Tier = 4
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_tsyaf"]
+script = ExtResource("11_oy6xi")
+Name = "Colosseum Grand Champion"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ppt83"]
+script = ExtResource("11_oy6xi")
+Name = "Slow Dancing in the Sand"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_h3l3g"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Footwork"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_2dxkj"]
+script = ExtResource("11_oy6xi")
+Name = "Reinforcements"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_hg04u"]
+script = ExtResource("11_oy6xi")
+Name = "Colosseum Speed-Runner"
+Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_marsu"]
 
 [node name="Control" type="Control" node_paths=PackedStringArray("bossDisplay", "SaveButton", "LoadButton", "rewards")]
@@ -2668,6 +3576,9 @@ ExtResource("26_ep5lf"): 1,
 ExtResource("27_sh8xt"): 1,
 ExtResource("28_h7qxs"): 1
 })
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("29_rrjbx"): 8000
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_ucq2w"), SubResource("Resource_i4gpc"), SubResource("Resource_md2r7"), SubResource("Resource_slndv"), SubResource("Resource_gbxmp"), SubResource("Resource_a7p2d"), SubResource("Resource_fbvi6"), SubResource("Resource_h0r08")])
 
 [node name="Obor" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
@@ -2695,6 +3606,9 @@ BossIcon = ExtResource("9_yf3a2")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
 ExtResource("33_eho1g"): 1,
 ExtResource("34_gi3ub"): 1
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("36_s6jpq"): 3000
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_jdtyp"), SubResource("Resource_owb1o"), SubResource("Resource_2l42k"), SubResource("Resource_s1eck"), SubResource("Resource_rngq8"), SubResource("Resource_k08b2")])
 
@@ -2724,31 +3638,31 @@ layout_mode = 2
 BossName = "Barrows"
 BossIcon = ExtResource("12_gdb40")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
-ExtResource("65_biiag"): 2,
-ExtResource("64_pxy3g"): 350,
-ExtResource("63_elw4l"): 350,
-ExtResource("62_t7kw1"): 350,
-ExtResource("61_alj7c"): 350,
-ExtResource("60_qeds0"): 350,
-ExtResource("59_aon1w"): 350,
-ExtResource("58_obdul"): 350,
-ExtResource("57_3may0"): 350,
-ExtResource("56_xnlf2"): 350,
-ExtResource("55_ergdg"): 350,
-ExtResource("54_s0vbp"): 350,
-ExtResource("53_8hdu8"): 350,
-ExtResource("52_mixfv"): 350,
-ExtResource("51_0tmpl"): 350,
-ExtResource("50_mlps3"): 350,
-ExtResource("49_nsoiq"): 350,
-ExtResource("48_7luwo"): 350,
-ExtResource("47_qwha1"): 350,
-ExtResource("46_k08b2"): 350,
-ExtResource("45_rngq8"): 350,
-ExtResource("44_s1eck"): 350,
-ExtResource("43_2l42k"): 350,
+ExtResource("41_jdtyp"): 350,
 ExtResource("42_owb1o"): 350,
-ExtResource("41_jdtyp"): 350
+ExtResource("43_2l42k"): 350,
+ExtResource("44_s1eck"): 350,
+ExtResource("45_rngq8"): 350,
+ExtResource("46_k08b2"): 350,
+ExtResource("47_qwha1"): 350,
+ExtResource("48_7luwo"): 350,
+ExtResource("49_nsoiq"): 350,
+ExtResource("50_mlps3"): 350,
+ExtResource("51_0tmpl"): 350,
+ExtResource("52_mixfv"): 350,
+ExtResource("53_8hdu8"): 350,
+ExtResource("54_s0vbp"): 350,
+ExtResource("55_ergdg"): 350,
+ExtResource("56_xnlf2"): 350,
+ExtResource("57_3may0"): 350,
+ExtResource("58_obdul"): 350,
+ExtResource("59_aon1w"): 350,
+ExtResource("60_qeds0"): 350,
+ExtResource("61_alj7c"): 350,
+ExtResource("62_t7kw1"): 350,
+ExtResource("63_elw4l"): 350,
+ExtResource("64_pxy3g"): 350,
+ExtResource("65_biiag"): 2
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a70tg"), SubResource("Resource_uf2n2"), SubResource("Resource_xurl6"), SubResource("Resource_hjwua"), SubResource("Resource_ush3o"), SubResource("Resource_j3xfc"), SubResource("Resource_livak")])
 
@@ -2776,6 +3690,9 @@ ExtResource("73_gi3ub"): 90,
 ExtResource("74_evvf3"): 105,
 ExtResource("75_xk7tw"): 34,
 ExtResource("76_qyhqv"): 14
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("79_s6jpq"): 400
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_vlhcu"), SubResource("Resource_1tqe6"), SubResource("Resource_6jwup"), SubResource("Resource_glic8"), SubResource("Resource_183p3"), SubResource("Resource_mtv4s"), SubResource("Resource_5kw1w"), SubResource("Resource_mr67e"), SubResource("Resource_yto63"), SubResource("Resource_6gvty"), SubResource("Resource_xlpjy")])
 
@@ -2812,6 +3729,9 @@ Drops = Dictionary[ExtResource("3_3dxm6"), int]({
 ExtResource("87_elw4l"): 256,
 ExtResource("88_pxy3g"): 256
 })
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("92_sfwua"): 1000
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_mwwwv"), SubResource("Resource_6qefh"), SubResource("Resource_ahqe7"), SubResource("Resource_eu17p")])
 
 [node name="Kraken" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
@@ -2821,6 +3741,9 @@ BossIcon = ExtResource("15_o7g6l")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
 ExtResource("90_biiag"): 400,
 ExtResource("91_05tku"): 512
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("96_hp6l0"): 3000
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_if2br"), SubResource("Resource_7xt71"), SubResource("Resource_f22gq"), SubResource("Resource_26864"), SubResource("Resource_8jnh4")])
 
@@ -2833,6 +3756,9 @@ ExtResource("93_fkiyk"): 384,
 ExtResource("94_cwp32"): 50,
 ExtResource("95_6ibml"): 20
 })
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("101_c11pv"): 3000
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_rjsjs"), SubResource("Resource_uemax"), SubResource("Resource_gd2yh"), SubResource("Resource_pbixb"), SubResource("Resource_erqq4")])
 
 [node name="Shellbane gryphon" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
@@ -2842,6 +3768,9 @@ BossIcon = ExtResource("20_8h1yq")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
 ExtResource("97_tldl8"): 256,
 ExtResource("98_xnuy3"): 1
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("105_ftk7n"): 3000
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_cut88"), SubResource("Resource_6kp0i"), SubResource("Resource_5mg40"), SubResource("Resource_21y2k"), SubResource("Resource_pgs3b"), SubResource("Resource_5mesw"), SubResource("Resource_nm6pc")])
 
@@ -2881,6 +3810,9 @@ Drops = Dictionary[ExtResource("3_3dxm6"), int]({
 ExtResource("110_s2bl2"): 350,
 ExtResource("111_r8p3m"): 512,
 ExtResource("112_wwk8v"): 2000
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("120_uchpx"): 3000
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_g1bks"), SubResource("Resource_bbenq"), SubResource("Resource_d40j1")])
 
@@ -2998,7 +3930,7 @@ ExtResource("142_k1ahk"): 762,
 ExtResource("143_mk7o0"): 762
 })
 Pets = Dictionary[ExtResource("3_3dxm6"), int]({
-ExtResource("150_glic8"): 5000
+ExtResource("170_w77cc"): 5000
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_l1k3e"), SubResource("Resource_ajjbm"), SubResource("Resource_h6afk"), SubResource("Resource_71mbc"), SubResource("Resource_1vhgn"), SubResource("Resource_sspdt"), SubResource("Resource_46ysf")])
 
@@ -3038,6 +3970,13 @@ CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_af11m"), Sub
 layout_mode = 2
 BossName = "Chaos Elemental"
 BossIcon = ExtResource("33_cfjnh")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("101_hoo0a"): 256,
+ExtResource("174_5k0po"): 64
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("92_sfwua"): 300
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a4dkf"), SubResource("Resource_fsahi"), SubResource("Resource_kuajv"), SubResource("Resource_4ybmc")])
 
 [node name="Vetion" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
@@ -3181,11 +4120,13 @@ BossIcon = ExtResource("55_2gl7k")
 layout_mode = 2
 BossName = "Chambers of Xeric"
 BossIcon = ExtResource("56_bf5p3")
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_uchpx"), SubResource("Resource_w77cc"), SubResource("Resource_8lb32"), SubResource("Resource_n0ek8"), SubResource("Resource_ixtw3"), SubResource("Resource_f6xhr"), SubResource("Resource_3yc0b"), SubResource("Resource_by8td"), SubResource("Resource_r4l5y"), SubResource("Resource_a0suy"), SubResource("Resource_uq243"), SubResource("Resource_fvwem"), SubResource("Resource_cexpb"), SubResource("Resource_3fgw6"), SubResource("Resource_spkrm"), SubResource("Resource_kq445"), SubResource("Resource_r15k5"), SubResource("Resource_3b7lf"), SubResource("Resource_suda2"), SubResource("Resource_t7f7l"), SubResource("Resource_nnlqo"), SubResource("Resource_lyung"), SubResource("Resource_3nh33"), SubResource("Resource_0cr2v"), SubResource("Resource_21333"), SubResource("Resource_7w4pf"), SubResource("Resource_n8kau"), SubResource("Resource_fm58o"), SubResource("Resource_hve0h"), SubResource("Resource_b4x2c"), SubResource("Resource_2bc30"), SubResource("Resource_epjpo"), SubResource("Resource_iyjlv"), SubResource("Resource_tmohf"), SubResource("Resource_kbylg"), SubResource("Resource_vw3qv"), SubResource("Resource_y17vc"), SubResource("Resource_yq48g"), SubResource("Resource_xf3yn"), SubResource("Resource_16jvh")])
 
 [node name="Nightmare" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Nightmare"
 BossIcon = ExtResource("57_ady3b")
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_ymiro"), SubResource("Resource_ov0yk"), SubResource("Resource_gw6qm"), SubResource("Resource_nfndr"), SubResource("Resource_t3vkg"), SubResource("Resource_tyak0"), SubResource("Resource_54ygi"), SubResource("Resource_hb13n"), SubResource("Resource_th0hc"), SubResource("Resource_n8sqq"), SubResource("Resource_k7mta"), SubResource("Resource_f18sf"), SubResource("Resource_mw3sy"), SubResource("Resource_wp6vc")])
 
 [node name="Yama" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
@@ -3193,26 +4134,31 @@ size_flags_vertical = 7
 size_flags_stretch_ratio = 2.68
 BossName = "Yama"
 BossIcon = ExtResource("58_aoqpd")
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_yskoy"), SubResource("Resource_hnp5b"), SubResource("Resource_bn8u8"), SubResource("Resource_pu13t"), SubResource("Resource_kyhtw"), SubResource("Resource_ej4br"), SubResource("Resource_pj2tl"), SubResource("Resource_xwo3h"), SubResource("Resource_bxdf2"), SubResource("Resource_w7sda"), SubResource("Resource_7p8w1")])
 
 [node name="Doom of Mokhaiotl" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Doom of Mokhaiotl"
 BossIcon = ExtResource("59_m6lip")
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_su0ag"), SubResource("Resource_owu4d"), SubResource("Resource_fll8n"), SubResource("Resource_uwdui"), SubResource("Resource_wltuo"), SubResource("Resource_pua7c"), SubResource("Resource_q21f0"), SubResource("Resource_pb3ec"), SubResource("Resource_kl0v7"), SubResource("Resource_4rftv"), SubResource("Resource_kg5lr"), SubResource("Resource_mbbc0"), SubResource("Resource_ejefe"), SubResource("Resource_3bxma"), SubResource("Resource_g2ywl")])
 
 [node name="Theatre of Blood" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Theatre of Blood"
 BossIcon = ExtResource("60_uy73y")
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_r1r8g"), SubResource("Resource_jj4jt"), SubResource("Resource_4tx6h"), SubResource("Resource_nwor0"), SubResource("Resource_prh85"), SubResource("Resource_oha1o"), SubResource("Resource_xtkml"), SubResource("Resource_ttjgy"), SubResource("Resource_vdffo"), SubResource("Resource_05jdh"), SubResource("Resource_vt4af"), SubResource("Resource_orynf"), SubResource("Resource_53hfx"), SubResource("Resource_3l46r"), SubResource("Resource_vasa5"), SubResource("Resource_ctqwf"), SubResource("Resource_ld2ed"), SubResource("Resource_pgl8h"), SubResource("Resource_wpkoh"), SubResource("Resource_gi5jg"), SubResource("Resource_2v1mg"), SubResource("Resource_3rj41"), SubResource("Resource_4prlv"), SubResource("Resource_08v1w"), SubResource("Resource_dsadj"), SubResource("Resource_y4eqv"), SubResource("Resource_fdq02"), SubResource("Resource_bvhdu"), SubResource("Resource_8ucfp"), SubResource("Resource_rlgfl"), SubResource("Resource_lwv7h"), SubResource("Resource_sosvc"), SubResource("Resource_bcw86"), SubResource("Resource_c8wtd"), SubResource("Resource_4q0a3"), SubResource("Resource_p7bdv"), SubResource("Resource_yixf2"), SubResource("Resource_mf5je"), SubResource("Resource_n5kh3"), SubResource("Resource_0sbe6"), SubResource("Resource_2cr2g"), SubResource("Resource_5kfsc"), SubResource("Resource_lp18d"), SubResource("Resource_surv0"), SubResource("Resource_pfkds"), SubResource("Resource_c5wiy"), SubResource("Resource_ilwkc"), SubResource("Resource_yhrd0"), SubResource("Resource_16h5k"), SubResource("Resource_pwocq")])
 
 [node name="TzKal-Zuk" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "TzKal-Zuk"
 BossIcon = ExtResource("61_slndv")
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_qt6mx"), SubResource("Resource_21bd7"), SubResource("Resource_sn5v3"), SubResource("Resource_duax1"), SubResource("Resource_0sjo5"), SubResource("Resource_u7bae"), SubResource("Resource_m0ufv"), SubResource("Resource_ayef5"), SubResource("Resource_t5ac6"), SubResource("Resource_enyhs"), SubResource("Resource_0vs4a"), SubResource("Resource_ok2um")])
 
 [node name="Sol Heredit" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Sol Heredit"
 BossIcon = ExtResource("62_8dw04")
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_rpp5m"), SubResource("Resource_ti5g4"), SubResource("Resource_ukisr"), SubResource("Resource_s8ov2"), SubResource("Resource_0ijuh"), SubResource("Resource_0h45e"), SubResource("Resource_mq1k5"), SubResource("Resource_po1gs"), SubResource("Resource_tsyaf"), SubResource("Resource_ppt83"), SubResource("Resource_h3l3g"), SubResource("Resource_2dxkj"), SubResource("Resource_hg04u")])
 
 [node name="HSeparator3" type="HSeparator" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer"]
 layout_mode = 2
@@ -3335,7 +4281,7 @@ theme_override_constants/margin_bottom = 15
 [node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Credits/Details/MarginContainer" node_paths=PackedStringArray("Canvas", "CreditsCounter")]
 layout_mode = 2
 script = ExtResource("213_bbw0l")
-Canvas = NodePath("../../../PanelContainer/GraphEdit")
+Canvas = NodePath("../../../PanelContainer/MarginContainer/GraphEdit")
 CreditsCounter = NodePath("CreditCount")
 
 [node name="CreditCount" type="Label" parent="TabContainer/Credits/Details/MarginContainer/VBoxContainer"]
@@ -3385,7 +4331,14 @@ size_flags_horizontal = 3
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="GraphEdit" type="GraphEdit" parent="TabContainer/Credits/PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Credits/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 9
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="GraphEdit" type="GraphEdit" parent="TabContainer/Credits/PanelContainer/MarginContainer"]
 self_modulate = Color(1, 1, 1, 0)
 z_index = 2
 z_as_relative = false
@@ -3396,1106 +4349,820 @@ minimap_opacity = 0.48
 show_grid_buttons = false
 show_arrange_button = false
 
-[node name="BronzeDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BronzeDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 367.0
-offset_top = 147.29639
-offset_right = 417.0
-offset_bottom = 197.29639
-position_offset = Vector2(367, 147.29639)
+offset_left = 377.0
+offset_top = 123.0
+offset_right = 427.0
+offset_bottom = 173.0
+position_offset = Vector2(377, 123)
 ItemIcon = ExtResource("214_xpnqb")
 NextNodes = [NodePath("../IronDefender")]
 itemname = "Bronze defender"
 Cost = 1
 
-[node name="Empty" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Empty" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 367.0
-offset_top = 237.0
-offset_right = 417.00024
-offset_bottom = 287.0
-position_offset = Vector2(367, 237)
+offset_left = 377.0
+offset_top = 251.0
+offset_right = 427.00024
+offset_bottom = 301.0
+position_offset = Vector2(377, 251)
 isEnabled = true
-NextNodes = [NodePath("../BronzeDefender"), NodePath("../LeatherGloves"), null]
+NextNodes = [NodePath("../BronzeDefender"), NodePath("../LeatherGloves"), NodePath("../Wand1"), NodePath("../BronzeArrow"), NodePath("../FallyShield1"), NodePath("../RadasBlessing1")]
+EnablesRquired = -2
 itemname = "Bronze defender"
 
-[node name="Empty2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="AntiDragonShield" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 38.0
-offset_top = 858.7178
-offset_right = 88.0
-offset_bottom = 908.7178
-position_offset = Vector2(38, 858.7178)
-isEnabled = true
-EnablesRquired = -17
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="AntiDragonShield" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 672.0
-offset_top = 274.0
-offset_right = 722.0
-offset_bottom = 324.0
-position_offset = Vector2(672, 274)
+offset_left = 761.0
+offset_top = 443.0
+offset_right = 811.0
+offset_bottom = 493.0
+position_offset = Vector2(761, 443)
 ItemIcon = ExtResource("216_d40j1")
 NextNodes = [null, null, null]
-itemname = "Bronze defender"
+itemname = "Anti-dragon shield"
 Cost = 1
 
-[node name="AncientMagic" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 188.0
-offset_top = 461.0
-offset_right = 238.0
-offset_bottom = 511.0
-position_offset = Vector2(188, 461)
-ItemIcon = ExtResource("217_sfwua")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Acreuus" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 175.0
-offset_top = 263.0
-offset_right = 225.0
-offset_bottom = 313.0
-position_offset = Vector2(175, 263)
-ItemIcon = ExtResource("218_hp6l0")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Ava1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 49.0
-offset_top = -28.0
-offset_right = 99.0
-offset_bottom = 22.0
-position_offset = Vector2(49, -28)
-ItemIcon = ExtResource("217_y1fbs")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Ava2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 49.0
-offset_top = 78.0
-offset_right = 99.0
-offset_bottom = 128.0
-position_offset = Vector2(49, 78)
-ItemIcon = ExtResource("218_svgun")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Ava3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 49.0
-offset_top = 164.0
-offset_right = 99.0
-offset_bottom = 214.0
-position_offset = Vector2(49, 164)
-ItemIcon = ExtResource("219_k6yq1")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Arclight" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 649.0
-offset_top = -116.0
-offset_right = 699.0
-offset_bottom = -66.0
-position_offset = Vector2(649, -116)
-ItemIcon = ExtResource("220_p4j1n")
-NextNodes = [NodePath("../Darklight")]
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Darklight" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 661.0
-offset_top = -223.0
-offset_right = 711.0
-offset_bottom = -173.0
-position_offset = Vector2(661, -223)
-ItemIcon = ExtResource("221_7wera")
-NextNodes = [NodePath("../Emberlight"), NodePath("../PurgingStaff"), NodePath("../ScorchBow")]
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Emberlight" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 658.0
-offset_top = -339.0
-offset_right = 708.0
-offset_bottom = -289.0
-position_offset = Vector2(658, -339)
-ItemIcon = ExtResource("222_qinu5")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="PurgingStaff" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 535.0
-offset_top = -278.99976
-offset_right = 585.0
-offset_bottom = -228.99976
-position_offset = Vector2(535, -278.99976)
-ItemIcon = ExtResource("223_uu5u3")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="ScorchBow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 790.0
-offset_top = -250.0
-offset_right = 840.0
-offset_bottom = -200.0
-position_offset = Vector2(790, -250)
-ItemIcon = ExtResource("224_1mm7m")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="ArdyCloak1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 106.0
-offset_top = 954.7178
-offset_right = 156.0
-offset_bottom = 1004.7178
-position_offset = Vector2(106, 954.7178)
-ItemIcon = ExtResource("225_rrjbx")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="ArdyCloak2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 171.0
-offset_top = 1029.718
-offset_right = 221.0
-offset_bottom = 1079.718
-position_offset = Vector2(171, 1029.718)
-ItemIcon = ExtResource("226_s6jpq")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="ArdyCloak3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 237.0
-offset_top = 1100.718
-offset_right = 287.0
-offset_bottom = 1150.718
-position_offset = Vector2(237, 1100.718)
-ItemIcon = ExtResource("227_6r5l6")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="ArdyCloak4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 304.0
-offset_top = 1172.7178
-offset_right = 354.0
-offset_bottom = 1222.7178
-position_offset = Vector2(304, 1172.7178)
-ItemIcon = ExtResource("228_kmjw6")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="FallyShield1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 106.0
-offset_top = 765.7178
-offset_right = 156.0
-offset_bottom = 815.7178
-position_offset = Vector2(106, 765.7178)
-ItemIcon = ExtResource("229_kj5hv")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="FallyShield2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 167.0
-offset_top = 685.718
-offset_right = 217.0
-offset_bottom = 735.718
-position_offset = Vector2(167, 685.718)
-ItemIcon = ExtResource("230_7gpnt")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="FallyShield3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 222.0
-offset_top = 616.7178
-offset_right = 272.0
-offset_bottom = 666.7178
-position_offset = Vector2(222, 616.7178)
-ItemIcon = ExtResource("231_vs3tq")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="FallyShield4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 277.0
-offset_top = 542.7178
-offset_right = 328.0
-offset_bottom = 593.7178
-position_offset = Vector2(277, 542.7178)
-ItemIcon = ExtResource("232_sfwua")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="IbanStaff" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 56.0
-offset_top = 269.0
-offset_right = 107.0
-offset_bottom = 320.0
-position_offset = Vector2(56, 269)
-ItemIcon = ExtResource("235_c11pv")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Wand1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 289.0
-offset_top = 318.0
-offset_right = 340.0
-offset_bottom = 369.0
-position_offset = Vector2(289, 318)
-ItemIcon = ExtResource("236_ftk7n")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Wand2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 184.0
-offset_top = 371.0
-offset_right = 235.0
-offset_bottom = 422.0
-position_offset = Vector2(184, 371)
-ItemIcon = ExtResource("237_uchpx")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Wand3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 63.0
-offset_top = 400.0
-offset_right = 114.0
-offset_bottom = 451.0
-position_offset = Vector2(63, 400)
-ItemIcon = ExtResource("238_w77cc")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Wand4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -50.0
-offset_top = 390.00024
-offset_right = 1.0
-offset_bottom = 442.00024
-position_offset = Vector2(-50, 390.00024)
-ItemIcon = ExtResource("239_8lb32")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="BurningClaws" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 889.0
-offset_top = 281.2964
-offset_right = 940.0
-offset_bottom = 332.2964
-position_offset = Vector2(889, 281.2964)
-ItemIcon = ExtResource("240_n0ek8")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Godcape" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -105.0
-offset_top = 300.0
-offset_right = -54.0
-offset_bottom = 351.0
-position_offset = Vector2(-105, 300)
-ItemIcon = ExtResource("241_ixtw3")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Godcape2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -97.0
-offset_top = 178.0
-offset_right = -46.0
-offset_bottom = 229.0
-position_offset = Vector2(-97, 178)
-ItemIcon = ExtResource("242_f6xhr")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Kandarin1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -33.0
-offset_top = 761.7178
-offset_right = 17.0
-offset_bottom = 811.7178
-position_offset = Vector2(-33, 761.7178)
-ItemIcon = ExtResource("233_hp6l0")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Kandarin2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -99.0
-offset_top = 692.7178
-offset_right = -49.0
-offset_bottom = 742.7178
-position_offset = Vector2(-99, 692.7178)
-ItemIcon = ExtResource("234_c11pv")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Kandarin3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -171.0
-offset_top = 619.7178
-offset_right = -121.0
-offset_bottom = 670.7178
-position_offset = Vector2(-171, 619.7178)
-ItemIcon = ExtResource("235_ftk7n")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="Kandarin4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -244.0
-offset_top = 551.7178
-offset_right = -194.0
-offset_bottom = 601.7178
-position_offset = Vector2(-244, 551.7178)
-ItemIcon = ExtResource("236_uchpx")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="MortyLegs1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 156.0
-offset_top = 861.7178
-offset_right = 206.0
-offset_bottom = 911.7178
-position_offset = Vector2(156, 861.7178)
-ItemIcon = ExtResource("237_w77cc")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="MortyLegs2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 245.0
-offset_top = 862.7178
-offset_right = 295.0
-offset_bottom = 913.7178
-position_offset = Vector2(245, 862.7178)
-ItemIcon = ExtResource("238_8lb32")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="MortyLegs3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 338.0
-offset_top = 864.7178
-offset_right = 388.0
-offset_bottom = 914.7178
-position_offset = Vector2(338, 864.7178)
-ItemIcon = ExtResource("239_n0ek8")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="MortyLegs4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 429.0
-offset_top = 862.718
-offset_right = 479.0
-offset_bottom = 912.718
-position_offset = Vector2(429, 862.718)
-ItemIcon = ExtResource("240_ixtw3")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="LumbyRing1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -74.0
-offset_top = 857.7178
-offset_right = -23.0
-offset_bottom = 907.7178
-position_offset = Vector2(-74, 857.7178)
-ItemIcon = ExtResource("251_3yc0b")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="LumbyRing2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -165.0
-offset_top = 856.7178
-offset_right = -114.0
-offset_bottom = 906.7178
-position_offset = Vector2(-165, 856.7178)
-ItemIcon = ExtResource("252_by8td")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="LumbyRing3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -254.0
-offset_top = 860.718
-offset_right = -203.0
-offset_bottom = 910.718
-position_offset = Vector2(-254, 860.718)
-ItemIcon = ExtResource("253_r4l5y")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="LumbyRing4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = -352.0
-offset_top = 859.718
-offset_right = -301.0
-offset_bottom = 909.718
-position_offset = Vector2(-352, 859.718)
-ItemIcon = ExtResource("254_a0suy")
-itemname = "Bronze defender"
-Cost = 1
-
-[node name="RadasBlessing1" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="AncientMagic" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = -39.0
-offset_top = 957.718
+offset_top = 491.0
 offset_right = 11.0
-offset_bottom = 1007.718
-position_offset = Vector2(-39, 957.718)
+offset_bottom = 541.0
+position_offset = Vector2(-39, 491)
+ItemIcon = ExtResource("217_sfwua")
+itemname = "Ancient Magicks"
+Cost = 1
+
+[node name="Shadow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -159.0
+offset_top = 443.0
+offset_right = -109.0
+offset_bottom = 493.0
+position_offset = Vector2(-159, 443)
+ItemIcon = ExtResource("218_uu5u3")
+itemname = "Tumeken's shadow"
+Cost = 10
+
+[node name="Acreuus" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 251.0
+offset_right = 235.0
+offset_bottom = 301.0
+position_offset = Vector2(185, 251)
+ItemIcon = ExtResource("218_hp6l0")
+itemname = "Arceuus spellbook"
+Cost = 1
+
+[node name="Ava1" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -7.0
+offset_top = -53.0
+offset_right = 43.0
+offset_bottom = -3.0
+position_offset = Vector2(-7, -53)
+ItemIcon = ExtResource("217_y1fbs")
+NextNodes = [NodePath("../Ava2")]
+itemname = "Ava's attractor"
+Cost = 1
+
+[node name="Ava2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -7.0
+offset_top = 51.0
+offset_right = 43.0
+offset_bottom = 101.0
+position_offset = Vector2(-7, 51)
+ItemIcon = ExtResource("218_svgun")
+NextNodes = [NodePath("../Ava3")]
+itemname = "Ava's accumulator"
+Cost = 1
+
+[node name="Ava3" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -7.0
+offset_top = 147.0
+offset_right = 43.0
+offset_bottom = 197.0
+position_offset = Vector2(-7, 147)
+ItemIcon = ExtResource("219_k6yq1")
+itemname = "Ava's assembler"
+Cost = 1
+
+[node name="Arclight" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 585.0
+offset_top = 59.0
+offset_right = 635.0
+offset_bottom = 109.0
+position_offset = Vector2(585, 59)
+ItemIcon = ExtResource("220_p4j1n")
+NextNodes = [NodePath("../Darklight")]
+itemname = "Silverlight"
+Cost = 1
+
+[node name="Darklight" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 585.0
+offset_top = 147.0
+offset_right = 635.0
+offset_bottom = 197.0
+position_offset = Vector2(585, 147)
+ItemIcon = ExtResource("221_7wera")
+NextNodes = [NodePath("../Emberlight"), NodePath("../PurgingStaff"), NodePath("../ScorchBow")]
+itemname = "Darklight"
+Cost = 1
+
+[node name="Emberlight" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 585.0
+offset_top = 243.0
+offset_right = 635.0
+offset_bottom = 293.0
+position_offset = Vector2(585, 243)
+ItemIcon = ExtResource("222_qinu5")
+itemname = "Emberlight"
+Cost = 1
+
+[node name="PurgingStaff" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 497.0
+offset_top = 243.0
+offset_right = 547.0
+offset_bottom = 293.0
+position_offset = Vector2(497, 243)
+ItemIcon = ExtResource("223_uu5u3")
+itemname = "Purging staff"
+Cost = 1
+
+[node name="ScorchBow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 673.0
+offset_top = 243.0
+offset_right = 723.0
+offset_bottom = 293.0
+position_offset = Vector2(673, 243)
+ItemIcon = ExtResource("224_1mm7m")
+itemname = "Scorching bow"
+Cost = 1
+
+[node name="FallyShield1" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 339.0
+offset_right = 371.0
+offset_bottom = 389.0
+position_offset = Vector2(321, 339)
+ItemIcon = ExtResource("229_kj5hv")
+NextNodes = [NodePath("../FallyShield2")]
+itemname = "Falador shield 1"
+Cost = 1
+
+[node name="FallyShield2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 403.0
+offset_right = 371.0
+offset_bottom = 453.0
+position_offset = Vector2(321, 403)
+ItemIcon = ExtResource("230_7gpnt")
+NextNodes = [NodePath("../FallyShield3")]
+itemname = " Falador shield 2"
+Cost = 1
+
+[node name="FallyShield3" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 467.0
+offset_right = 371.0
+offset_bottom = 517.0
+position_offset = Vector2(321, 467)
+ItemIcon = ExtResource("231_vs3tq")
+NextNodes = [NodePath("../FallyShield4")]
+itemname = "Falador shield 3"
+Cost = 1
+
+[node name="FallyShield4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 531.0
+offset_right = 372.0
+offset_bottom = 582.0
+position_offset = Vector2(321, 531)
+ItemIcon = ExtResource("232_sfwua")
+itemname = "Falador shield 4"
+Cost = 1
+
+[node name="IbanStaff" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 251.0
+offset_right = 108.0
+offset_bottom = 302.0
+position_offset = Vector2(57, 251)
+ItemIcon = ExtResource("235_c11pv")
+itemname = "Iban's staff"
+Cost = 1
+
+[node name="Wand1" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 281.0
+offset_top = 267.0
+offset_right = 332.0
+offset_bottom = 318.0
+position_offset = Vector2(281, 267)
+ItemIcon = ExtResource("236_ftk7n")
+NextNodes = [NodePath("../Wand2")]
+itemname = "Beginner wand"
+Cost = 1
+
+[node name="Wand2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 379.0
+offset_right = 236.0
+offset_bottom = 430.0
+position_offset = Vector2(185, 379)
+ItemIcon = ExtResource("237_uchpx")
+NextNodes = [NodePath("../Wand3"), NodePath("../Acreuus")]
+itemname = "Apprentice wand"
+Cost = 1
+
+[node name="Wand3" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 379.0
+offset_right = 108.0
+offset_bottom = 430.0
+position_offset = Vector2(57, 379)
+ItemIcon = ExtResource("238_w77cc")
+NextNodes = [NodePath("../Wand4"), NodePath("../IbanStaff")]
+itemname = "Teacher wand"
+Cost = 1
+
+[node name="Wand4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -39.0
+offset_top = 379.0
+offset_right = 12.0
+offset_bottom = 431.0
+position_offset = Vector2(-39, 379)
+ItemIcon = ExtResource("239_8lb32")
+NextNodes = [NodePath("../Godcape"), NodePath("../AncientMagic"), NodePath("../Shadow")]
+itemname = "Master wand"
+Cost = 1
+
+[node name="BurningClaws" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 889.0
+offset_top = 283.0
+offset_right = 940.0
+offset_bottom = 334.0
+position_offset = Vector2(889, 283)
+ItemIcon = ExtResource("240_n0ek8")
+itemname = "Burning claws"
+Cost = 1
+
+[node name="Godcape" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -103.0
+offset_top = 259.0
+offset_right = -52.0
+offset_bottom = 310.0
+position_offset = Vector2(-103, 259)
+ItemIcon = ExtResource("241_ixtw3")
+NextNodes = [NodePath("../Godcape2")]
+itemname = "God cape"
+Cost = 1
+
+[node name="Godcape2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -103.0
+offset_top = 123.0
+offset_right = -52.0
+offset_bottom = 174.0
+position_offset = Vector2(-103, 123)
+ItemIcon = ExtResource("242_f6xhr")
+NextNodes = [NodePath("../ImbuedHeart")]
+itemname = "Imbued god cape"
+Cost = 1
+
+[node name="RadasBlessing1" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 441.0
+offset_top = 339.0
+offset_right = 491.0
+offset_bottom = 389.0
+position_offset = Vector2(441, 339)
 ItemIcon = ExtResource("241_f6xhr")
-itemname = "Bronze defender"
+NextNodes = [NodePath("../RadasBlessing2")]
+itemname = " Rada's blessing 1"
 Cost = 1
 
-[node name="RadasBlessing2" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RadasBlessing2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -110.0
-offset_top = 1021.718
-offset_right = -60.0
-offset_bottom = 1071.718
-position_offset = Vector2(-110, 1021.718)
+offset_left = 441.0
+offset_top = 403.0
+offset_right = 491.0
+offset_bottom = 453.0
+position_offset = Vector2(441, 403)
 ItemIcon = ExtResource("242_3yc0b")
-itemname = "Bronze defender"
+NextNodes = [NodePath("../RadasBlessing3")]
+itemname = "Rada's blessing 2"
 Cost = 1
 
-[node name="RadasBlessing3" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RadasBlessing3" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -184.0
-offset_top = 1087.718
-offset_right = -134.0
-offset_bottom = 1137.718
-position_offset = Vector2(-184, 1087.718)
+offset_left = 441.0
+offset_top = 467.0
+offset_right = 491.0
+offset_bottom = 517.0
+position_offset = Vector2(441, 467)
 ItemIcon = ExtResource("243_by8td")
-itemname = "Bronze defender"
+NextNodes = [NodePath("../RadasBlessing4")]
+itemname = "Rada's blessing 3"
 Cost = 1
 
-[node name="RadasBlessing4" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RadasBlessing4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -256.0
-offset_top = 1149.7178
-offset_right = -206.0
-offset_bottom = 1199.7178
-position_offset = Vector2(-256, 1149.7178)
+offset_left = 441.0
+offset_top = 531.0
+offset_right = 491.0
+offset_bottom = 581.0
+position_offset = Vector2(441, 531)
 ItemIcon = ExtResource("244_r4l5y")
-itemname = "Bronze defender"
+itemname = "Rada's blessing 4"
 Cost = 1
 
-[node name="IronDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="IronDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 352.0
-offset_top = 62.0
-offset_right = 402.0
-offset_bottom = 112.0
-position_offset = Vector2(352, 62)
+offset_left = 377.0
+offset_top = -45.0
+offset_right = 427.0
+offset_bottom = 5.0
+position_offset = Vector2(377, -45)
 ItemIcon = ExtResource("215_bbw0l")
 NextNodes = [NodePath("../SteelDefender")]
 itemname = "Iron defender"
 Cost = 1
 
-[node name="SteelDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="SteelDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 331.0
-offset_top = -43.0
-offset_right = 381.0
-offset_bottom = 7.0
-position_offset = Vector2(331, -43)
+offset_left = 377.0
+offset_top = -149.0
+offset_right = 427.0
+offset_bottom = -99.0
+position_offset = Vector2(377, -149)
 ItemIcon = ExtResource("216_bcjhn")
 NextNodes = [NodePath("../BlackDefender")]
 itemname = "Steel defender"
 Cost = 1
 
-[node name="BlackDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BlackDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 331.0
-offset_top = -142.0
-offset_right = 381.0
-offset_bottom = -92.0
-position_offset = Vector2(331, -142)
+offset_left = 377.0
+offset_top = -237.0
+offset_right = 427.0
+offset_bottom = -187.0
+position_offset = Vector2(377, -237)
 ItemIcon = ExtResource("217_k5qk0")
 NextNodes = [NodePath("../MithrilDefender")]
 itemname = "Black defender"
 Cost = 1
 
-[node name="MithrilDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MithrilDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 423.0
-offset_top = -179.0
-offset_right = 473.0
-offset_bottom = -129.0
-position_offset = Vector2(423, -179)
+offset_left = 545.0
+offset_top = -237.0
+offset_right = 595.0
+offset_bottom = -187.0
+position_offset = Vector2(545, -237)
 ItemIcon = ExtResource("218_vm52a")
 NextNodes = [NodePath("../AdamantDefender")]
 itemname = "Mithril defender"
 Cost = 1
 
-[node name="AdamantDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="AdamantDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 507.0
-offset_top = -154.0
-offset_right = 557.0
-offset_bottom = -104.0
-position_offset = Vector2(507, -154)
+offset_left = 545.0
+offset_top = -149.0
+offset_right = 595.0
+offset_bottom = -99.0
+position_offset = Vector2(545, -149)
 ItemIcon = ExtResource("219_qr1df")
 NextNodes = [NodePath("../RuneDefender")]
 itemname = "Adamant defender"
 Cost = 1
 
-[node name="RuneDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RuneDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 543.0
-offset_top = -68.0
-offset_right = 593.0
-offset_bottom = -18.0
-position_offset = Vector2(543, -68)
+offset_left = 545.0
+offset_top = -45.0
+offset_right = 595.0
+offset_bottom = 5.0
+position_offset = Vector2(545, -45)
 ItemIcon = ExtResource("220_aquj3")
 NextNodes = [NodePath("../DragonDefender"), NodePath("../Arclight")]
 itemname = "Rune defender"
 Cost = 1
 
-[node name="DragonDefender" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DragonDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 448.0
-offset_top = -50.0
-offset_right = 498.0
-offset_bottom = 0.0
-position_offset = Vector2(448, -50)
+offset_left = 465.0
+offset_top = 59.0
+offset_right = 515.0
+offset_bottom = 109.0
+position_offset = Vector2(465, 59)
 ItemIcon = ExtResource("221_wed7b")
+NextNodes = [NodePath("../Scythe")]
 itemname = "Dragon defender"
 Cost = 1
 
-[node name="BronzeArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Scythe" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 268.0
-offset_top = 200.37085
-offset_right = 319.0
-offset_bottom = 250.37085
-position_offset = Vector2(268, 200.37085)
+offset_left = 465.0
+offset_top = 147.0
+offset_right = 515.0
+offset_bottom = 197.0
+position_offset = Vector2(465, 147)
+ItemIcon = ExtResource("255_1mm7m")
+itemname = "Scythe of vitur"
+Cost = 10
+
+[node name="BronzeArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 305.0
+offset_top = 187.0
+offset_right = 356.0
+offset_bottom = 237.0
+position_offset = Vector2(305, 187)
 ItemIcon = ExtResource("223_mwwwv")
+NextNodes = [NodePath("../IronArrow")]
+itemname = "Bronze Ammo"
 Cost = 1
 
-[node name="IronArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="IronArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 199.0
-offset_top = 140.37085
-offset_right = 250.0
-offset_bottom = 190.37085
-position_offset = Vector2(199, 140.37085)
+offset_left = 241.0
+offset_top = 123.0
+offset_right = 292.0
+offset_bottom = 173.0
+position_offset = Vector2(241, 123)
 ItemIcon = ExtResource("224_6qefh")
+NextNodes = [NodePath("../SteelArrow")]
+itemname = "Iron Ammo"
 Cost = 1
 
-[node name="SteelArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="SteelArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 177.0
+offset_top = 54.37085
+offset_right = 228.0
+offset_bottom = 104.37085
+position_offset = Vector2(177, 54.37085)
+ItemIcon = ExtResource("225_ahqe7")
+NextNodes = [NodePath("../MithrilArrow")]
+itemname = "Steel Ammo"
+Cost = 1
+
+[node name="MithrilArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 177.0
+offset_top = -69.0
+offset_right = 228.0
+offset_bottom = -19.0
+position_offset = Vector2(177, -69)
+ItemIcon = ExtResource("226_eu17p")
+NextNodes = [NodePath("../AdamantArrow")]
+itemname = "Mithril Ammo"
+Cost = 1
+
+[node name="AdamantArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = 161.0
-offset_top = 54.37085
+offset_top = -157.0
 offset_right = 212.0
-offset_bottom = 104.37085
-position_offset = Vector2(161, 54.37085)
-ItemIcon = ExtResource("225_ahqe7")
-Cost = 1
-
-[node name="MithrilArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 199.0
-offset_top = -18.62915
-offset_right = 250.0
-offset_bottom = 31.37085
-position_offset = Vector2(199, -18.62915)
-ItemIcon = ExtResource("226_eu17p")
-Cost = 1
-
-[node name="AdamantArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 156.0
-offset_top = -91.0
-offset_right = 207.0
-offset_bottom = -41.0
-position_offset = Vector2(156, -91)
+offset_bottom = -107.0
+position_offset = Vector2(161, -157)
 ItemIcon = ExtResource("227_4w1tx")
+NextNodes = [NodePath("../RuneArrow")]
+itemname = "Adamant Ammo"
 Cost = 1
 
-[node name="RuneArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RuneArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 63.0
-offset_top = -144.0
-offset_right = 114.0
-offset_bottom = -94.0
-position_offset = Vector2(63, -144)
+offset_left = 73.0
+offset_top = -197.0
+offset_right = 124.0
+offset_bottom = -147.0
+position_offset = Vector2(73, -197)
 ItemIcon = ExtResource("228_khllu")
+NextNodes = [NodePath("../AmathystArrow")]
+itemname = "Rune Ammo"
 Cost = 1
 
-[node name="AmathystArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="AmathystArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -41.0
-offset_top = -119.0
-offset_right = 10.0
-offset_bottom = -69.0
-position_offset = Vector2(-41, -119)
+offset_left = -7.0
+offset_top = -141.0
+offset_right = 44.0
+offset_bottom = -91.0
+position_offset = Vector2(-7, -141)
 ItemIcon = ExtResource("229_e1qi0")
+NextNodes = [NodePath("../DragonArrow"), NodePath("../Ava1")]
+itemname = "Amethyst Ammo"
 Cost = 1
 
-[node name="DragonArrow" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DragonArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -114.0
-offset_top = -51.0
-offset_right = -64.0
-offset_bottom = -1.0
-position_offset = Vector2(-114, -51)
+offset_left = -103.0
+offset_top = -141.0
+offset_right = -53.0
+offset_bottom = -91.0
+position_offset = Vector2(-103, -141)
 ItemIcon = ExtResource("230_p3bv2")
+NextNodes = [NodePath("../RubyBolts"), NodePath("../DiamondBolts"), NodePath("../TBow")]
+itemname = "Dragon Ammo"
 Cost = 1
 
-[node name="RubyBolts" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="TBow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -221.0
-offset_top = -16.0
-offset_right = -171.0
-offset_bottom = 35.0
-position_offset = Vector2(-221, -16)
+offset_left = -103.0
+offset_top = -261.0
+offset_right = -53.0
+offset_bottom = -211.0
+position_offset = Vector2(-103, -261)
+ItemIcon = ExtResource("264_rrjbx")
+itemname = "Twister bow"
+Cost = 10
+
+[node name="RubyBolts" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -207.0
+offset_top = -197.0
+offset_right = -157.0
+offset_bottom = -146.0
+position_offset = Vector2(-207, -197)
 ItemIcon = ExtResource("274_uq243")
+itemname = "Ruby Dragon bolts(e)"
 Cost = 1
 
-[node name="DiamondBolts" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DiamondBolts" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -84.0
-offset_top = 38.0
-offset_right = -34.0
-offset_bottom = 89.0
-position_offset = Vector2(-84, 38)
+offset_left = -207.0
+offset_top = -77.0
+offset_right = -157.0
+offset_bottom = -26.0
+position_offset = Vector2(-207, -77)
 ItemIcon = ExtResource("275_fvwem")
+itemname = "Diamond Dragon bolts(e)"
 Cost = 1
 
-[node name="LeatherGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="LeatherGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 464.0
-offset_top = 296.2964
-offset_right = 514.0
-offset_bottom = 346.2964
-position_offset = Vector2(464, 296.2964)
+offset_left = 529.0
+offset_top = 315.0
+offset_right = 579.0
+offset_bottom = 365.0
+position_offset = Vector2(529, 315)
 ItemIcon = ExtResource("231_if2br")
 NextNodes = [NodePath("../BronzeGloves")]
+itemname = "Hardleather gloves"
 Cost = 1
 
-[node name="BronzeGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BronzeGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 541.0
-offset_top = 227.29639
-offset_right = 591.0
-offset_bottom = 277.2964
-position_offset = Vector2(541, 227.29639)
+offset_left = 633.0
+offset_top = 315.0
+offset_right = 683.0
+offset_bottom = 365.0
+position_offset = Vector2(633, 315)
 ItemIcon = ExtResource("232_7xt71")
 NextNodes = [NodePath("../IronGloves")]
+itemname = "Bronze gloves"
 
-[node name="IronGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="IronGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 591.0
-offset_top = 118.29639
-offset_right = 641.0
-offset_bottom = 168.29639
-position_offset = Vector2(591, 118.29639)
+offset_left = 761.0
+offset_top = 315.0
+offset_right = 811.0
+offset_bottom = 365.0
+position_offset = Vector2(761, 315)
 ItemIcon = ExtResource("233_f22gq")
 NextNodes = [NodePath("../SteelGloves"), NodePath("../AntiDragonShield")]
+itemname = "Iron gloves"
 
-[node name="SteelGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="SteelGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 661.0
-offset_top = 2.0
-offset_right = 711.0
-offset_bottom = 52.0
-position_offset = Vector2(661, 2)
+offset_left = 761.0
+offset_top = 187.0
+offset_right = 811.0
+offset_bottom = 237.0
+position_offset = Vector2(761, 187)
 ItemIcon = ExtResource("234_26864")
 NextNodes = [NodePath("../BlackGloves")]
+itemname = "Steel gloves"
 Cost = 1
 
-[node name="BlackGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="BlackGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 729.0
-offset_top = -54.0
-offset_right = 779.0
-offset_bottom = -4.0
-position_offset = Vector2(729, -54)
+offset_left = 697.0
+offset_top = 123.0
+offset_right = 747.0
+offset_bottom = 173.0
+position_offset = Vector2(697, 123)
 ItemIcon = ExtResource("235_8jnh4")
 NextNodes = [NodePath("../MithrilGloves")]
+itemname = "Black gloves"
 
-[node name="MithrilGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="MithrilGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 834.0
-offset_top = -42.0
-offset_right = 884.0
-offset_bottom = 8.0
-position_offset = Vector2(834, -42)
+offset_left = 729.0
+offset_top = 19.0
+offset_right = 779.0
+offset_bottom = 69.0
+position_offset = Vector2(729, 19)
 ItemIcon = ExtResource("236_6vb1k")
 NextNodes = [NodePath("../AdamantGloves")]
+itemname = "Mithril gloves"
 
-[node name="AdamantGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="AdamantGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 901.0
-offset_top = 13.0
-offset_right = 951.0
-offset_bottom = 63.0
-position_offset = Vector2(901, 13)
+offset_left = 825.0
+offset_top = -5.0
+offset_right = 875.0
+offset_bottom = 45.0
+position_offset = Vector2(825, -5)
 ItemIcon = ExtResource("237_jjbne")
 NextNodes = [NodePath("../RuneGloves")]
+itemname = "Adamant gloves"
 
-[node name="RuneGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="RuneGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 862.0
-offset_top = 98.29639
-offset_right = 912.0
-offset_bottom = 148.29639
-position_offset = Vector2(862, 98.29639)
+offset_left = 889.0
+offset_top = 59.0
+offset_right = 939.0
+offset_bottom = 109.0
+position_offset = Vector2(889, 59)
 ItemIcon = ExtResource("238_s7vad")
 NextNodes = [NodePath("../DragonGloves"), NodePath("../VoidGloves")]
+itemname = "Rune gloves"
 
-[node name="DragonGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="DragonGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 823.0
-offset_top = 194.29639
-offset_right = 873.0
-offset_bottom = 244.29639
-position_offset = Vector2(823, 194.29639)
+offset_left = 889.0
+offset_top = 163.0
+offset_right = 939.0
+offset_bottom = 213.0
+position_offset = Vector2(889, 163)
 ItemIcon = ExtResource("239_rvsj3")
 NextNodes = [NodePath("../BarrowsGloves"), NodePath("../BurningClaws")]
+itemname = "Dragon gloves"
 
-[node name="BarrowsGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="BarrowsGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 753.0
-offset_top = 109.0
-offset_right = 803.0
-offset_bottom = 159.0
-position_offset = Vector2(753, 109)
+offset_left = 809.0
+offset_top = 99.0
+offset_right = 859.0
+offset_bottom = 149.0
+position_offset = Vector2(809, 99)
 ItemIcon = ExtResource("240_8pj8q")
+itemname = "Barrows gloves"
 
-[node name="VoidTop" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="VoidTop" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1063.0
-offset_top = -3.0002441
-offset_right = 1113.0
-offset_bottom = 46.999756
-position_offset = Vector2(1063, -3.0002441)
+offset_left = 1081.0
+offset_top = 99.0
+offset_right = 1131.0
+offset_bottom = 149.0
+position_offset = Vector2(1081, 99)
 ItemIcon = ExtResource("241_f22gq")
 NextNodes = [NodePath("../VoidSeal")]
+itemname = "Void knight top"
 
-[node name="VoidGloves" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="VoidGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 961.0
-offset_top = 103.29639
-offset_right = 1011.0
-offset_bottom = 153.29639
-position_offset = Vector2(961, 103.29639)
+offset_left = 977.0
+offset_top = 59.0
+offset_right = 1027.0
+offset_bottom = 109.0
+position_offset = Vector2(977, 59)
 ItemIcon = ExtResource("242_26864")
 NextNodes = [NodePath("../VoidTop"), NodePath("../VoidBottom"), NodePath("../VoidMelee"), NodePath("../Voidmagic"), NodePath("../VoidRange"), NodePath("../VoidMace")]
+itemname = "Void knight gloves"
 
-[node name="VoidBottom" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="VoidBottom" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1059.0
-offset_top = 133.99976
-offset_right = 1109.0
-offset_bottom = 183.99976
-position_offset = Vector2(1059, 133.99976)
+offset_left = 1081.0
+offset_top = 163.0
+offset_right = 1131.0
+offset_bottom = 213.0
+position_offset = Vector2(1081, 163)
 ItemIcon = ExtResource("243_8jnh4")
 NextNodes = [NodePath("../VoidSeal")]
+itemname = "Void knight robe"
 
-[node name="VoidMelee" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="VoidMelee" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1061.0
-offset_top = -72.0
-offset_right = 1111.0
-offset_bottom = -22.0
-position_offset = Vector2(1061, -72)
+offset_left = 1081.0
+offset_top = -101.0
+offset_right = 1131.0
+offset_bottom = -51.0
+position_offset = Vector2(1081, -101)
 ItemIcon = ExtResource("244_6vb1k")
 NextNodes = [NodePath("../VoidSeal")]
+itemname = "Void melee helm"
 
-[node name="Voidmagic" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="Voidmagic" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1059.0
-offset_top = 256.99976
-offset_right = 1109.0
-offset_bottom = 306.99976
-position_offset = Vector2(1059, 256.99976)
+offset_left = 1081.0
+offset_top = -37.0
+offset_right = 1131.0
+offset_bottom = 13.0
+position_offset = Vector2(1081, -37)
 ItemIcon = ExtResource("245_jjbne")
 NextNodes = [NodePath("../VoidSeal")]
+itemname = "Void mage helm"
 
-[node name="VoidRange" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="VoidRange" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1061.0
-offset_top = 65.999756
-offset_right = 1111.0
-offset_bottom = 115.999756
-position_offset = Vector2(1061, 65.999756)
+offset_left = 1081.0
+offset_top = 27.0
+offset_right = 1131.0
+offset_bottom = 77.0
+position_offset = Vector2(1081, 27)
 ItemIcon = ExtResource("246_s7vad")
 NextNodes = [NodePath("../VoidSeal")]
+itemname = "Void ranger helm"
 
-[node name="VoidSeal" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="VoidSeal" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1203.0
-offset_top = 102.29639
-offset_right = 1253.0
-offset_bottom = 152.29639
-position_offset = Vector2(1203, 102.29639)
+offset_left = 1209.0
+offset_top = 59.0
+offset_right = 1259.0
+offset_bottom = 109.0
+position_offset = Vector2(1209, 59)
 ItemIcon = ExtResource("247_rvsj3")
 NextNodes = [NodePath("../EliteVoidTop"), NodePath("../EliteVoidBottom")]
 EnablesRquired = 6
+itemname = "Void seal"
 
-[node name="VoidMace" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="VoidMace" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1062.0
-offset_top = 193.99976
-offset_right = 1112.0
-offset_bottom = 243.99976
-position_offset = Vector2(1062, 193.99976)
+offset_left = 1081.0
+offset_top = 227.0
+offset_right = 1131.0
+offset_bottom = 277.0
+position_offset = Vector2(1081, 227)
 ItemIcon = ExtResource("248_8pj8q")
 NextNodes = [NodePath("../VoidSeal")]
+itemname = "Void knight mace"
 
-[node name="EliteVoidTop" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="EliteVoidTop" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1318.0
-offset_top = 166.99976
-offset_right = 1368.0
-offset_bottom = 216.99976
-position_offset = Vector2(1318, 166.99976)
+offset_left = 1337.0
+offset_top = 123.0
+offset_right = 1387.0
+offset_bottom = 173.0
+position_offset = Vector2(1337, 123)
 ItemIcon = ExtResource("249_rjsjs")
+itemname = "Elite void top"
 
-[node name="EliteVoidBottom" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="EliteVoidBottom" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1314.0
-offset_top = 54.296387
-offset_right = 1364.0
-offset_bottom = 104.29639
-position_offset = Vector2(1314, 54.296387)
+offset_left = 1337.0
+offset_top = -5.0
+offset_right = 1387.0
+offset_bottom = 45.0
+position_offset = Vector2(1337, -5)
 ItemIcon = ExtResource("250_uemax")
+itemname = "Elite void robe"
 
-[node name="StrengthPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+[node name="ImbuedHeart" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 782.0
-offset_top = 399.0
-offset_right = 832.0
-offset_bottom = 449.0
-position_offset = Vector2(782, 399)
-ItemIcon = ExtResource("251_21y2k")
-NextNodes = [null]
-Cost = 1
-
-[node name="attack pot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 542.0
-offset_top = 405.0
-offset_right = 592.0
-offset_bottom = 455.0
-position_offset = Vector2(542, 405)
-ItemIcon = ExtResource("252_pgs3b")
-NextNodes = [null]
-Cost = 1
-
-[node name="CombatPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 661.0
-offset_top = 494.0
-offset_right = 711.0
-offset_bottom = 544.0
-position_offset = Vector2(661, 494)
-ItemIcon = ExtResource("253_5mesw")
-NextNodes = [null, null, null]
-EnablesRquired = 3
-Cost = 1
-
-[node name="SuperAttack" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 543.0
-offset_top = 600.0
-offset_right = 593.0
-offset_bottom = 650.0
-position_offset = Vector2(543, 600)
-ItemIcon = ExtResource("254_nm6pc")
-NextNodes = [null]
-Cost = 1
-
-[node name="SuperDefencepot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 659.0
-offset_top = 605.2964
-offset_right = 709.0
-offset_bottom = 655.2964
-position_offset = Vector2(659, 605.2964)
-ItemIcon = ExtResource("255_j1ib5")
-NextNodes = [null]
-Cost = 1
-
-[node name="SuperCombatPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 659.0
-offset_top = 725.2964
-offset_right = 709.0
-offset_bottom = 775.2964
-position_offset = Vector2(659, 725.2964)
-ItemIcon = ExtResource("256_g5ode")
-Cost = 1
-
-[node name="magicPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 767.0
-offset_top = 719.0
-offset_right = 817.0
-offset_bottom = 769.0
-position_offset = Vector2(767, 719)
-ItemIcon = ExtResource("257_k8m32")
-Cost = 1
-
-[node name="DivineMagicPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 852.0
-offset_top = 723.0
-offset_right = 903.0
-offset_bottom = 774.0
-position_offset = Vector2(852, 723)
-ItemIcon = ExtResource("258_gode4")
-Cost = 1
-
-[node name="ImbuedHeart" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 949.0
-offset_top = 722.0
-offset_right = 1000.0
-offset_bottom = 773.0
-position_offset = Vector2(949, 722)
+offset_left = -223.0
+offset_top = 123.0
+offset_right = -172.0
+offset_bottom = 174.0
+position_offset = Vector2(-223, 123)
 ItemIcon = ExtResource("259_yuii8")
+NextNodes = [NodePath("../Saturatedheart")]
+itemname = "Imbued heart"
 Cost = 1
 
-[node name="Saturatedheart" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Saturatedheart" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 1039.0
-offset_top = 724.0
-offset_right = 1090.0
-offset_bottom = 775.0
-position_offset = Vector2(1039, 724)
+offset_left = -223.0
+offset_top = 259.0
+offset_right = -172.0
+offset_bottom = 310.0
+position_offset = Vector2(-223, 259)
 ItemIcon = ExtResource("260_ivnhw")
-Cost = 1
-
-[node name="RangingPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 546.0
-offset_top = 726.0
-offset_right = 596.0
-offset_bottom = 776.0
-position_offset = Vector2(546, 726)
-ItemIcon = ExtResource("261_rae3k")
-Cost = 1
-
-[node name="BastionPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 442.0
-offset_top = 726.0
-offset_right = 492.0
-offset_bottom = 776.0
-position_offset = Vector2(442, 726)
-ItemIcon = ExtResource("262_37kty")
-Cost = 1
-
-[node name="Divinebastion" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 340.0
-offset_top = 726.0
-offset_right = 391.0
-offset_bottom = 777.0
-position_offset = Vector2(340, 726)
-ItemIcon = ExtResource("263_885yc")
-Cost = 1
-
-[node name="DivineRangingPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 440.0
-offset_top = 638.0
-offset_right = 491.0
-offset_bottom = 689.0
-position_offset = Vector2(440, 638)
-ItemIcon = ExtResource("264_5imdm")
-Cost = 1
-
-[node name="DivineSuperAttack" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 559.0
-offset_top = 821.0
-offset_right = 610.0
-offset_bottom = 872.0
-position_offset = Vector2(559, 821)
-ItemIcon = ExtResource("265_yawk4")
-Cost = 1
-
-[node name="DivineSuperDefencePot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 656.0
-offset_top = 810.0
-offset_right = 707.0
-offset_bottom = 861.0
-position_offset = Vector2(656, 810)
-ItemIcon = ExtResource("266_44fi5")
-Cost = 1
-
-[node name="DivineSuperStrengthPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 772.0
-offset_top = 817.0
-offset_right = 823.0
-offset_bottom = 868.0
-position_offset = Vector2(772, 817)
-ItemIcon = ExtResource("267_d3eug")
-Cost = 1
-
-[node name="DivineSupercombatPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 660.0
-offset_top = 925.0
-offset_right = 711.0
-offset_bottom = 976.0
-position_offset = Vector2(660, 925)
-ItemIcon = ExtResource("268_cwb7a")
-Cost = 1
-
-[node name="SuperStrengthPot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 778.0
-offset_top = 601.2964
-offset_right = 828.0
-offset_bottom = 651.2964
-position_offset = Vector2(778, 601.2964)
-ItemIcon = ExtResource("269_y5dcv")
-NextNodes = [null]
-Cost = 1
-
-[node name="DefencePot" parent="TabContainer/Credits/PanelContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
-layout_mode = 0
-offset_left = 662.0
-offset_top = 386.0
-offset_right = 712.0
-offset_bottom = 436.0
-position_offset = Vector2(662, 386)
-ItemIcon = ExtResource("270_ler6j")
-NextNodes = [null]
+itemname = "Saturated heart"
 Cost = 1
 
 [node name="LOAD" type="Button" parent="."]

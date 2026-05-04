@@ -3,7 +3,7 @@ using System;
 
 public partial class GameManger : Control
 {
-    private int Credits = 99;
+    private int Credits = 1;
 
     public event Action<int> OnCreditsUpdated;
 

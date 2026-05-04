@@ -1,7 +1,10 @@
-[gd_resource type="Resource" script_class="DropData" load_steps=2 format=3 uid="uid://b5asfbyi83bqv"]
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b5asfbyi83bqv"]
 
+[ext_resource type="Texture2D" uid="uid://cebl7ftwcust3" path="res://assets/ItemIcons/BossIcons/Spirit_angler_headband.png" id="1_7r2mv"]
 [ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_utimp"]
 
 [resource]
 script = ExtResource("1_utimp")
+Name = "Spirit angler headband"
+Icon = ExtResource("1_7r2mv")
 metadata/_custom_type_script = "uid://dqwge0v8wrneg"
