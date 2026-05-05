@@ -163,38 +163,38 @@ public partial class BossButton : AspectRatioContainer
     }
 
 
-private void UpdateCombatTasksState(combatTier _combatTier)
-{
-    //check combat tasks
-    bool foundOfTier = false;
-        foreach(CombatTaskData data in CombatTasks)
-        {
-            if (data.Tier != _combatTier) continue;
-            foundOfTier = true;
-
-            if(data.Finished == false)
-            {
-                return;
-            }
-        }
-        if(foundOfTier == false) return;
-
-    //award credit
-    Godot.Collections.Dictionary<combatTier,StringName> CreditNames = new Godot.Collections.Dictionary<combatTier,StringName>()
+    private void UpdateCombatTasksState(combatTier _combatTier)
     {
-        {combatTier.Easy, "EasyCombat"},
-        {combatTier.Medium, "MedCombat"},
-        {combatTier.Hard, "HardCombat"},
-        {combatTier.Elite, "EliteCombat"},
-        {combatTier.Master, "MasterCombat"},
-        {combatTier.Grandmaster, "GrandmasterCombat"},
-    };
+        //check combat tasks
+        bool foundOfTier = false;
+            foreach(CombatTaskData data in CombatTasks)
+            {
+                if (data.Tier != _combatTier) continue;
+                foundOfTier = true;
 
-    AwardCredit(CreditNames[_combatTier]);
+                if(data.Finished == false)
+                {
+                    return;
+                }
+            }
+            if(foundOfTier == false) return;
 
-}
+        //award credit
+        Godot.Collections.Dictionary<combatTier,StringName> CreditNames = new Godot.Collections.Dictionary<combatTier,StringName>()
+        {
+            {combatTier.Easy, "EasyCombat"},
+            {combatTier.Medium, "MedCombat"},
+            {combatTier.Hard, "HardCombat"},
+            {combatTier.Elite, "EliteCombat"},
+            {combatTier.Master, "MasterCombat"},
+            {combatTier.Grandmaster, "GrandmasterCombat"},
+        };
 
-private void UpdateItemDropsState()
+        AwardCredit(CreditNames[_combatTier]);
+
+    }
+
+    private void UpdateItemDropsState()
     {
         if (Drops.Keys.Count == 0) return;
 
@@ -236,7 +236,7 @@ private void UpdateItemDropsState()
         AwardCredit("Jar");
     }
 
-private void AwardCredit(StringName CreditName)
+    private void AwardCredit(StringName CreditName)
     {
         if(!Unlocked) return;
 

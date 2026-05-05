@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bw1id3nouv6xn"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ob883"]
+[ext_resource type="Texture2D" uid="uid://dcpmajay3r230" path="res://assets/ItemIcons/Callisto/Claws_of_callisto.png" id="1_ym7bh"]
+
+[resource]
+script = ExtResource("1_ob883")
+Name = "Claws of callisto"
+Icon = ExtResource("1_ym7bh")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

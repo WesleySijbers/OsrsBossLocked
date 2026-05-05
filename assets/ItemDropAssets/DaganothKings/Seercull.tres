@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ddaj0e4djs7pt"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_7gjws"]
+[ext_resource type="Texture2D" uid="uid://b4p1r8wo55hgm" path="res://assets/ItemIcons/Dagannoth_Kings/Seercull.png" id="1_aqbl5"]
+
+[resource]
+script = ExtResource("1_7gjws")
+Name = "Seercull"
+Icon = ExtResource("1_aqbl5")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

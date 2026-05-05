@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://y36lppalbbxg"]
+
+[ext_resource type="Texture2D" uid="uid://dl7jhr6isctvo" path="res://assets/ItemIcons/Grotesque_Guardians/Granite_ring.png" id="1_xuthh"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_y6vwh"]
+
+[resource]
+script = ExtResource("1_y6vwh")
+Name = "Granite ring"
+Icon = ExtResource("1_xuthh")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dbp4spxw22it4"]
+
+[ext_resource type="Texture2D" uid="uid://m06i2ftqyydu" path="res://assets/ItemIcons/Vetion/Voidwaker_blade.png" id="1_gynxs"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_xsow8"]
+
+[resource]
+script = ExtResource("1_xsow8")
+Name = "Voidwaker blade"
+Icon = ExtResource("1_gynxs")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

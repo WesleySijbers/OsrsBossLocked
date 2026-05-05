@@ -1,4 +1,4 @@
-[gd_scene load_steps=825 format=3 uid="uid://11epao7oc83w"]
+[gd_scene load_steps=893 format=3 uid="uid://11epao7oc83w"]
 
 [ext_resource type="PackedScene" uid="uid://dck7csxc1c367" path="res://BossButton.tscn" id="1_glv2v"]
 [ext_resource type="Script" uid="uid://qtlhh0277p0u" path="res://GameManger.cs" id="1_marsu"]
@@ -29,23 +29,31 @@
 [ext_resource type="Texture2D" uid="uid://dpcxtqtn2mrg3" path="res://assets/ItemIcons/BossIcons/Ancient_staff.png" id="14_sph85"]
 [ext_resource type="Texture2D" uid="uid://b7jtxx7eo17b2" path="res://assets/ItemIcons/BossIcons/Pet_kraken.png" id="15_o7g6l"]
 [ext_resource type="Resource" uid="uid://bnj4q7fvbswhv" path="res://assets/ItemDropAssets/Bryophyta/Bryophyta_essence.tres" id="15_uecmj"]
+[ext_resource type="Resource" uid="uid://cqifey8h5dqtn" path="res://assets/ItemDropAssets/Wintertodt/Burnt page.tres" id="16_nnlqo"]
 [ext_resource type="Texture2D" uid="uid://c8lrff3i6tqxf" path="res://assets/ItemIcons/BossIcons/Sraracha.png" id="16_vi5kq"]
 [ext_resource type="Texture2D" uid="uid://co4b8biol2bh1" path="res://assets/ItemIcons/BossIcons/Prince_black_dragon.png" id="17_5mkgo"]
+[ext_resource type="Resource" uid="uid://cq6j053gux850" path="res://assets/ItemDropAssets/Wintertodt/Pyromancer hood.tres" id="17_62ef8"]
 [ext_resource type="Texture2D" uid="uid://b5ejx6xca2nbs" path="res://assets/ItemIcons/BossIcons/Smolcano.png" id="18_3ccbu"]
+[ext_resource type="Resource" uid="uid://icvcmsi8gc0u" path="res://assets/ItemDropAssets/Wintertodt/Pyromancer garb.tres" id="18_3h7hk"]
 [ext_resource type="Resource" uid="uid://d3gby483x0gqi" path="res://assets/ItemDropAssets/Tempoross/SpiritFlakes.tres" id="18_rkgid"]
+[ext_resource type="Resource" uid="uid://j3kf2vnrvc6f" path="res://assets/ItemDropAssets/Wintertodt/Pyromancer robe.tres" id="19_c5871"]
 [ext_resource type="Texture2D" uid="uid://cljkb43arostr" path="res://assets/ItemIcons/BossIcons/Pet_smoke_devil.png" id="19_ny7u2"]
 [ext_resource type="Resource" uid="uid://dxeu44qclfjta" path="res://assets/ItemDropAssets/Tempoross/SoakedPage.tres" id="19_y5qkn"]
 [ext_resource type="Texture2D" uid="uid://dgys5w5n34aj2" path="res://assets/ItemIcons/BossIcons/Gull_(pet).png" id="20_8h1yq"]
+[ext_resource type="Resource" uid="uid://dxhacx8kp1i1u" path="res://assets/ItemDropAssets/Wintertodt/Pyromancer boots.tres" id="20_26oun"]
 [ext_resource type="Resource" uid="uid://diwj1jf2y8x6" path="res://assets/ItemDropAssets/Tempoross/FishBarrel.tres" id="20_08030"]
 [ext_resource type="Texture2D" uid="uid://dft1cgmt8hjiy" path="res://assets/ItemIcons/BossIcons/Casket.png" id="20_x3yn0"]
 [ext_resource type="Texture2D" uid="uid://dneoagpqeb3w6" path="res://assets/ItemIcons/BossIcons/Twinflame_staff.png" id="21_1w2xm"]
+[ext_resource type="Resource" uid="uid://dr22s88hpocxa" path="res://assets/ItemDropAssets/Wintertodt/Warm gloves.tres" id="21_km5g2"]
 [ext_resource type="Resource" uid="uid://d2gvdgxmpocqd" path="res://assets/ItemDropAssets/Tempoross/TackleBox.tres" id="21_vybqf"]
+[ext_resource type="Resource" uid="uid://cu5ixyvpn8pua" path="res://assets/ItemDropAssets/Wintertodt/Tome of fire (empty).tres" id="22_gaorv"]
 [ext_resource type="Texture2D" uid="uid://dsol01twdvfk5" path="res://assets/ItemIcons/BossIcons/Eclipse_moon_helm.png" id="22_gngx1"]
 [ext_resource type="Resource" uid="uid://cfmmadndl8sap" path="res://assets/ItemDropAssets/Tempoross/BigHarpoonFish.tres" id="22_marsu"]
 [ext_resource type="Resource" uid="uid://dvrcir153xsq1" path="res://assets/ItemDropAssets/Tempoross/TomeOfWater.tres" id="23_imbc2"]
 [ext_resource type="Texture2D" uid="uid://dpwjq4mksdkrj" path="res://assets/ItemIcons/BossIcons/Pet_general_graardor.png" id="23_jt61w"]
 [ext_resource type="Resource" uid="uid://yurgnlajynh4" path="res://assets/ItemDropAssets/Tempoross/DragonHarpoon.tres" id="24_6xmvy"]
 [ext_resource type="Texture2D" uid="uid://cq4af1pje48ry" path="res://assets/ItemIcons/BossIcons/Pet_k'ril_tsutsaroth.png" id="24_v8qla"]
+[ext_resource type="Resource" uid="uid://dryvr356sc8k" path="res://assets/ItemDropAssets/Wintertodt/Phoenix.tres" id="24_x33kr"]
 [ext_resource type="Resource" uid="uid://b5asfbyi83bqv" path="res://assets/ItemDropAssets/Tempoross/SpiritAnglerheadBang.tres" id="25_xkfyu"]
 [ext_resource type="Texture2D" uid="uid://ds2yx0uayo5ce" path="res://assets/ItemIcons/BossIcons/Pet_zilyana.png" id="25_y1tbi"]
 [ext_resource type="Texture2D" uid="uid://b21u53rf1s2p7" path="res://assets/ItemIcons/BossIcons/Nexling.png" id="26_c2s76"]
@@ -220,66 +228,116 @@
 [ext_resource type="Resource" uid="uid://crrw37lp312ar" path="res://assets/ItemDropAssets/Scorpia/OdiumShard3.tres" id="173_7lw36"]
 [ext_resource type="Resource" uid="uid://ba8ghx38calu8" path="res://assets/ItemDropAssets/_generic/Dragon2H.tres" id="174_5k0po"]
 [ext_resource type="Resource" uid="uid://cd1ijhmwq1oh4" path="res://assets/ItemDropAssets/Scorpia/ScorpiaOffspring.tres" id="175_yswul"]
+[ext_resource type="Resource" uid="uid://jgyio0fyd8v7" path="res://assets/ItemDropAssets/Vetion/SkullOfVetion.tres" id="187_qinu5"]
+[ext_resource type="Resource" uid="uid://dbp4spxw22it4" path="res://assets/ItemDropAssets/Vetion/VoidwakerBlade.tres" id="188_uu5u3"]
+[ext_resource type="Resource" uid="uid://dc5x6uvmovmxf" path="res://assets/ItemDropAssets/Vetion/RingOfTheGods.tres" id="189_1mm7m"]
+[ext_resource type="Resource" uid="uid://dts1mqw26ky22" path="res://assets/ItemDropAssets/Vetion/vetJr.tres" id="190_rrjbx"]
+[ext_resource type="Resource" uid="uid://cxno4va3sbvff" path="res://assets/ItemDropAssets/Spindel/Fangs_of_venenatis.tres" id="192_s6jpq"]
+[ext_resource type="Resource" uid="uid://chnvx0yipqosy" path="res://assets/ItemDropAssets/Spindel/Voidwaker_Gem.tres" id="193_6r5l6"]
+[ext_resource type="Resource" uid="uid://bhgy71ger3g66" path="res://assets/ItemDropAssets/Spindel/Treasonous_ring.tres" id="194_kmjw6"]
+[ext_resource type="Resource" uid="uid://dexbiahbhk4ok" path="res://assets/ItemDropAssets/Spindel/Venenatis_spiderling.tres" id="195_kj5hv"]
+[ext_resource type="Resource" uid="uid://bw1id3nouv6xn" path="res://assets/ItemDropAssets/Callisto/ClawsOfCallisto.tres" id="197_7gpnt"]
+[ext_resource type="Resource" uid="uid://bsn2cjuw074vr" path="res://assets/ItemDropAssets/Callisto/TyranicalRing.tres" id="198_vs3tq"]
+[ext_resource type="Resource" uid="uid://yyy3ik2gi4v3" path="res://assets/ItemDropAssets/Callisto/VoidwakerHilt.tres" id="199_sfwua"]
+[ext_resource type="Resource" uid="uid://cidoihy325hpr" path="res://assets/ItemDropAssets/Callisto/Cub.tres" id="200_hp6l0"]
+[ext_resource type="Resource" uid="uid://lgsny0gc5vyk" path="res://assets/ItemDropAssets/DaganothKings/ArcherRing.tres" id="202_sfwua"]
+[ext_resource type="Resource" uid="uid://cfna2cqpqcmne" path="res://assets/ItemDropAssets/DaganothKings/BerserkRing.tres" id="203_hp6l0"]
+[ext_resource type="Resource" uid="uid://gkwglysxrr0r" path="res://assets/ItemDropAssets/DaganothKings/Seersring.tres" id="204_c11pv"]
+[ext_resource type="Resource" uid="uid://c26p3q8a5cq61" path="res://assets/ItemDropAssets/DaganothKings/WarriorRing.tres" id="205_ftk7n"]
+[ext_resource type="Resource" uid="uid://ddaj0e4djs7pt" path="res://assets/ItemDropAssets/DaganothKings/Seercull.tres" id="206_uchpx"]
+[ext_resource type="Resource" uid="uid://tmhr0o7e7lmn" path="res://assets/ItemDropAssets/DaganothKings/Mudbattlestaff.tres" id="207_w77cc"]
+[ext_resource type="Resource" uid="uid://d3xl6xdh1ugye" path="res://assets/ItemDropAssets/_generic/DragonAxe.tres" id="208_8lb32"]
+[ext_resource type="Resource" uid="uid://ddmtjx65hrjgv" path="res://assets/ItemDropAssets/DaganothKings/PetPrime.tres" id="209_n0ek8"]
+[ext_resource type="Resource" uid="uid://ex17ge045woc" path="res://assets/ItemDropAssets/DaganothKings/PetRex.tres" id="210_ixtw3"]
+[ext_resource type="Resource" uid="uid://d0pd5h2rjd861" path="res://assets/ItemDropAssets/DaganothKings/PetSupreme.tres" id="211_f6xhr"]
 [ext_resource type="PackedScene" uid="uid://djwpqmmuol27b" path="res://RewardNode.tscn" id="213_183p3"]
 [ext_resource type="Script" uid="uid://dps6lfdronkvb" path="res://RewardDetails.cs" id="213_bbw0l"]
+[ext_resource type="Resource" uid="uid://d286r8frdtnol" path="res://assets/ItemDropAssets/Grotesque_Guardians/Granite_gloves.tres" id="213_uq243"]
+[ext_resource type="Resource" uid="uid://y36lppalbbxg" path="res://assets/ItemDropAssets/Grotesque_Guardians/Granite_ring.tres" id="214_fvwem"]
 [ext_resource type="Texture2D" uid="uid://cauc0mv3eu84x" path="res://assets/RewardItems/Icons/Bronze_defender.png" id="214_xpnqb"]
 [ext_resource type="Texture2D" uid="uid://drr1wqod7ccyq" path="res://assets/RewardItems/Icons/Iron_defender.png" id="215_bbw0l"]
+[ext_resource type="Resource" uid="uid://bp2wnq5th4666" path="res://assets/ItemDropAssets/Grotesque_Guardians/Granite_hammer.tres" id="215_cexpb"]
+[ext_resource type="Resource" uid="uid://cxgsleg7jy42t" path="res://assets/ItemDropAssets/Grotesque_Guardians/Black_tourmaline_core.tres" id="216_87lef"]
 [ext_resource type="Texture2D" uid="uid://ds57g5rbb035x" path="res://assets/RewardItems/Icons/Steel_defender.png" id="216_bcjhn"]
 [ext_resource type="Texture2D" uid="uid://owxj00wv7cgj" path="res://assets/RewardItems/Icons/Anti-dragon_shield.png" id="216_d40j1"]
 [ext_resource type="Texture2D" uid="uid://c2m1nrtimj82y" path="res://assets/RewardItems/Icons/Black_defender.png" id="217_k5qk0"]
+[ext_resource type="Resource" uid="uid://0r22e2np5rn8" path="res://assets/ItemDropAssets/Grotesque_Guardians/Granite_dust.tres" id="217_oy43p"]
 [ext_resource type="Texture2D" uid="uid://iebbtc642eci" path="res://assets/RewardItems/Icons/Ancient_spellbook.png" id="217_sfwua"]
 [ext_resource type="Texture2D" uid="uid://7vlj51627r2v" path="res://assets/RewardItems/Icons/Ava's_attractor.png" id="217_y1fbs"]
+[ext_resource type="Resource" uid="uid://w221beoxekx" path="res://assets/ItemDropAssets/Grotesque_Guardians/Noon.tres" id="218_0skh4"]
 [ext_resource type="Texture2D" uid="uid://bv2baqi7xg4ed" path="res://assets/RewardItems/Icons/Arceuus_spellbook.png" id="218_hp6l0"]
 [ext_resource type="Texture2D" uid="uid://d07gfjunvoon0" path="res://assets/RewardItems/Icons/Ava's_accumulator.png" id="218_svgun"]
 [ext_resource type="Texture2D" uid="uid://jewk841xod0h" path="res://assets/RewardItems/Icons/Tumeken's_shadow.png" id="218_uu5u3"]
 [ext_resource type="Texture2D" uid="uid://yj0uvcrnwhc7" path="res://assets/RewardItems/Icons/Mithril_defender.png" id="218_vm52a"]
 [ext_resource type="Texture2D" uid="uid://daodtytthgybk" path="res://assets/RewardItems/Icons/Ava's_assembler.png" id="219_k6yq1"]
+[ext_resource type="Resource" uid="uid://cthhrdomsn6wa" path="res://assets/ItemDropAssets/Grotesque_Guardians/Jar_Of_Stone.tres" id="219_qh77x"]
 [ext_resource type="Texture2D" uid="uid://dg62smlj0y3r" path="res://assets/RewardItems/Icons/Adamant_defender.png" id="219_qr1df"]
 [ext_resource type="Texture2D" uid="uid://bl7yn1jr6osif" path="res://assets/RewardItems/Icons/Rune_defender.png" id="220_aquj3"]
 [ext_resource type="Texture2D" uid="uid://dkq8dhhrcfrvc" path="res://assets/RewardItems/Icons/Arclight.png" id="220_p4j1n"]
 [ext_resource type="Texture2D" uid="uid://bgqgb00ctxr2u" path="res://assets/RewardItems/Icons/Darklight.png" id="221_7wera"]
+[ext_resource type="Resource" uid="uid://crkcbcpdx1n66" path="res://assets/ItemDropAssets/Skotizo/DarkTotem.tres" id="221_o3gv5"]
 [ext_resource type="Texture2D" uid="uid://delys6uuj2nco" path="res://assets/RewardItems/Icons/Dragon_defender.png" id="221_wed7b"]
+[ext_resource type="Resource" uid="uid://b1borlvkkmm4v" path="res://assets/ItemDropAssets/Skotizo/DarClaw.tres" id="222_fd508"]
 [ext_resource type="Texture2D" uid="uid://dj153t3v2ymv" path="res://assets/RewardItems/Icons/Emberlight.png" id="222_qinu5"]
+[ext_resource type="Resource" uid="uid://b4m2oc3rvhyy0" path="res://assets/ItemDropAssets/Skotizo/AncientShard.tres" id="223_33eqb"]
 [ext_resource type="Texture2D" uid="uid://pbagrovhmujh" path="res://assets/RewardItems/Icons/Bronze_arrow_5.png" id="223_mwwwv"]
 [ext_resource type="Texture2D" uid="uid://00xycda2vkdb" path="res://assets/RewardItems/Icons/Purging_staff.png" id="223_uu5u3"]
 [ext_resource type="Texture2D" uid="uid://dfgjq04otijxh" path="res://assets/RewardItems/Icons/Scorching_bow.png" id="224_1mm7m"]
 [ext_resource type="Texture2D" uid="uid://cu63j81q2mae" path="res://assets/RewardItems/Icons/Iron_arrow_5.png" id="224_6qefh"]
+[ext_resource type="Resource" uid="uid://nekeiwocosxo" path="res://assets/ItemDropAssets/Skotizo/Skotos.tres" id="224_olcpl"]
 [ext_resource type="Texture2D" uid="uid://cau4bsidmvevu" path="res://assets/RewardItems/Icons/Steel_arrow_5.png" id="225_ahqe7"]
+[ext_resource type="Resource" uid="uid://bvmmeqvgx72bs" path="res://assets/ItemDropAssets/Skotizo/JarOfDarkness.tres" id="225_jyltq"]
 [ext_resource type="Texture2D" uid="uid://copoburwfd2s5" path="res://assets/RewardItems/Icons/Mithril_arrow_5.png" id="226_eu17p"]
+[ext_resource type="Resource" uid="uid://c3cju4abp44x7" path="res://assets/ItemDropAssets/FightCaves/FireCape.tres" id="227_02iwb"]
 [ext_resource type="Texture2D" uid="uid://crc8g7o6ajurk" path="res://assets/RewardItems/Icons/Adamant_arrow_5.png" id="227_4w1tx"]
+[ext_resource type="Resource" uid="uid://nvoqeoaai5qi" path="res://assets/ItemDropAssets/FightCaves/Tzrek-jad.tres" id="228_4jki6"]
 [ext_resource type="Texture2D" uid="uid://c2pin55nngq5s" path="res://assets/RewardItems/Icons/Rune_arrow_5.png" id="228_khllu"]
 [ext_resource type="Texture2D" uid="uid://dvny4tscw51sk" path="res://assets/RewardItems/Icons/Amethyst_arrow_5.png" id="229_e1qi0"]
 [ext_resource type="Texture2D" uid="uid://dmjf1ltg0a4qu" path="res://assets/RewardItems/Icons/Falador_shield_1.png" id="229_kj5hv"]
 [ext_resource type="Texture2D" uid="uid://b2dbjpxu66hnc" path="res://assets/RewardItems/Icons/Falador_shield_2.png" id="230_7gpnt"]
+[ext_resource type="Resource" uid="uid://cufur2k3lxp7w" path="res://assets/ItemDropAssets/Gauntlet/WeaponSeed.tres" id="230_jijyb"]
 [ext_resource type="Texture2D" uid="uid://dtkwiv507t6t" path="res://assets/RewardItems/Icons/Dragon_arrow_5.png" id="230_p3bv2"]
+[ext_resource type="Resource" uid="uid://bh1vlo3jq8gut" path="res://assets/ItemDropAssets/Gauntlet/ArmourSeed.tres" id="231_3fgw6"]
 [ext_resource type="Texture2D" uid="uid://m8a47aaniwcj" path="res://assets/RewardItems/Icons/Hardleather_gloves.png" id="231_if2br"]
 [ext_resource type="Texture2D" uid="uid://d37ltmr24rbqc" path="res://assets/RewardItems/Icons/Falador_shield_3.png" id="231_vs3tq"]
 [ext_resource type="Texture2D" uid="uid://b68ta2p2tf56f" path="res://assets/RewardItems/Icons/Bronze_gloves.png" id="232_7xt71"]
 [ext_resource type="Texture2D" uid="uid://buudgxcdarjkq" path="res://assets/RewardItems/Icons/Falador_shield_4.png" id="232_sfwua"]
+[ext_resource type="Resource" uid="uid://bu65uestrglgu" path="res://assets/ItemDropAssets/Gauntlet/EnhancedWeapon.tres" id="232_spkrm"]
 [ext_resource type="Texture2D" uid="uid://cxdl5q55dgqmj" path="res://assets/RewardItems/Icons/Iron_gloves.png" id="233_f22gq"]
+[ext_resource type="Resource" uid="uid://pgtdrgiy4ef3" path="res://assets/ItemDropAssets/Gauntlet/GauntletCape.tres" id="233_kq445"]
 [ext_resource type="Texture2D" uid="uid://cdxs1v1o72a25" path="res://assets/ItemIcons/Fight_Caves/Fire_cape.png" id="234_7gpnt"]
 [ext_resource type="Texture2D" uid="uid://5s4c7onp5grx" path="res://assets/RewardItems/Icons/Steel_gloves.png" id="234_26864"]
+[ext_resource type="Resource" uid="uid://dv88oeh6xvplj" path="res://assets/ItemDropAssets/Gauntlet/Younglef.tres" id="234_r15k5"]
 [ext_resource type="Texture2D" uid="uid://bm338t2s77o7a" path="res://assets/RewardItems/Icons/Black_gloves.png" id="235_8jnh4"]
 [ext_resource type="Texture2D" uid="uid://d3d1kdbjqws3x" path="res://assets/RewardItems/Icons/Iban's_staff.png" id="235_c11pv"]
+[ext_resource type="Resource" uid="uid://cj3pilhrhk6j2" path="res://assets/ItemDropAssets/Abyssal_Sire/Unsired.tres" id="236_3b7lf"]
 [ext_resource type="Texture2D" uid="uid://ngsoope3f6s" path="res://assets/RewardItems/Icons/Mithril_gloves.png" id="236_6vb1k"]
 [ext_resource type="Texture2D" uid="uid://cjfvwpmvvsdxm" path="res://assets/RewardItems/Icons/Apprentice_wand.png" id="236_ftk7n"]
 [ext_resource type="Texture2D" uid="uid://dahf8wuo6ycb0" path="res://assets/RewardItems/Icons/Adamant_gloves.png" id="237_jjbne"]
+[ext_resource type="Resource" uid="uid://kfkwfeclnwft" path="res://assets/ItemDropAssets/Abyssal_Sire/AbyssalHead.tres" id="237_suda2"]
 [ext_resource type="Texture2D" uid="uid://cl2kl5f2exoqp" path="res://assets/RewardItems/Icons/Beginner_wand.png" id="237_uchpx"]
 [ext_resource type="Texture2D" uid="uid://bqmqi36dj2mdl" path="res://assets/RewardItems/Icons/Rune_gloves.png" id="238_s7vad"]
+[ext_resource type="Resource" uid="uid://dr4hcvj2iov7p" path="res://assets/ItemDropAssets/Abyssal_Sire/Abyssal_dagger.tres" id="238_t7f7l"]
 [ext_resource type="Texture2D" uid="uid://cc01k1lquynnk" path="res://assets/RewardItems/Icons/Teacher_wand.png" id="238_w77cc"]
 [ext_resource type="Texture2D" uid="uid://b8282relumlbo" path="res://assets/RewardItems/Icons/Master_wand.png" id="239_8lb32"]
+[ext_resource type="Resource" uid="uid://cry2ug8x1mc7" path="res://assets/ItemDropAssets/Abyssal_Sire/Abyssal_whip.tres" id="239_nnlqo"]
 [ext_resource type="Texture2D" uid="uid://cwfhe6enuc7ph" path="res://assets/RewardItems/Icons/Dragon_gloves.png" id="239_rvsj3"]
 [ext_resource type="Texture2D" uid="uid://bb47ks2ghuab1" path="res://assets/RewardItems/Icons/Barrows_gloves.png" id="240_8pj8q"]
+[ext_resource type="Resource" uid="uid://jbfap3oixqwi" path="res://assets/ItemDropAssets/Abyssal_Sire/Bludgeon_claw.tres" id="240_62ef8"]
 [ext_resource type="Texture2D" uid="uid://bgt86jgn2m01x" path="res://assets/RewardItems/Icons/Burning_claws.png" id="240_n0ek8"]
+[ext_resource type="Resource" uid="uid://c8wec2ein53nx" path="res://assets/ItemDropAssets/Abyssal_Sire/Bludgeon_spine.tres" id="241_3h7hk"]
 [ext_resource type="Texture2D" uid="uid://bgbv0ijivb7ok" path="res://assets/RewardItems/Icons/Rada's_blessing_1.png" id="241_f6xhr"]
 [ext_resource type="Texture2D" uid="uid://bdai4jxkrbyy2" path="res://assets/RewardItems/Icons/Void_knight_top.png" id="241_f22gq"]
 [ext_resource type="Texture2D" uid="uid://bxo31b07lt178" path="res://assets/RewardItems/Icons/Saradomin_cape.png" id="241_ixtw3"]
 [ext_resource type="Texture2D" uid="uid://cmfl2yni18w3j" path="res://assets/RewardItems/Icons/Rada's_blessing_2.png" id="242_3yc0b"]
 [ext_resource type="Texture2D" uid="uid://dpwkhifj51g3w" path="res://assets/RewardItems/Icons/Void_knight_gloves.png" id="242_26864"]
+[ext_resource type="Resource" uid="uid://4uk1geqewiqf" path="res://assets/ItemDropAssets/Abyssal_Sire/Bludgeon_axon.tres" id="242_c5871"]
 [ext_resource type="Texture2D" uid="uid://dx8mpmqjrhiyd" path="res://assets/RewardItems/Icons/Imbued_saradomin_cape.png" id="242_f6xhr"]
 [ext_resource type="Texture2D" uid="uid://bnuxs5txm8ct3" path="res://assets/RewardItems/Icons/Void_knight_robe.png" id="243_8jnh4"]
+[ext_resource type="Resource" uid="uid://cadgc1p2d43la" path="res://assets/ItemDropAssets/Abyssal_Sire/AbyssalOrphan.tres" id="243_26oun"]
 [ext_resource type="Texture2D" uid="uid://dwdtevotuwlg3" path="res://assets/RewardItems/Icons/Rada's_blessing_3.png" id="243_by8td"]
 [ext_resource type="Texture2D" uid="uid://bmjjy6pf6eh42" path="res://assets/RewardItems/Icons/Void_melee_helm.png" id="244_6vb1k"]
+[ext_resource type="Resource" uid="uid://b68uccws3bpxs" path="res://assets/ItemDropAssets/Abyssal_Sire/Jar_of_miasma.tres" id="244_km5g2"]
 [ext_resource type="Texture2D" uid="uid://mfr63bdexq57" path="res://assets/RewardItems/Icons/Rada's_blessing_4.png" id="244_r4l5y"]
 [ext_resource type="Texture2D" uid="uid://dk3058np7dvjt" path="res://assets/RewardItems/Icons/Void_mage_helm.png" id="245_jjbne"]
 [ext_resource type="Texture2D" uid="uid://dk23t1trr1hoc" path="res://assets/RewardItems/Icons/Void_ranger_helm.png" id="246_s7vad"]
@@ -1464,6 +1522,18 @@ Name = "Venenatis Veteran"
 Tier = 3
 metadata/_custom_type_script = "uid://cvvofdn8j1inh"
 
+[sub_resource type="Resource" id="Resource_x0aiy"]
+script = ExtResource("11_oy6xi")
+Name = "Callisto Adept"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_3y3y2"]
+script = ExtResource("11_oy6xi")
+Name = "Callisto Veteran"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
 [sub_resource type="Resource" id="Resource_1vgai"]
 script = ExtResource("11_oy6xi")
 Name = "A Frozen King"
@@ -1858,6 +1928,54 @@ metadata/_custom_type_script = "uid://cvvofdn8j1inh"
 script = ExtResource("11_oy6xi")
 Name = "Egniol Diet II"
 Tier = 5
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_2u8xn"]
+script = ExtResource("11_oy6xi")
+Name = "Abyssal Adept"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_ahkr4"]
+script = ExtResource("11_oy6xi")
+Name = "They Grow Up Too Fast"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_isgrk"]
+script = ExtResource("11_oy6xi")
+Name = "Don't Stop Moving"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_k6tqe"]
+script = ExtResource("11_oy6xi")
+Name = "Don't Whip Me"
+Tier = 2
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_iurwy"]
+script = ExtResource("11_oy6xi")
+Name = "Respiratory Runner"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_1r5rk"]
+script = ExtResource("11_oy6xi")
+Name = "Abyssal Veteran"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_nf2t6"]
+script = ExtResource("11_oy6xi")
+Name = "Perfect Sire"
+Tier = 3
+metadata/_custom_type_script = "uid://cvvofdn8j1inh"
+
+[sub_resource type="Resource" id="Resource_f08m2"]
+script = ExtResource("11_oy6xi")
+Name = "Demonic Rebound"
+Tier = 3
 metadata/_custom_type_script = "uid://cvvofdn8j1inh"
 
 [sub_resource type="Resource" id="Resource_tdesi"]
@@ -3445,7 +3563,7 @@ metadata/_custom_type_script = "uid://cvvofdn8j1inh"
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_marsu"]
 
-[node name="Control" type="Control" node_paths=PackedStringArray("bossDisplay", "SaveButton", "LoadButton", "rewards")]
+[node name="Control" type="Control" node_paths=PackedStringArray("bossDisplay", "SaveButton", "LoadButton", "rewards", "RewardTree")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -3457,6 +3575,7 @@ bossDisplay = NodePath("TabContainer/Bosses/Details")
 SaveButton = NodePath("SAVE")
 LoadButton = NodePath("LOAD")
 rewards = NodePath("TabContainer/Credits/Details/MarginContainer/VBoxContainer")
+RewardTree = NodePath("TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit")
 
 [node name="GridBG" parent="." instance=ExtResource("1_yf3a2")]
 visible = false
@@ -3550,7 +3669,18 @@ layout_mode = 2
 BossName = "Wintertodd"
 BossIcon = ExtResource("4_lgr22")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
-ExtResource("15_uecmj"): 118
+ExtResource("15_uecmj"): 118,
+ExtResource("16_nnlqo"): 45,
+ExtResource("17_62ef8"): 150,
+ExtResource("18_3h7hk"): 150,
+ExtResource("19_c5871"): 150,
+ExtResource("20_26oun"): 150,
+ExtResource("21_km5g2"): 150,
+ExtResource("22_gaorv"): 1000,
+ExtResource("208_8lb32"): 10000
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("24_x33kr"): 5000
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_dfq0k"), SubResource("Resource_sef48"), SubResource("Resource_rvpn4"), SubResource("Resource_2gl7k"), SubResource("Resource_bf5p3"), SubResource("Resource_ady3b"), SubResource("Resource_aoqpd"), SubResource("Resource_m6lip")])
 
@@ -3638,31 +3768,31 @@ layout_mode = 2
 BossName = "Barrows"
 BossIcon = ExtResource("12_gdb40")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
-ExtResource("41_jdtyp"): 350,
-ExtResource("42_owb1o"): 350,
-ExtResource("43_2l42k"): 350,
-ExtResource("44_s1eck"): 350,
-ExtResource("45_rngq8"): 350,
-ExtResource("46_k08b2"): 350,
-ExtResource("47_qwha1"): 350,
-ExtResource("48_7luwo"): 350,
-ExtResource("49_nsoiq"): 350,
-ExtResource("50_mlps3"): 350,
-ExtResource("51_0tmpl"): 350,
-ExtResource("52_mixfv"): 350,
-ExtResource("53_8hdu8"): 350,
-ExtResource("54_s0vbp"): 350,
-ExtResource("55_ergdg"): 350,
-ExtResource("56_xnlf2"): 350,
-ExtResource("57_3may0"): 350,
-ExtResource("58_obdul"): 350,
-ExtResource("59_aon1w"): 350,
-ExtResource("60_qeds0"): 350,
-ExtResource("61_alj7c"): 350,
-ExtResource("62_t7kw1"): 350,
-ExtResource("63_elw4l"): 350,
+ExtResource("65_biiag"): 2,
 ExtResource("64_pxy3g"): 350,
-ExtResource("65_biiag"): 2
+ExtResource("63_elw4l"): 350,
+ExtResource("62_t7kw1"): 350,
+ExtResource("61_alj7c"): 350,
+ExtResource("60_qeds0"): 350,
+ExtResource("59_aon1w"): 350,
+ExtResource("58_obdul"): 350,
+ExtResource("57_3may0"): 350,
+ExtResource("56_xnlf2"): 350,
+ExtResource("55_ergdg"): 350,
+ExtResource("54_s0vbp"): 350,
+ExtResource("53_8hdu8"): 350,
+ExtResource("52_mixfv"): 350,
+ExtResource("51_0tmpl"): 350,
+ExtResource("50_mlps3"): 350,
+ExtResource("49_nsoiq"): 350,
+ExtResource("48_7luwo"): 350,
+ExtResource("47_qwha1"): 350,
+ExtResource("46_k08b2"): 350,
+ExtResource("45_rngq8"): 350,
+ExtResource("44_s1eck"): 350,
+ExtResource("43_2l42k"): 350,
+ExtResource("42_owb1o"): 350,
+ExtResource("41_jdtyp"): 350
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a70tg"), SubResource("Resource_uf2n2"), SubResource("Resource_xurl6"), SubResource("Resource_hjwua"), SubResource("Resource_ush3o"), SubResource("Resource_j3xfc"), SubResource("Resource_livak")])
 
@@ -3983,6 +4113,16 @@ CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a4dkf"), Sub
 layout_mode = 2
 BossName = "Vet'ion and Calvar'ion"
 BossIcon = ExtResource("34_mplfx")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("187_qinu5"): 196,
+ExtResource("188_uu5u3"): 360,
+ExtResource("189_1mm7m"): 512,
+ExtResource("174_5k0po"): 256,
+ExtResource("101_hoo0a"): 256
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("190_rrjbx"): 1500
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_46uxy"), SubResource("Resource_admho")])
 
 [node name="Spindel" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
@@ -3991,47 +4131,138 @@ size_flags_vertical = 7
 size_flags_stretch_ratio = 2.68
 BossName = "Venenatis and Spindel"
 BossIcon = ExtResource("35_gyych")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("192_s6jpq"): 196,
+ExtResource("193_6r5l6"): 360,
+ExtResource("194_kmjw6"): 512,
+ExtResource("174_5k0po"): 256,
+ExtResource("101_hoo0a"): 256
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("195_kj5hv"): 1500
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_s4buc"), SubResource("Resource_vwnua")])
 
 [node name="Artio" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Callisto and Artio"
 BossIcon = ExtResource("36_xncey")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("197_7gpnt"): 196,
+ExtResource("198_vs3tq"): 512,
+ExtResource("199_sfwua"): 360,
+ExtResource("174_5k0po"): 256,
+ExtResource("101_hoo0a"): 256
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("200_hp6l0"): 1500
+})
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_x0aiy"), SubResource("Resource_3y3y2")])
 
 [node name="Dagannoth Kings" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Dagannoth Kings"
 BossIcon = ExtResource("37_skfvt")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("202_sfwua"): 128,
+ExtResource("203_hp6l0"): 128,
+ExtResource("204_c11pv"): 128,
+ExtResource("205_ftk7n"): 128,
+ExtResource("206_uchpx"): 128,
+ExtResource("207_w77cc"): 128,
+ExtResource("208_8lb32"): 128
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("209_n0ek8"): 5000,
+ExtResource("210_ixtw3"): 5000,
+ExtResource("211_f6xhr"): 5000
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_1vgai"), SubResource("Resource_51xu8"), SubResource("Resource_k6pcl"), SubResource("Resource_ngwt2"), SubResource("Resource_ems2c"), SubResource("Resource_pw5i1"), SubResource("Resource_1fmvu"), SubResource("Resource_jsr5m"), SubResource("Resource_ps6nt"), SubResource("Resource_ojdwp"), SubResource("Resource_aohbt"), SubResource("Resource_4d151"), SubResource("Resource_4c32k")])
 
 [node name="Grotesque Guardians" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Grotesque Guardians"
 BossIcon = ExtResource("38_nn00d")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("213_uq243"): 500,
+ExtResource("214_fvwem"): 500,
+ExtResource("215_cexpb"): 750,
+ExtResource("216_87lef"): 1000,
+ExtResource("217_oy43p"): 1
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("218_0skh4"): 3000
+})
+Jars = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("219_qh77x"): 5000
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_m5i1j"), SubResource("Resource_6sgoj"), SubResource("Resource_o4ryr"), SubResource("Resource_0ig3a"), SubResource("Resource_udym0"), SubResource("Resource_tyyem"), SubResource("Resource_qg12y"), SubResource("Resource_j444p"), SubResource("Resource_nydx0"), SubResource("Resource_38cit"), SubResource("Resource_8rlvi"), SubResource("Resource_lcujd"), SubResource("Resource_aktvn"), SubResource("Resource_q0ljj"), SubResource("Resource_c2sml")])
 
 [node name="Skotizo" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Skotizo"
 BossIcon = ExtResource("39_oy6xi")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("221_o3gv5"): 128,
+ExtResource("222_fd508"): 25,
+ExtResource("223_33eqb"): 1,
+ExtResource("107_5qs2s"): 1000
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("224_olcpl"): 65
+})
+Jars = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("225_jyltq"): 200
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_lx2mv"), SubResource("Resource_76lxy"), SubResource("Resource_5ho0d"), SubResource("Resource_jeeg0"), SubResource("Resource_lq8ey"), SubResource("Resource_7m44v"), SubResource("Resource_h135a")])
 
 [node name="TzTok-Jad" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Fight Caves"
 BossIcon = ExtResource("234_7gpnt")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("227_02iwb"): 1
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("228_4jki6"): 200
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_ehnml"), SubResource("Resource_yy2f2"), SubResource("Resource_46hqk"), SubResource("Resource_6n3e1"), SubResource("Resource_jhpvl"), SubResource("Resource_jl8bc"), SubResource("Resource_5i6lp"), SubResource("Resource_07om3"), SubResource("Resource_i71n3"), SubResource("Resource_st4go")])
 
 [node name="Gauntlet" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Gauntlet"
 BossIcon = ExtResource("41_aoymy")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("230_jijyb"): 120,
+ExtResource("231_3fgw6"): 120,
+ExtResource("232_spkrm"): 2000,
+ExtResource("233_kq445"): 1
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("234_r15k5"): 2000
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_f30ic"), SubResource("Resource_32i8j"), SubResource("Resource_ho8p3"), SubResource("Resource_sbexn"), SubResource("Resource_n4irq"), SubResource("Resource_dnvdp"), SubResource("Resource_277lq"), SubResource("Resource_r74qq"), SubResource("Resource_8otjr"), SubResource("Resource_qjqrl"), SubResource("Resource_bggh8"), SubResource("Resource_vfg3i"), SubResource("Resource_ni8yt"), SubResource("Resource_6sy7g"), SubResource("Resource_oaion"), SubResource("Resource_226qy"), SubResource("Resource_uj4nh"), SubResource("Resource_f6sua"), SubResource("Resource_j1ps7"), SubResource("Resource_kx6kr"), SubResource("Resource_3ygav")])
 
 [node name="Abyssal Sire" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Abyssal Sire"
 BossIcon = ExtResource("42_ytdkf")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("236_3b7lf"): 100,
+ExtResource("237_suda2"): 112,
+ExtResource("238_t7f7l"): 492,
+ExtResource("239_nnlqo"): 110,
+ExtResource("240_62ef8"): 206,
+ExtResource("241_3h7hk"): 206,
+ExtResource("242_c5871"): 206
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("243_26oun"): 256
+})
+Jars = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("244_km5g2"): 984
+})
+CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_2u8xn"), SubResource("Resource_ahkr4"), SubResource("Resource_isgrk"), SubResource("Resource_k6tqe"), SubResource("Resource_iurwy"), SubResource("Resource_1r5rk"), SubResource("Resource_nf2t6"), SubResource("Resource_f08m2")])
 
 [node name="Cerberus" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
@@ -4363,15 +4594,14 @@ Cost = 1
 
 [node name="Empty" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 377.0
-offset_top = 251.0
-offset_right = 427.00024
-offset_bottom = 301.0
-position_offset = Vector2(377, 251)
-isEnabled = true
+offset_left = 376.0
+offset_top = 249.0
+offset_right = 426.00024
+offset_bottom = 299.0
+position_offset = Vector2(376, 249)
+lockState = 1
 NextNodes = [NodePath("../BronzeDefender"), NodePath("../LeatherGloves"), NodePath("../Wand1"), NodePath("../BronzeArrow"), NodePath("../FallyShield1"), NodePath("../RadasBlessing1")]
-EnablesRquired = -2
-itemname = "Bronze defender"
+EnablesRquired = -1
 
 [node name="AntiDragonShield" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
@@ -4570,11 +4800,11 @@ Cost = 1
 
 [node name="Wand1" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 281.0
-offset_top = 267.0
-offset_right = 332.0
-offset_bottom = 318.0
-position_offset = Vector2(281, 267)
+offset_left = 272.0
+offset_top = 265.0
+offset_right = 323.0
+offset_bottom = 316.0
+position_offset = Vector2(272, 265)
 ItemIcon = ExtResource("236_ftk7n")
 NextNodes = [NodePath("../Wand2")]
 itemname = "Beginner wand"

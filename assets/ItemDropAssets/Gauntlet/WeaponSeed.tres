@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cufur2k3lxp7w"]
+
+[ext_resource type="Texture2D" uid="uid://bu0fpn2v4ylqu" path="res://assets/ItemIcons/Gauntlet/Crystal_weapon_seed.png" id="1_fdwxt"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ol5d5"]
+
+[resource]
+script = ExtResource("1_ol5d5")
+Name = "Crystal weapon seed"
+Icon = ExtResource("1_fdwxt")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

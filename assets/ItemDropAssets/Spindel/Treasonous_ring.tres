@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bhgy71ger3g66"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_3mbck"]
+[ext_resource type="Texture2D" uid="uid://c0vvu3pn0upok" path="res://assets/ItemIcons/Venenatis/Treasonous_ring.png" id="1_k4s57"]
+
+[resource]
+script = ExtResource("1_3mbck")
+Name = "Treasonous ring"
+Icon = ExtResource("1_k4s57")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

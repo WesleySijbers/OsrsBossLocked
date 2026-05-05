@@ -44,13 +44,16 @@ public partial class RewardDetails : VBoxContainer
 
     }
 
-    private void UpdateSlectedNode(RewardNode node)
+    public void UpdateSlectedNode(RewardNode node)
     {
-        CurrentNode= node;
-        Icon.Texture = node.GetIcon();
-        Itemname.Text = node.itemname;
-        ItemCost.Text = node.Cost.ToString();
-        ShopButton.Disabled = !node.isEnabled;
+        if(Godot.Node.IsInstanceValid(node))
+        {
+            CurrentNode= node;
+            Icon.Texture = node.GetIcon();
+            Itemname.Text = node.itemname;
+            ItemCost.Text = node.Cost.ToString();
+            ShopButton.Disabled = node.lockState != utilEnums.LockState.Enabled;
+        }
     }
 
     private void TryUnlockNode()
@@ -61,6 +64,7 @@ public partial class RewardDetails : VBoxContainer
         {
             CurrentNode.unlockNode();
             PayCredits?.Invoke(CurrentNode.Cost);
+            UpdateSlectedNode(CurrentNode);
         }
         
     }

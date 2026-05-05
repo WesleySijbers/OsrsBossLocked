@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c26p3q8a5cq61"]
+
+[ext_resource type="Texture2D" uid="uid://r63wbrbspdlk" path="res://assets/ItemIcons/Dagannoth_Kings/Warrior_ring.png" id="1_5uymq"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_bh30q"]
+
+[resource]
+script = ExtResource("1_bh30q")
+Name = "Warrior ring"
+Icon = ExtResource("1_5uymq")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

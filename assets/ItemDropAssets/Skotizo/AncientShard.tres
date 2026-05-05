@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b4m2oc3rvhyy0"]
+
+[ext_resource type="Texture2D" uid="uid://b2x5l5vsfviym" path="res://assets/ItemIcons/Skotizo/Ancient_shard.png" id="1_3fj27"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_pqvmb"]
+
+[resource]
+script = ExtResource("1_pqvmb")
+Name = "Ancient shard"
+Icon = ExtResource("1_3fj27")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -9,3 +9,10 @@ namespace utilEnums;
         Master,
         Grandmaster
     }
+
+    public enum LockState
+{
+    Locked,
+    Enabled,
+    Unlocked
+}

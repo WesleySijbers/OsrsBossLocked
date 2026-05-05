@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cxgsleg7jy42t"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_fr4ay"]
+[ext_resource type="Texture2D" uid="uid://b6pbsddf106v0" path="res://assets/ItemIcons/Grotesque_Guardians/Black_tourmaline_core.png" id="1_n4sjy"]
+
+[resource]
+script = ExtResource("1_fr4ay")
+Name = "Black tourmaline core"
+Icon = ExtResource("1_n4sjy")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

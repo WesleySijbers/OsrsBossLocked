@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c8wec2ein53nx"]
+
+[ext_resource type="Texture2D" uid="uid://dxw4snsjanx01" path="res://assets/ItemIcons/Abyssal_Sire/Bludgeon_spine.png" id="1_3mmn1"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_05dof"]
+
+[resource]
+script = ExtResource("1_05dof")
+Name = "Bludgeon spine"
+Icon = ExtResource("1_3mmn1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

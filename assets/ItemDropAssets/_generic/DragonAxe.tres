@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d3xl6xdh1ugye"]
+
+[ext_resource type="Texture2D" uid="uid://mnc85cw71bnk" path="res://assets/ItemIcons/windertodt/Dragon_axe.png" id="1_pbpkh"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_qkv3d"]
+
+[resource]
+script = ExtResource("1_qkv3d")
+Name = "Dragon axe"
+Icon = ExtResource("1_pbpkh")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

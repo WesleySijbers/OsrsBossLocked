@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://0r22e2np5rn8"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0cx2y"]
+[ext_resource type="Texture2D" uid="uid://cqdkn627edwnb" path="res://assets/ItemIcons/Grotesque_Guardians/Granite_dust.png" id="1_kbwwb"]
+
+[resource]
+script = ExtResource("1_0cx2y")
+Name = "Granite dust"
+Icon = ExtResource("1_kbwwb")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

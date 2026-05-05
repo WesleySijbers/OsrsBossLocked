@@ -12,6 +12,11 @@ offset_bottom = 95.0
 draggable = false
 script = ExtResource("1_ntoqt")
 Cost = 0
+LineColors = Dictionary[int, Color]({
+0: Color(0.4, 0.4, 0.4, 1),
+1: Color(1, 1, 1, 1),
+2: Color(0.90889144, 0.59485805, 1.92523e-06, 1)
+})
 
 [node name="IconContainer" type="AspectRatioContainer" parent="."]
 z_index = 1

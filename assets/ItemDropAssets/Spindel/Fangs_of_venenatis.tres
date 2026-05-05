@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cxno4va3sbvff"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_68jh6"]
+[ext_resource type="Texture2D" uid="uid://dcdyk3xbojp8e" path="res://assets/ItemIcons/Venenatis/Fangs_of_venenatis.png" id="1_pit8b"]
+
+[resource]
+script = ExtResource("1_68jh6")
+Name = "Fangs of venenatis"
+Icon = ExtResource("1_pit8b")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

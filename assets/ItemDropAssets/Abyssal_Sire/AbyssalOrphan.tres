@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cadgc1p2d43la"]
+
+[ext_resource type="Texture2D" uid="uid://catcja2dqvgsr" path="res://assets/ItemIcons/Abyssal_Sire/Abyssal_orphan.png" id="1_1d7g4"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_budd4"]
+
+[resource]
+script = ExtResource("1_budd4")
+Name = "Abyssal orphan"
+Icon = ExtResource("1_1d7g4")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,10 +1,13 @@
 using Godot;
 using System;
 using System.Linq;
+using utilEnums;
+
 
 [Tool]
 public partial class RewardNode : GraphElement
 {
+    //////// NODE DATA /////////////
         private Texture2D _Itemicon;
 	[Export]
 	Texture2D ItemIcon
@@ -17,37 +20,60 @@ public partial class RewardNode : GraphElement
         }
     }
 
-    [Export]
-    public bool isEnabled;
+     [Export]
+     public LockState lockState;
+
+
 
     private Godot.Collections.Array<RewardNode> _nextNodes = new();
 
     [Export]
     Godot.Collections.Array<RewardNode> NextNodes = new Godot.Collections.Array<RewardNode>();
 
-    bool IsUnlocked;
-
-
     [Export]
     int EnablesRquired =1;
 
 
-[Export]
+[   Export]
     public string itemname;
-
-      // Keep track of lines so we don't spawn infinite copies
 
     [Export]
     public int Cost =1;
 
+
+    public event Action<LockState> OnUnlockUpdate;
+
+    [Export]
+    Godot.Collections.Dictionary<LockState,Godot.Color> LineColors = new  Godot.Collections.Dictionary<LockState,Godot.Color>()
+            {
+                {LockState.Locked,new Godot.Color(0.4f,0.4f,0.4f,1)},
+                {LockState.Enabled,new Godot.Color(1,1,1,1)},
+                {LockState.Unlocked,new Godot.Color(1,1,1,1)}
+            };
+
+    ///////////////EVENTS////////////////////////
+
     public event Action<RewardNode> OnrewardSelected;
+
+    /////////////////////FUNCTIONS/////////////////////
 
     public override void _Ready()
     {
         base._Ready();
         NodeSelected += RewardNodeSlected;
-        if(isEnabled) EnableNode();
+        if(lockState == LockState.Enabled) EnableNode();
+        foreach(RewardNode node in NextNodes)
+        {
+            if(Godot.Node.IsInstanceValid(node))
+            node.OnUnlockUpdate += Redraw;
+        }
+        SetNodeStyle(lockState);
         
+    }
+
+    private void Redraw(LockState state)
+    {
+        QueueRedraw();
     }
 
     private void RewardNodeSlected()
@@ -66,21 +92,23 @@ public partial class RewardNode : GraphElement
         if(EnablesRquired<=0)
         {
             GetNode<ColorRect>("ColorRect").Color = new Godot.Color(0,0,0,0);
-            isEnabled= true;
+            lockState = LockState.Enabled;
         }
         QueueRedraw();
     }
 
        public void unlockNode()
     {
-        GetNode<ColorRect>("ColorRect").Color = new Godot.Color(1,1,1,0.5f);
+        
 
         foreach(RewardNode node in NextNodes)
         {
             node.EnableNode();
         }
-        IsUnlocked=true;
+        lockState = LockState.Unlocked;
         QueueRedraw();
+        SetNodeStyle(lockState);
+        OnUnlockUpdate?.Invoke(lockState);
     }
 
     public override void _Draw()
@@ -90,8 +118,7 @@ public partial class RewardNode : GraphElement
         {
             if (!Node.IsInstanceValid(node)) continue;
 
-            Godot.Color LineColor = IsUnlocked? new Godot.Color(1,1,1,1) : new Godot.Color(0.4f,0.4f,0.4f,1);
-            DrawLine(Size/2,node.PositionOffset - PositionOffset + node.Size/2,LineColor,5,true);
+            DrawLine(Size/2,node.PositionOffset - PositionOffset + node.Size/2,LineColors[node.lockState],5,true);
         }
     }
 
@@ -101,6 +128,24 @@ public partial class RewardNode : GraphElement
         if(Engine.IsEditorHint())
         {
             QueueRedraw();
+        }
+    }
+
+    public void SetNodeStyle(LockState state)
+    {
+        switch(state)
+        {
+            case LockState.Locked :
+            GetNode<ColorRect>("ColorRect").Color = new Godot.Color(0,0,0,0.5f);
+            break;
+
+            case LockState.Enabled :
+            GetNode<ColorRect>("ColorRect").Color = new Godot.Color(1,1,1,0);
+            break;
+
+            case LockState.Unlocked:
+            GetNode<ColorRect>("ColorRect").Color = new Godot.Color(1,0.7f,0.2f,0.5f);
+            break;
         }
     }
 

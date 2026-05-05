@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dxhacx8kp1i1u"]
+
+[ext_resource type="Texture2D" uid="uid://dvf8phjssjjig" path="res://assets/ItemIcons/windertodt/Pyromancer_boots.png" id="1_kltmv"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_md1ej"]
+
+[resource]
+script = ExtResource("1_md1ej")
+Name = "Pyromancer boots"
+Icon = ExtResource("1_kltmv")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bvmmeqvgx72bs"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_2vu1i"]
+[ext_resource type="Texture2D" uid="uid://cagocjcsq7h8h" path="res://assets/ItemIcons/Skotizo/Jar_of_darkness.png" id="1_duwsv"]
+
+[resource]
+script = ExtResource("1_2vu1i")
+Name = "Jar of darkness"
+Icon = ExtResource("1_duwsv")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

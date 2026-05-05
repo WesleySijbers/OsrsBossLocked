@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cthhrdomsn6wa"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_dd6ip"]
+[ext_resource type="Texture2D" uid="uid://mp8dv0i0b2ow" path="res://assets/ItemIcons/Grotesque_Guardians/Jar_of_stone.png" id="1_pxig6"]
+
+[resource]
+script = ExtResource("1_dd6ip")
+Name = "Jar of stone"
+Icon = ExtResource("1_pxig6")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

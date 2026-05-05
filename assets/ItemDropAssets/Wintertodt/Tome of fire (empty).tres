@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cu5ixyvpn8pua"]
+
+[ext_resource type="Texture2D" uid="uid://ciif2mlopeh3f" path="res://assets/ItemIcons/windertodt/Tome_of_fire_(empty).png" id="1_qu3hk"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="2_xlkbd"]
+
+[resource]
+script = ExtResource("2_xlkbd")
+Name = "Tome of fire (empty)"
+Icon = ExtResource("1_qu3hk")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

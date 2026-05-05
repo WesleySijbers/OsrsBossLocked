@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b68uccws3bpxs"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_4v667"]
+[ext_resource type="Texture2D" uid="uid://batbexl5m735s" path="res://assets/ItemIcons/Abyssal_Sire/Jar_of_miasma.png" id="1_e7dbm"]
+
+[resource]
+script = ExtResource("1_4v667")
+Name = "Jar of miasma"
+Icon = ExtResource("1_e7dbm")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

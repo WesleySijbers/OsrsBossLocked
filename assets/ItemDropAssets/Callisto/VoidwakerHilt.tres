@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://yyy3ik2gi4v3"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0di2o"]
+[ext_resource type="Texture2D" uid="uid://cxw63efs55phu" path="res://assets/ItemIcons/Callisto/Voidwaker_hilt.png" id="1_8f40v"]
+
+[resource]
+script = ExtResource("1_0di2o")
+Name = "Voidwaker hilt"
+Icon = ExtResource("1_8f40v")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

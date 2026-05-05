@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cfna2cqpqcmne"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_du6m0"]
+[ext_resource type="Texture2D" uid="uid://dnpeoi6i667xp" path="res://assets/ItemIcons/Dagannoth_Kings/Berserker_ring.png" id="1_tdhnj"]
+
+[resource]
+script = ExtResource("1_du6m0")
+Name = "Berserker ring"
+Icon = ExtResource("1_tdhnj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

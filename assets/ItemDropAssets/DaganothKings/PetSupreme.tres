@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d0pd5h2rjd861"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_81odw"]
+[ext_resource type="Texture2D" uid="uid://cx1rqekb18w8v" path="res://assets/ItemIcons/BossIcons/Pet_dagannoth_supreme.png" id="1_uclil"]
+
+[resource]
+script = ExtResource("1_81odw")
+Name = "Pet dagannoth supreme"
+Icon = ExtResource("1_uclil")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

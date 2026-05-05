@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dexbiahbhk4ok"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_bcsnm"]
+[ext_resource type="Texture2D" uid="uid://d6dmh6rrtbgp" path="res://assets/ItemIcons/BossIcons/Venenatis_spiderling.png" id="1_svrt1"]
+
+[resource]
+script = ExtResource("1_bcsnm")
+Name = "Venenatis spiderling"
+Icon = ExtResource("1_svrt1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

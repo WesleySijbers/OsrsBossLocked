@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bsn2cjuw074vr"]
+
+[ext_resource type="Texture2D" uid="uid://d2ecw7nkjy8lg" path="res://assets/ItemIcons/Callisto/Tyrannical_ring.png" id="1_1j81t"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_cbtem"]
+
+[resource]
+script = ExtResource("1_cbtem")
+Name = "Tyrannical ring"
+Icon = ExtResource("1_1j81t")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

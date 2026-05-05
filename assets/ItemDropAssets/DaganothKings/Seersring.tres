@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://gkwglysxrr0r"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_6hc2x"]
+[ext_resource type="Texture2D" uid="uid://ch6gih525bgd" path="res://assets/ItemIcons/Dagannoth_Kings/Seers_ring.png" id="1_do1vj"]
+
+[resource]
+script = ExtResource("1_6hc2x")
+Name = "Seers ring"
+Icon = ExtResource("1_do1vj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

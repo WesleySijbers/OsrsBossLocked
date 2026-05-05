@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://w221beoxekx"]
+
+[ext_resource type="Texture2D" uid="uid://jq7kxdu3wgvr" path="res://assets/ItemIcons/BossIcons/Noon.png" id="1_ckwsd"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_hy7ii"]
+
+[resource]
+script = ExtResource("1_hy7ii")
+Name = "Noon"
+Icon = ExtResource("1_ckwsd")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

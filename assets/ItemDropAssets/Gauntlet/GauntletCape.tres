@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://pgtdrgiy4ef3"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_fnsi5"]
+[ext_resource type="Texture2D" uid="uid://bx3wg3gm30oh7" path="res://assets/ItemIcons/Gauntlet/Gauntlet_cape.png" id="1_gthb4"]
+
+[resource]
+script = ExtResource("1_fnsi5")
+Name = "Gauntlet cape"
+Icon = ExtResource("1_gthb4")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

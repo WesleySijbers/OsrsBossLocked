@@ -19,6 +19,9 @@ public partial class GameManger : Control
      [Export]
      RewardDetails rewards;
 
+     [Export]
+     GraphEdit RewardTree;
+
 
     public override void _Ready()
     {
@@ -71,6 +74,7 @@ public partial class GameManger : Control
     public void SaveData()
     {
         SaveData data = new SaveData();
+        //save boss data
         foreach(Node node in bossDisplay.BossGrid.GetChildren())
         {
             if(node is BossButton boss)
@@ -101,6 +105,17 @@ public partial class GameManger : Control
             }
         }
 
+
+        //save reward data
+        foreach(Node node in RewardTree.GetChildren())
+        {
+            if(node is RewardNode reward)
+            {
+                data.UnlockedRewards.Add(reward.Name,reward.lockState);
+            }
+        }
+
+        //set credits
         data.Credits = Credits;
 
         ResourceSaver.Save(data,"user://SaveData.tres");
@@ -115,7 +130,7 @@ public partial class GameManger : Control
 
             Credits = data.Credits;
 
-            
+            //set boss data
             foreach(Node node in bossDisplay.BossGrid.GetChildren())
             {
                 if(node is BossButton boss)
@@ -154,8 +169,28 @@ public partial class GameManger : Control
             }
         }
 
+        //set reward data
+        foreach(Node node in RewardTree.GetChildren())
+        {
+            if(node is RewardNode reward)
+            {
+                reward.lockState = data.UnlockedRewards[reward.Name];
+                reward.SetNodeStyle(reward.lockState);
+            }
+        }
+
+        //redraw all reward nodes
+        foreach(Node node in RewardTree.GetChildren())
+        {
+            if(node is RewardNode reward)
+            {
+               reward.QueueRedraw();
+            }
+        }
+
         
             bossDisplay.RefreshDetails();
+            rewards.UpdateSlectedNode(rewards.CurrentNode);
             OnCreditsUpdated?.Invoke(Credits);
         }
 

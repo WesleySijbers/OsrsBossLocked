@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://chnvx0yipqosy"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_4psto"]
+[ext_resource type="Texture2D" uid="uid://coxiv3f2arcml" path="res://assets/ItemIcons/Venenatis/Voidwaker_gem.png" id="1_cp8ci"]
+
+[resource]
+script = ExtResource("1_4psto")
+Name = "Voidwaker gem"
+Icon = ExtResource("1_cp8ci")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
