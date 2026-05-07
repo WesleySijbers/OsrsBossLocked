@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://wrlrr5rs4pep"]
+
+[ext_resource type="Texture2D" uid="uid://bmml68dpqd8ss" path="res://assets/ItemIcons/Doom of Mokhaiotl/Avernic_treads.png" id="1_ncsqv"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_siqou"]
+
+[resource]
+script = ExtResource("1_siqou")
+Name = "Avernic treads"
+Icon = ExtResource("1_ncsqv")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

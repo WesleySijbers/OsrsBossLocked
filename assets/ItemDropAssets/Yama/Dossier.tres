@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b18a2qw61b4bp"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ascu2"]
+[ext_resource type="Texture2D" uid="uid://t7dm0ke2fb8v" path="res://assets/ItemIcons/Yama/Dossier.png" id="1_xutc2"]
+
+[resource]
+script = ExtResource("1_ascu2")
+Name = "Dossier"
+Icon = ExtResource("1_xutc2")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

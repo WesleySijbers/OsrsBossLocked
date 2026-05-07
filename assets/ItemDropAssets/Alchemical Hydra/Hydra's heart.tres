@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cv6bjb34g8ks4"]
+
+[ext_resource type="Texture2D" uid="uid://dww0ltd8jx8di" path="res://assets/ItemIcons/Alchemical_Hydra/Hydra's_heart.png" id="1_47cgl"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_amyes"]
+
+[resource]
+script = ExtResource("1_amyes")
+Name = "Hydra's heart"
+Icon = ExtResource("1_47cgl")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

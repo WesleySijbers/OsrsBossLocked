@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dajx0vch4k16"]
+
+[ext_resource type="Texture2D" uid="uid://bcflxc0mu6egj" path="res://assets/ItemIcons/Araxxor/Spider_cave_teleport.png" id="1_mdrbs"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_mvj1u"]
+
+[resource]
+script = ExtResource("1_mvj1u")
+Name = "Spider cave teleport"
+Icon = ExtResource("1_mdrbs")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

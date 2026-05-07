@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bvtfxxqb8bnmr"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_56mqa"]
+[ext_resource type="Texture2D" uid="uid://esbjhjd2o6o2" path="res://assets/ItemIcons/Kalphite_Queen/Kq_head.png" id="1_cuh1q"]
+
+[resource]
+script = ExtResource("1_56mqa")
+Name = "Kq head"
+Icon = ExtResource("1_cuh1q")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://3jufymon64nw"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_7br5c"]
+[ext_resource type="Texture2D" uid="uid://dnbtyfmf6po6w" path="res://assets/ItemIcons/Nightmare/Inquisitor's_mace.png" id="1_qd18x"]
+
+[resource]
+script = ExtResource("1_7br5c")
+Name = "Inquisitor's mace"
+Icon = ExtResource("1_qd18x")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bfecv07gd0fnl"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_7tl5k"]
+[ext_resource type="Texture2D" uid="uid://c7qivv2hlkwcl" path="res://assets/ItemIcons/Vardorvis/Executioner's_axe_head.png" id="1_t2y1o"]
+
+[resource]
+script = ExtResource("1_7tl5k")
+Name = "Executioner's axe head"
+Icon = ExtResource("1_t2y1o")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

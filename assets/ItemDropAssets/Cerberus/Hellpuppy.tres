@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://pa2mqks7tjvd"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_b4v83"]
+[ext_resource type="Texture2D" uid="uid://dmc7mav3mw01c" path="res://assets/ItemIcons/Cerberus/Hellpuppy.png" id="1_ooe6i"]
+
+[resource]
+script = ExtResource("1_b4v83")
+Name = "Hellpuppy"
+Icon = ExtResource("1_ooe6i")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c5hnf3oo47f2t"]
+
+[ext_resource type="Texture2D" uid="uid://bqn4bsqgj6o3b" path="res://assets/ItemIcons/Doom of Mokhaiotl/Eye_of_ayak_(uncharged).png" id="1_6rpba"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vxa3p"]
+
+[resource]
+script = ExtResource("1_vxa3p")
+Name = "Eye of ayak (uncharged)"
+Icon = ExtResource("1_6rpba")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bvvnj7bpw1qn0"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_p3mpb"]
+[ext_resource type="Texture2D" uid="uid://3kv0ctv1156n" path="res://assets/ItemIcons/BossIcons/Wisp.png" id="1_yfht8"]
+
+[resource]
+script = ExtResource("1_p3mpb")
+Name = "Wisp"
+Icon = ExtResource("1_yfht8")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

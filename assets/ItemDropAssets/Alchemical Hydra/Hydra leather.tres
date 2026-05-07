@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://igublw8d5ju1"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_13jhp"]
+[ext_resource type="Texture2D" uid="uid://bpnan1y4pi1a3" path="res://assets/ItemIcons/Alchemical_Hydra/Hydra_leather.png" id="1_dw671"]
+
+[resource]
+script = ExtResource("1_13jhp")
+Name = "Hydra leather"
+Icon = ExtResource("1_dw671")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://befwf8s6g1i1g"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_iyaqs"]
+[ext_resource type="Texture2D" uid="uid://c4hxmlhs5fap8" path="res://assets/ItemIcons/Vardorvis/Ultor_vestige.png" id="1_ppoma"]
+
+[resource]
+script = ExtResource("1_iyaqs")
+Name = "Ultor vestige"
+Icon = ExtResource("1_ppoma")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

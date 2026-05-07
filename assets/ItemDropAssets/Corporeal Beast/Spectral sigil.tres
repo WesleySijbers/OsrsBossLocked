@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bsur8hxnwbd3n"]
+
+[ext_resource type="Texture2D" uid="uid://b4kvuf1tydhkb" path="res://assets/ItemIcons/Corporeal_Beast/Spectral_sigil.png" id="1_oc86f"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_yihf1"]
+
+[resource]
+script = ExtResource("1_yihf1")
+Name = "Spectral sigil"
+Icon = ExtResource("1_oc86f")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

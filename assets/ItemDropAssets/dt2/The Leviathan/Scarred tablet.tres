@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c38amok475iha"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_2u7wu"]
+[ext_resource type="Texture2D" uid="uid://dt1rse678dpre" path="res://assets/ItemIcons/Leviathan/Scarred_tablet.png" id="1_mvf3d"]
+
+[resource]
+script = ExtResource("1_2u7wu")
+Name = "Scarred tablet"
+Icon = ExtResource("1_mvf3d")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

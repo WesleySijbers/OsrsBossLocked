@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dnwq6yc1l3fiq"]
+
+[ext_resource type="Texture2D" uid="uid://dusvwony807fs" path="res://assets/ItemIcons/Zulrah/Magma_mutagen.png" id="1_73egf"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_eoh1v"]
+
+[resource]
+script = ExtResource("1_eoh1v")
+Name = "Magma mutagen"
+Icon = ExtResource("1_73egf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

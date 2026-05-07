@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c2qlvu8vxeunj"]
+
+[ext_resource type="Texture2D" uid="uid://cmnmkuw0wan48" path="res://assets/ItemIcons/Araxxor/Nid.png" id="1_2y0j6"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_64wps"]
+
+[resource]
+script = ExtResource("1_64wps")
+Name = "Nid"
+Icon = ExtResource("1_2y0j6")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

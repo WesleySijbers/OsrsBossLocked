@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c8qiytdsh5ofu"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_3arj3"]
+[ext_resource type="Texture2D" uid="uid://c6rll2o7q6u66" path="res://assets/ItemIcons/Leviathan/Virtus_mask.png" id="1_yhunw"]
+
+[resource]
+script = ExtResource("1_3arj3")
+Name = "Virtus mask"
+Icon = ExtResource("1_yhunw")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

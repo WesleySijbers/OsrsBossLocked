@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d2ytqrilohyyh"]
+
+[ext_resource type="Texture2D" uid="uid://cy1mjktvavdvh" path="res://assets/ItemIcons/Leviathan/Leviathan's_lure.png" id="1_5khj3"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_j1dtg"]
+
+[resource]
+script = ExtResource("1_j1dtg")
+Name = "Leviathan's lure"
+Icon = ExtResource("1_5khj3")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

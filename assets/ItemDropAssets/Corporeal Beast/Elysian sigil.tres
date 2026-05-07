@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://52ehm01gs0fa"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_4q58x"]
+[ext_resource type="Texture2D" uid="uid://ctdtki5oesvo3" path="res://assets/ItemIcons/Corporeal_Beast/Elysian_sigil.png" id="1_cq48g"]
+
+[resource]
+script = ExtResource("1_4q58x")
+Name = "Elysian sigil"
+Icon = ExtResource("1_cq48g")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

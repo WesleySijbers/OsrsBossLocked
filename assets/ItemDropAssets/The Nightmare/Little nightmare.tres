@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://csgph1a4r4h21"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_8rurs"]
+[ext_resource type="Texture2D" uid="uid://0nhidn7iufyc" path="res://assets/ItemIcons/BossIcons/Little_nightmare.png" id="1_iw72c"]
+
+[resource]
+script = ExtResource("1_8rurs")
+Name = "Little nightmare"
+Icon = ExtResource("1_iw72c")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

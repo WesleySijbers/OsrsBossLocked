@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://iea63r44tllt"]
+
+[ext_resource type="Texture2D" uid="uid://dxab53qgiijhj" path="res://assets/ItemIcons/Araxxor/Jar_of_venom.png" id="1_dl205"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_pg0rq"]
+
+[resource]
+script = ExtResource("1_pg0rq")
+Name = "Jar of venom"
+Icon = ExtResource("1_dl205")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

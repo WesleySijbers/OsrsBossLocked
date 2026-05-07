@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cq0ft4t6mmjm7"]
+
+[ext_resource type="Texture2D" uid="uid://bg6o5mxxi5qwi" path="res://assets/ItemIcons/Whisperer/Sirenic_tablet.png" id="1_bbftf"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vkghk"]
+
+[resource]
+script = ExtResource("1_vkghk")
+Name = "Sirenic tablet"
+Icon = ExtResource("1_bbftf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dhounx6vtgw1c"]
+
+[ext_resource type="Texture2D" uid="uid://h832mumn0i0t" path="res://assets/ItemIcons/Phantom_Muspah/Ancient_essence_500.png" id="1_6eicy"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_6kgbw"]
+
+[resource]
+script = ExtResource("1_6kgbw")
+Name = "Ancient essence"
+Icon = ExtResource("1_6eicy")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

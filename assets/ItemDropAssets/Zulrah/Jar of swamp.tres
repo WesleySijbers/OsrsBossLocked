@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bus3n2j7ctx6m"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_rymff"]
+[ext_resource type="Texture2D" uid="uid://26f20rx2wxu8" path="res://assets/ItemIcons/Zulrah/Jar_of_swamp.png" id="1_vj3aq"]
+
+[resource]
+script = ExtResource("1_rymff")
+Name = "Jar of swamp"
+Icon = ExtResource("1_vj3aq")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

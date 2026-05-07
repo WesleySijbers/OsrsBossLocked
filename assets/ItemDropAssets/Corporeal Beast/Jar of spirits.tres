@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://y4iy3mshnhrn"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_dchbx"]
+[ext_resource type="Texture2D" uid="uid://bky0ulaphnsq" path="res://assets/ItemIcons/Corporeal_Beast/Jar_of_spirits.png" id="1_w864k"]
+
+[resource]
+script = ExtResource("1_dchbx")
+Name = "Jar of spirits"
+Icon = ExtResource("1_w864k")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

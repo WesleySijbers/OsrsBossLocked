@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c3vfuahebb6pj"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_2aosn"]
+[ext_resource type="Texture2D" uid="uid://bstuyn15mfmxh" path="res://assets/ItemIcons/Araxxor/Noxious_point.png" id="1_n1oce"]
+
+[resource]
+script = ExtResource("1_2aosn")
+Name = "Noxious point"
+Icon = ExtResource("1_n1oce")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

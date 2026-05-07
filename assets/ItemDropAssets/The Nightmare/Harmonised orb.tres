@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bcwxn642ij3t0"]
+
+[ext_resource type="Texture2D" uid="uid://cogyvriv8edyh" path="res://assets/ItemIcons/Nightmare/Harmonised_orb.png" id="1_jwa8r"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ov6et"]
+
+[resource]
+script = ExtResource("1_ov6et")
+Name = "Harmonised orb"
+Icon = ExtResource("1_jwa8r")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cvvpbrqxn5nke"]
+
+[ext_resource type="Texture2D" uid="uid://kn87voa2bda0" path="res://assets/ItemIcons/Vorkath/Skeletal_visage.png" id="1_5vbw1"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_jvnal"]
+
+[resource]
+script = ExtResource("1_jvnal")
+Name = "Skeletal visage"
+Icon = ExtResource("1_5vbw1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

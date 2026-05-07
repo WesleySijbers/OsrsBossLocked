@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://sghj215lnh15"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_mt5ff"]
+[ext_resource type="Texture2D" uid="uid://cx67nhtj8h8m1" path="res://assets/ItemIcons/Phantom_Muspah/Venator_shard.png" id="1_v0whu"]
+
+[resource]
+script = ExtResource("1_mt5ff")
+Name = "Venator shard"
+Icon = ExtResource("1_v0whu")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

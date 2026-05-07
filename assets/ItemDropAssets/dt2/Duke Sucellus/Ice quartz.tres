@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ddxvygp2vbiy8"]
+
+[ext_resource type="Texture2D" uid="uid://4jl0hojm8kiu" path="res://assets/ItemIcons/Duke_Sucellus/Ice_quartz.png" id="1_dy1rv"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_pv57a"]
+
+[resource]
+script = ExtResource("1_pv57a")
+Name = "Ice quartz"
+Icon = ExtResource("1_dy1rv")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

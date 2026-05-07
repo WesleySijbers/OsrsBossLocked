@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d1k70qeaipvw0"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_lgtiw"]
+[ext_resource type="Texture2D" uid="uid://c2slyh7kq7h3i" path="res://assets/ItemIcons/Yama/Barrel_of_demonic_tallow_(full).png" id="1_o0e4s"]
+
+[resource]
+script = ExtResource("1_lgtiw")
+Name = "Barrel of demonic tallow (full)"
+Icon = ExtResource("1_o0e4s")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

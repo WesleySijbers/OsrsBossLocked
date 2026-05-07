@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c2l5r054dib4n"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_73tbc"]
+[ext_resource type="Texture2D" uid="uid://cmqagyvlxjufd" path="res://assets/ItemIcons/Yama/Oathplate_shards_1.png" id="1_euxuv"]
+
+[resource]
+script = ExtResource("1_73tbc")
+Name = "Oathplate shards"
+Icon = ExtResource("1_euxuv")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

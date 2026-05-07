@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bpc5c8rmvghti"]
+
+[ext_resource type="Texture2D" uid="uid://cvwhdeevpumkf" path="res://assets/ItemIcons/The Inferno/Jal-nib-rek.png" id="1_00y4r"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="2_t7cmy"]
+
+[resource]
+script = ExtResource("2_t7cmy")
+Name = "Jal-nib-rek"
+Icon = ExtResource("1_00y4r")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

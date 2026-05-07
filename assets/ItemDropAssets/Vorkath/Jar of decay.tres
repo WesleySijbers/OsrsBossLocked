@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dgh43qn54l21"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_7ayk3"]
+[ext_resource type="Texture2D" uid="uid://c0kt763rsp1h0" path="res://assets/ItemIcons/Vorkath/Jar_of_decay.png" id="1_rp55x"]
+
+[resource]
+script = ExtResource("1_7ayk3")
+Name = "Jar of decay"
+Icon = ExtResource("1_rp55x")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

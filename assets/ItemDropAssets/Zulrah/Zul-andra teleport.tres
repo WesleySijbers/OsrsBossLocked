@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dvrgsjto43jmt"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0xayo"]
+[ext_resource type="Texture2D" uid="uid://3eyyc0xippgp" path="res://assets/ItemIcons/Zulrah/Zul-andra_teleport.png" id="1_xt6l1"]
+
+[resource]
+script = ExtResource("1_0xayo")
+Name = "Zul-andra teleport"
+Icon = ExtResource("1_xt6l1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

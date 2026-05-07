@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d1jmg5wuvvt3k"]
+
+[ext_resource type="Texture2D" uid="uid://bmorx5m76hbeb" path="res://assets/ItemIcons/Vardorvis/Strangled_tablet.png" id="1_7ypvj"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_48yvs"]
+
+[resource]
+script = ExtResource("1_48yvs")
+Name = "Strangled tablet"
+Icon = ExtResource("1_7ypvj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

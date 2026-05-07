@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://8ydueaq6tdy"]
+
+[ext_resource type="Texture2D" uid="uid://belrrlqgulpy4" path="res://assets/ItemIcons/Cerberus/Smouldering_stone.png" id="1_4wvi0"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_h2ac3"]
+
+[resource]
+script = ExtResource("1_h2ac3")
+Name = "Smouldering stone"
+Icon = ExtResource("1_4wvi0")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

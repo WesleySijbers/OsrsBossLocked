@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c44qkbvs7rt84"]
+
+[ext_resource type="Texture2D" uid="uid://d25vpeqwitm32" path="res://assets/ItemIcons/Nightmare/Parasitic_egg.png" id="1_gftad"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ysy7l"]
+
+[resource]
+script = ExtResource("1_ysy7l")
+Name = "Parasitic egg"
+Icon = ExtResource("1_gftad")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

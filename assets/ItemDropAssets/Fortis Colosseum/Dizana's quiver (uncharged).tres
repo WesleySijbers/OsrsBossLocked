@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dragh1xyo8eft"]
+
+[ext_resource type="Texture2D" uid="uid://51fri7kjdi24" path="res://assets/ItemIcons/Fortis Colosseum/Dizana's_quiver_(uncharged).png" id="1_2j83d"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_p31e8"]
+
+[resource]
+script = ExtResource("1_p31e8")
+Name = "Dizana's quiver (uncharged)"
+Icon = ExtResource("1_2j83d")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

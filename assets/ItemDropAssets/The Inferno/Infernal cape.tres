@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bnem30fi577s1"]
+
+[ext_resource type="Texture2D" uid="uid://cm3dcs4ggf5l7" path="res://assets/ItemIcons/The Inferno/Infernal_cape.png" id="1_2x3es"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_cbshh"]
+
+[resource]
+script = ExtResource("1_cbshh")
+Name = "Infernal cape"
+Icon = ExtResource("1_2x3es")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

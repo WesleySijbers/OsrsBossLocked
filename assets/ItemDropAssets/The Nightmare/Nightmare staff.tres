@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://clcm8i6us2dxe"]
+
+[ext_resource type="Texture2D" uid="uid://mwyon1xk0ers" path="res://assets/ItemIcons/Nightmare/Nightmare_staff.png" id="1_aa1jo"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_jj115"]
+
+[resource]
+script = ExtResource("1_jj115")
+Name = "Nightmare staff"
+Icon = ExtResource("1_aa1jo")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

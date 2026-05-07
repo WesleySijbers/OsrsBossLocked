@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dy611mrfd18bo"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_mtsv1"]
+[ext_resource type="Texture2D" uid="uid://ddoyosbfc2n5n" path="res://assets/ItemIcons/Zulrah/Serpentine_visage.png" id="1_s36v8"]
+
+[resource]
+script = ExtResource("1_mtsv1")
+Name = "Serpentine visage"
+Icon = ExtResource("1_s36v8")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ddvtxeg0pipb0"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_qlkw5"]
+[ext_resource type="Texture2D" uid="uid://efn5gjeqm3" path="res://assets/ItemIcons/Duke_Sucellus/Frozen_tablet.png" id="1_ybpis"]
+
+[resource]
+script = ExtResource("1_qlkw5")
+Name = "Frozen tablet"
+Icon = ExtResource("1_ybpis")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

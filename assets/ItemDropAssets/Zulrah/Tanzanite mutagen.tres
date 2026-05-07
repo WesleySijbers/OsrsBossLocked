@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://l2itfl5yxnqc"]
+
+[ext_resource type="Texture2D" uid="uid://brid6hnrweedl" path="res://assets/ItemIcons/Zulrah/Tanzanite_mutagen.png" id="1_fos8f"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vbhe1"]
+
+[resource]
+script = ExtResource("1_vbhe1")
+Name = "Tanzanite mutagen"
+Icon = ExtResource("1_fos8f")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

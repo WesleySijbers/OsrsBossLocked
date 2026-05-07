@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cckmcwi4xp4n6"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_823se"]
+[ext_resource type="Texture2D" uid="uid://c46mlksu3jbqb" path="res://assets/ItemIcons/Corporeal_Beast/Arcane_sigil.png" id="1_s4e3c"]
+
+[resource]
+script = ExtResource("1_823se")
+Name = "Arcane sigil"
+Icon = ExtResource("1_s4e3c")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

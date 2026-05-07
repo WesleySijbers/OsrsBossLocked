@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://tk1i85qn7hc3"]
+
+[ext_resource type="Texture2D" uid="uid://gkq7du1oyhyq" path="res://assets/ItemIcons/Nightmare/Inquisitor's_hauberk.png" id="1_5ualp"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_22exa"]
+
+[resource]
+script = ExtResource("1_22exa")
+Name = "Inquisitor's hauberk"
+Icon = ExtResource("1_5ualp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

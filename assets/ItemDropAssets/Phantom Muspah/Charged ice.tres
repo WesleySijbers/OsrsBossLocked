@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bi4jeq7qtkdrn"]
+
+[ext_resource type="Texture2D" uid="uid://hh5vdvuod51d" path="res://assets/ItemIcons/Phantom_Muspah/Charged_ice.png" id="1_5chav"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_g067h"]
+
+[resource]
+script = ExtResource("1_g067h")
+Name = "Charged ice"
+Icon = ExtResource("1_5chav")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

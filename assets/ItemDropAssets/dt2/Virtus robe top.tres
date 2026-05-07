@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cugf4cecvm48n"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_k0tcu"]
+[ext_resource type="Texture2D" uid="uid://2sw020tqhxe6" path="res://assets/ItemIcons/Leviathan/Virtus_robe_top.png" id="1_pn6vh"]
+
+[resource]
+script = ExtResource("1_k0tcu")
+Name = "Virtus robe top"
+Icon = ExtResource("1_pn6vh")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

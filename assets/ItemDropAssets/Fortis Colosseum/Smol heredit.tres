@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://e8cqihkvedvj"]
+
+[ext_resource type="Texture2D" uid="uid://bh0k1tr3hcveo" path="res://assets/ItemIcons/BossIcons/Smol_heredit.png" id="1_05wqc"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_i01c0"]
+
+[resource]
+script = ExtResource("1_i01c0")
+Name = "Smol heredit"
+Icon = ExtResource("1_05wqc")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

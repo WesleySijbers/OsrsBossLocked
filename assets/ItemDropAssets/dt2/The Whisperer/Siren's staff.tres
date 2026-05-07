@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://by1yb6ejrx1sj"]
+
+[ext_resource type="Texture2D" uid="uid://71lfxklm3he5" path="res://assets/ItemIcons/Whisperer/Siren's_staff.png" id="1_br62f"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_hoprm"]
+
+[resource]
+script = ExtResource("1_hoprm")
+Name = "Siren's staff"
+Icon = ExtResource("1_br62f")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

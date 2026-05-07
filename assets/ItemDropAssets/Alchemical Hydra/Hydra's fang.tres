@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dnaw241e5qytl"]
+
+[ext_resource type="Texture2D" uid="uid://sutv2nby6kvh" path="res://assets/ItemIcons/Alchemical_Hydra/Hydra's_fang.png" id="1_aiurt"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_bdjt6"]
+
+[resource]
+script = ExtResource("1_bdjt6")
+Name = "Hydra's fang"
+Icon = ExtResource("1_aiurt")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

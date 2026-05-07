@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bkgt57yg0u3dy"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_bdvbh"]
+[ext_resource type="Texture2D" uid="uid://c7fa6h5ak4afo" path="res://assets/ItemIcons/Kalphite_Queen/Jar_of_sand.png" id="1_fawam"]
+
+[resource]
+script = ExtResource("1_bdvbh")
+Name = "Jar of sand"
+Icon = ExtResource("1_fawam")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

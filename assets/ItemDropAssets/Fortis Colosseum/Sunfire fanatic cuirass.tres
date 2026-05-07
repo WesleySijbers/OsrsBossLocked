@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b4aj2bye1a12q"]
+
+[ext_resource type="Texture2D" uid="uid://bxfuo7dhh226s" path="res://assets/ItemIcons/Fortis Colosseum/Sunfire_fanatic_cuirass.png" id="1_mgi8l"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_wbjdm"]
+
+[resource]
+script = ExtResource("1_wbjdm")
+Name = "Sunfire fanatic cuirass"
+Icon = ExtResource("1_mgi8l")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

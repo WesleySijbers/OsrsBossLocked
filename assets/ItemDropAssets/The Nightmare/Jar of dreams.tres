@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dgs0e2ksxjo20"]
+
+[ext_resource type="Texture2D" uid="uid://2pnanrdxpckj" path="res://assets/ItemIcons/Nightmare/Jar_of_dreams.png" id="1_wylir"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_xtfhg"]
+
+[resource]
+script = ExtResource("1_xtfhg")
+Name = "Jar of dreams"
+Icon = ExtResource("1_wylir")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cn2eafjafq56a"]
+
+[ext_resource type="Texture2D" uid="uid://6rmy4gunv3oc" path="res://assets/ItemIcons/Nightmare/Inquisitor's_plateskirt.png" id="1_358iy"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ov0ct"]
+
+[resource]
+script = ExtResource("1_ov0ct")
+Name = "Inquisitor's plateskirt"
+Icon = ExtResource("1_358iy")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

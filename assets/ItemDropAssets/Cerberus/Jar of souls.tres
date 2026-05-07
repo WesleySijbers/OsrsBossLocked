@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c3bc65ak3mns6"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_75qqe"]
+[ext_resource type="Texture2D" uid="uid://bfsbdaip1bpj0" path="res://assets/ItemIcons/Cerberus/Jar_of_souls.png" id="1_fqbfq"]
+
+[resource]
+script = ExtResource("1_75qqe")
+Name = "Jar of souls"
+Icon = ExtResource("1_fqbfq")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

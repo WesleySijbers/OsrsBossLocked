@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bggqwenh7sxj4"]
+
+[ext_resource type="Texture2D" uid="uid://crsaxvebsri5l" path="res://assets/ItemIcons/Araxxor/Araxyte_venom_sack.png" id="1_bbp5e"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_wqba8"]
+
+[resource]
+script = ExtResource("1_wqba8")
+Name = "Araxyte venom sack"
+Icon = ExtResource("1_bbp5e")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

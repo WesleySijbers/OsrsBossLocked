@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bhy5mxu4ssx7w"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_1tjsu"]
+[ext_resource type="Texture2D" uid="uid://xn2mloen2fpl" path="res://assets/ItemIcons/Fortis Colosseum/Sunfire_splinters_4.png" id="1_n2375"]
+
+[resource]
+script = ExtResource("1_1tjsu")
+Name = "Sunfire splinters"
+Icon = ExtResource("1_n2375")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

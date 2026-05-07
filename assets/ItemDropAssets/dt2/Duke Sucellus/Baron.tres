@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dbe1aanm04rtj"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_im6xu"]
+[ext_resource type="Texture2D" uid="uid://bvr31qksksvuh" path="res://assets/ItemIcons/BossIcons/Baron.png" id="1_s341v"]
+
+[resource]
+script = ExtResource("1_im6xu")
+Name = "Baron"
+Icon = ExtResource("1_s341v")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

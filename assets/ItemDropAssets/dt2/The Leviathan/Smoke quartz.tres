@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c8me70n24htih"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_fsssw"]
+[ext_resource type="Texture2D" uid="uid://1mnhllycxluo" path="res://assets/ItemIcons/Leviathan/Smoke_quartz.png" id="1_hn0w6"]
+
+[resource]
+script = ExtResource("1_fsssw")
+Name = "Smoke quartz"
+Icon = ExtResource("1_hn0w6")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

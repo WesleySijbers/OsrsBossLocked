@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dy1qbe3bvw4u8"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_14vhn"]
+[ext_resource type="Texture2D" uid="uid://pqsqkslpspxn" path="res://assets/ItemIcons/Phantom_Muspah/Frozen_cache.png" id="1_sm6t1"]
+
+[resource]
+script = ExtResource("1_14vhn")
+Name = "Frozen cache"
+Icon = ExtResource("1_sm6t1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

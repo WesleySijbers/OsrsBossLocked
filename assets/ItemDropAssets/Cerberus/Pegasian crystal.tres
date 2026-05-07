@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://drtale5ugawbv"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_p2fua"]
+[ext_resource type="Texture2D" uid="uid://nattlggerye6" path="res://assets/ItemIcons/Cerberus/Pegasian_crystal.png" id="1_qkd88"]
+
+[resource]
+script = ExtResource("1_p2fua")
+Name = "Pegasian crystal"
+Icon = ExtResource("1_qkd88")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

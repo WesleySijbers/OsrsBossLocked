@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://druf8x1w0hsph"]
+
+[ext_resource type="Texture2D" uid="uid://pekxb7i10f74" path="res://assets/ItemIcons/Alchemical_Hydra/Jar_of_chemicals.png" id="1_4aefl"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_olwbg"]
+
+[resource]
+script = ExtResource("1_olwbg")
+Name = "Jar of chemicals"
+Icon = ExtResource("1_4aefl")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

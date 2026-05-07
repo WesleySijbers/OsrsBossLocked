@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://beog2ogyb1n14"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ijach"]
+[ext_resource type="Texture2D" uid="uid://bg1ryq3vf2oq0" path="res://assets/ItemIcons/Fortis Colosseum/Sunfire_fanatic_helm.png" id="1_yk6sd"]
+
+[resource]
+script = ExtResource("1_ijach")
+Name = "Sunfire fanatic helm"
+Icon = ExtResource("1_yk6sd")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

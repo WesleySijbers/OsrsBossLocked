@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bid1pvg5u5hi"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ag1aw"]
+[ext_resource type="Texture2D" uid="uid://bosl6uyextec0" path="res://assets/ItemIcons/Nightmare/Inquisitor's_great_helm.png" id="1_oqxlg"]
+
+[resource]
+script = ExtResource("1_ag1aw")
+Name = "Inquisitor's great helm"
+Icon = ExtResource("1_oqxlg")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

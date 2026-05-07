@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b72ifwm88crp0"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_t0vf0"]
+[ext_resource type="Texture2D" uid="uid://bejau6t570yxg" path="res://assets/ItemIcons/Leviathan/Venator_vestige.png" id="1_tag4s"]
+
+[resource]
+script = ExtResource("1_t0vf0")
+Name = "Venator vestige"
+Icon = ExtResource("1_tag4s")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

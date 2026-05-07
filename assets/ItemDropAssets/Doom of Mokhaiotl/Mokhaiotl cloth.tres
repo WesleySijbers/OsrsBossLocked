@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cdpvjjgoajppp"]
+
+[ext_resource type="Texture2D" uid="uid://bl4hgbhc8t7yl" path="res://assets/ItemIcons/Doom of Mokhaiotl/Mokhaiotl_cloth.png" id="1_28xwi"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_gjch6"]
+
+[resource]
+script = ExtResource("1_gjch6")
+Name = "Mokhaiotl cloth"
+Icon = ExtResource("1_28xwi")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

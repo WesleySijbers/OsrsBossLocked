@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c8jawoyd72sjs"]
+
+[ext_resource type="Texture2D" uid="uid://crla5b6w28u5x" path="res://assets/ItemIcons/Nightmare/Slepey_tablet.png" id="1_6re27"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_yoy5d"]
+
+[resource]
+script = ExtResource("1_yoy5d")
+Name = "Slepey tablet"
+Icon = ExtResource("1_6re27")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

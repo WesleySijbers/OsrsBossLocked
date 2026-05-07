@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dqnigbboxviht"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_aqtqa"]
+[ext_resource type="Texture2D" uid="uid://56tu7ffqwkus" path="res://assets/ItemIcons/Vorkath/Vorki.png" id="1_d0fc2"]
+
+[resource]
+script = ExtResource("1_aqtqa")
+Name = "Vorki"
+Icon = ExtResource("1_d0fc2")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

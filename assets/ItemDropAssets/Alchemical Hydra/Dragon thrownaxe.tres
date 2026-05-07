@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://carrap2pt1c3r"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_155v3"]
+[ext_resource type="Texture2D" uid="uid://1jq1ghrhrup0" path="res://assets/ItemIcons/Alchemical_Hydra/Dragon_thrownaxe.png" id="1_bk1jx"]
+
+[resource]
+script = ExtResource("1_155v3")
+Name = "Dragon thrownaxe"
+Icon = ExtResource("1_bk1jx")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

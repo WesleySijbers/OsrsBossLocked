@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dx0qf2dytai1e"]
+
+[ext_resource type="Texture2D" uid="uid://cuqsr4shqoqd1" path="res://assets/ItemIcons/Whisperer/Bellator_vestige.png" id="1_7yp3j"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="2_so60s"]
+
+[resource]
+script = ExtResource("2_so60s")
+Name = "Bellator vestige"
+Icon = ExtResource("1_7yp3j")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

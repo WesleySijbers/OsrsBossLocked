@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://vuxvfc3vkmhn"]
+
+[ext_resource type="Texture2D" uid="uid://dj0m0r3nurh64" path="res://assets/ItemIcons/Leviathan/Chromium_ingot.png" id="1_3bc13"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_t1ngy"]
+
+[resource]
+script = ExtResource("1_t1ngy")
+Name = "Chromium ingot"
+Icon = ExtResource("1_3bc13")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

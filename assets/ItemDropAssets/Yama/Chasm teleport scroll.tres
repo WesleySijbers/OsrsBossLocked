@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cuoa3fkwkmjrh"]
+
+[ext_resource type="Texture2D" uid="uid://fhxoxf31lxlh" path="res://assets/ItemIcons/Yama/Chasm_teleport_scroll.png" id="1_eo3yk"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vth1b"]
+
+[resource]
+script = ExtResource("1_vth1b")
+Name = "Chasm teleport scroll"
+Icon = ExtResource("1_eo3yk")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

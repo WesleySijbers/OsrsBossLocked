@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cce3j5gudrfgx"]
+
+[ext_resource type="Texture2D" uid="uid://patj0rcs77qd" path="res://assets/ItemIcons/Nightmare/Volatile_orb.png" id="1_sb5ab"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_sr6ig"]
+
+[resource]
+script = ExtResource("1_sr6ig")
+Name = "Volatile orb"
+Icon = ExtResource("1_sb5ab")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

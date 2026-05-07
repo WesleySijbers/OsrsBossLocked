@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cxwxr3ur7qopi"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ivlqs"]
+[ext_resource type="Texture2D" uid="uid://b0yeblf7jbmng" path="res://assets/ItemIcons/Zulrah/Tanzanite_fang.png" id="1_xkay2"]
+
+[resource]
+script = ExtResource("1_ivlqs")
+Name = "Tanzanite fang"
+Icon = ExtResource("1_xkay2")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

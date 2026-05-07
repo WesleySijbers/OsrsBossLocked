@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://g2d5ueqtq0re"]
+
+[ext_resource type="Texture2D" uid="uid://db4dqgyuy8q3t" path="res://assets/ItemIcons/Araxxor/Araxyte_fang.png" id="1_feynl"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_h7lwd"]
+
+[resource]
+script = ExtResource("1_h7lwd")
+Name = "Araxyte fang"
+Icon = ExtResource("1_feynl")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

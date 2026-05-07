@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://mw8yahiqrlyd"]
+
+[ext_resource type="Texture2D" uid="uid://dbd7avoikkqaj" path="res://assets/ItemIcons/Corporeal_Beast/Holy_elixir.png" id="1_fhury"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vq0wa"]
+
+[resource]
+script = ExtResource("1_vq0wa")
+Name = "Holy elixir"
+Icon = ExtResource("1_fhury")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

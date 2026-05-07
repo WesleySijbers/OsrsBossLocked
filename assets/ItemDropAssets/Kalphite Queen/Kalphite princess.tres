@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c3sdpc8366l7r"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_3sdnl"]
+[ext_resource type="Texture2D" uid="uid://cr32swr7fws5s" path="res://assets/ItemIcons/BossIcons/Kalphite_princess.png" id="1_ul2j4"]
+
+[resource]
+script = ExtResource("1_3sdnl")
+Name = "Kalphite princess"
+Icon = ExtResource("1_ul2j4")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
