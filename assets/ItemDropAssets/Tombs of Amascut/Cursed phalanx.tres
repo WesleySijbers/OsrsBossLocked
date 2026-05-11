@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b347qp2u34ha1"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_11gol"]
+[ext_resource type="Texture2D" uid="uid://6sav6s0xyhs2" path="res://assets/ItemIcons/Tombs of Amascut/Cursed_phalanx.png" id="1_bf7yf"]
+
+[resource]
+script = ExtResource("1_11gol")
+Name = "Cursed phalanx"
+Icon = ExtResource("1_bf7yf")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

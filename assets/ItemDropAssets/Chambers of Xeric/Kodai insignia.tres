@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cw2br1166i8q8"]
+
+[ext_resource type="Texture2D" uid="uid://7xp76af7a2x3" path="res://assets/ItemIcons/Chambers of Xeric/Kodai_insignia.png" id="1_2oyrc"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_dipr0"]
+
+[resource]
+script = ExtResource("1_dipr0")
+Name = "Kodai insignia"
+Icon = ExtResource("1_2oyrc")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

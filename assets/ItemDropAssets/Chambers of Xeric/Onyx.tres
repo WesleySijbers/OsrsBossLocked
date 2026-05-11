@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://be26qrhlxfjj2"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_47fkk"]
+[ext_resource type="Texture2D" uid="uid://mngsjd3p8mv8" path="res://assets/ItemIcons/Chambers of Xeric/Onyx.png" id="1_idmlm"]
+
+[resource]
+script = ExtResource("1_47fkk")
+Name = "Onyx"
+Icon = ExtResource("1_idmlm")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://0ltli42xm6gm"]
+
+[ext_resource type="Texture2D" uid="uid://dqtvwutaw2qyh" path="res://assets/ItemIcons/Tombs of Amascut/Masori_crafting_kit.png" id="1_okjer"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_sshe4"]
+
+[resource]
+script = ExtResource("1_sshe4")
+Name = "Masori crafting kit"
+Icon = ExtResource("1_okjer")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

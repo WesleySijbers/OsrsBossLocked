@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dtcsgjpicgl8w"]
+
+[ext_resource type="Texture2D" uid="uid://de2ynfdn6invb" path="res://assets/ItemIcons/Chambers of Xeric/Arcane_prayer_scroll.png" id="1_301k6"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_acd87"]
+
+[resource]
+script = ExtResource("1_acd87")
+Name = "Arcane prayer scroll"
+Icon = ExtResource("1_301k6")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://chfgvfqxne5vl"]
+
+[ext_resource type="Texture2D" uid="uid://dltb850etyc2y" path="res://assets/ItemIcons/Tombs of Amascut/Cache_of_runes.png" id="1_n6r7d"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_xt4im"]
+
+[resource]
+script = ExtResource("1_xt4im")
+Name = "Cache of runes"
+Icon = ExtResource("1_n6r7d")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

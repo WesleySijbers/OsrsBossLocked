@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://btnpleark1vqp"]
+
+[ext_resource type="Texture2D" uid="uid://dfwdlgmfbkwhr" path="res://assets/ItemIcons/Chambers of Xeric/Dragon_hunter_crossbow.png" id="1_0vwod"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_twsw7"]
+
+[resource]
+script = ExtResource("1_twsw7")
+Name = "Dragon hunter crossbow"
+Icon = ExtResource("1_0vwod")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

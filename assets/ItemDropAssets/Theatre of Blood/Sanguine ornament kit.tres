@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://d353h8khh5us2"]
+
+[ext_resource type="Texture2D" uid="uid://c1giurhh47de7" path="res://assets/ItemIcons/Theatre of Blood/Sanguine_ornament_kit.png" id="1_3bo71"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_glo3p"]
+
+[resource]
+script = ExtResource("1_glo3p")
+Name = "Sanguine ornament kit"
+Icon = ExtResource("1_3bo71")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

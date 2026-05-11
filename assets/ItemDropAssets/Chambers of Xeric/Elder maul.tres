@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://5uxigmdj3641"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_7smqw"]
+[ext_resource type="Texture2D" uid="uid://c61y3jlq75vgr" path="res://assets/ItemIcons/Chambers of Xeric/Elder_maul.png" id="1_ra72x"]
+
+[resource]
+script = ExtResource("1_7smqw")
+Name = "Elder maul"
+Icon = ExtResource("1_ra72x")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

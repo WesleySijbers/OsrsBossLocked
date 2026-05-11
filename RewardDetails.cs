@@ -18,7 +18,7 @@ public partial class RewardDetails : VBoxContainer
 
     public RewardNode CurrentNode;
 
-    public event Func<int,bool> unlockNodeAttempt;
+    public event Func<int,int,bool> unlockNodeAttempt;
 
     public event Action<int> PayCredits;
 
@@ -58,7 +58,7 @@ public partial class RewardDetails : VBoxContainer
 
     private void TryUnlockNode()
     {
-        bool? canUnlock = unlockNodeAttempt?.Invoke(CurrentNode.Cost);
+        bool? canUnlock = unlockNodeAttempt?.Invoke(CurrentNode.Cost,1);
 
         if(canUnlock ==true)
         {

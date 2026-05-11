@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://caa1h11cjkyym"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_665ws"]
+[ext_resource type="Texture2D" uid="uid://dercmj64uyxfk" path="res://assets/ItemIcons/Theatre of Blood/Vial_of_blood.png" id="1_bdgk5"]
+
+[resource]
+script = ExtResource("1_665ws")
+Name = "Vial of blood"
+Icon = ExtResource("1_bdgk5")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

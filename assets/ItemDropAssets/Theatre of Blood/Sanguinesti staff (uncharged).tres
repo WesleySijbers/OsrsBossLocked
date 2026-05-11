@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bnic6qnxyk411"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_5lqn1"]
+[ext_resource type="Texture2D" uid="uid://ha1ibh3gr24o" path="res://assets/ItemIcons/Theatre of Blood/Sanguinesti_staff_(uncharged).png" id="1_xidoo"]
+
+[resource]
+script = ExtResource("1_5lqn1")
+Name = "Sanguinesti staff (uncharged)"
+Icon = ExtResource("1_xidoo")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

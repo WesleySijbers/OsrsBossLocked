@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c7o1lybpvyyr5"]
+
+[ext_resource type="Texture2D" uid="uid://cqu7icvchqcgx" path="res://assets/ItemIcons/Chambers of Xeric/Dinh's_bulwark.png" id="1_fjs4x"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_l26y8"]
+
+[resource]
+script = ExtResource("1_l26y8")
+Name = "Dinh's bulwark"
+Icon = ExtResource("1_fjs4x")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

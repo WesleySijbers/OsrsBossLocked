@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://2yyeyjbb6rob"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_3wism"]
+[ext_resource type="Texture2D" uid="uid://cv4x2vw1u3xlr" path="res://assets/ItemIcons/Tombs of Amascut/Lightbearer.png" id="1_7t4vj"]
+
+[resource]
+script = ExtResource("1_3wism")
+Name = "Lightbearer"
+Icon = ExtResource("1_7t4vj")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

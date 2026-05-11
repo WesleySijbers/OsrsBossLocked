@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bevea5g04y7nv"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0acmx"]
+[ext_resource type="Texture2D" uid="uid://ca1ggb75q40p5" path="res://assets/ItemIcons/Tombs of Amascut/Ancient_remnant.png" id="1_dwy3r"]
+
+[resource]
+script = ExtResource("1_0acmx")
+Name = "Ancient remnant"
+Icon = ExtResource("1_dwy3r")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

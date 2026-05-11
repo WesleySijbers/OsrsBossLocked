@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://tigush8k4s2x"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_i05ys"]
+[ext_resource type="Texture2D" uid="uid://m862pexvn27h" path="res://assets/ItemIcons/Tombs of Amascut/Tumeken's_shadow_(uncharged).png" id="1_qbbuo"]
+
+[resource]
+script = ExtResource("1_i05ys")
+Name = "Tumeken's shadow (uncharged)"
+Icon = ExtResource("1_qbbuo")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

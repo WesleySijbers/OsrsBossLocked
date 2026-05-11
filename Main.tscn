@@ -1,4 +1,4 @@
-[gd_scene load_steps=1012 format=3 uid="uid://11epao7oc83w"]
+[gd_scene load_steps=1099 format=3 uid="uid://11epao7oc83w"]
 
 [ext_resource type="PackedScene" uid="uid://dck7csxc1c367" path="res://BossButton.tscn" id="1_glv2v"]
 [ext_resource type="Script" uid="uid://qtlhh0277p0u" path="res://GameManger.cs" id="1_marsu"]
@@ -433,43 +433,130 @@
 [ext_resource type="Resource" uid="uid://befwf8s6g1i1g" path="res://assets/ItemDropAssets/dt2/Vardorvis/Ultor vestige.tres" id="343_kyhtw"]
 [ext_resource type="Resource" uid="uid://bfecv07gd0fnl" path="res://assets/ItemDropAssets/dt2/Vardorvis/Executioner's axe head.tres" id="344_ej4br"]
 [ext_resource type="Resource" uid="uid://daq6f1pwn1di4" path="res://assets/ItemDropAssets/dt2/Vardorvis/Butch.tres" id="345_a4dkf"]
+[ext_resource type="Resource" uid="uid://b347qp2u34ha1" path="res://assets/ItemDropAssets/Tombs of Amascut/Cursed phalanx.tres" id="347_7m44v"]
+[ext_resource type="Resource" uid="uid://0ltli42xm6gm" path="res://assets/ItemDropAssets/Tombs of Amascut/Masori crafting kit.tres" id="348_h135a"]
+[ext_resource type="Resource" uid="uid://cgsvb2tnwa0j2" path="res://assets/ItemDropAssets/Tombs of Amascut/Menaphite ornament kit.tres" id="349_3rj41"]
 [ext_resource type="Resource" uid="uid://clcm8i6us2dxe" path="res://assets/ItemDropAssets/The Nightmare/Nightmare staff.tres" id="349_pua7c"]
+[ext_resource type="Resource" uid="uid://boajropuwbf7v" path="res://assets/ItemDropAssets/Tombs of Amascut/Remnant of akkha.tres" id="350_4prlv"]
 [ext_resource type="Resource" uid="uid://bid1pvg5u5hi" path="res://assets/ItemDropAssets/The Nightmare/Inquisitor's great helm.tres" id="350_q21f0"]
+[ext_resource type="Resource" uid="uid://dvgos2ribreop" path="res://assets/ItemDropAssets/Tombs of Amascut/Remnant of ba-ba.tres" id="351_ehnml"]
 [ext_resource type="Resource" uid="uid://tk1i85qn7hc3" path="res://assets/ItemDropAssets/The Nightmare/Inquisitor's hauberk.tres" id="351_s4buc"]
 [ext_resource type="Resource" uid="uid://cn2eafjafq56a" path="res://assets/ItemDropAssets/The Nightmare/Inquisitor's plateskirt.tres" id="352_vwnua"]
+[ext_resource type="Resource" uid="uid://dtjil56t1xttx" path="res://assets/ItemDropAssets/Tombs of Amascut/Remnant of kephri.tres" id="352_yy2f2"]
+[ext_resource type="Resource" uid="uid://c8eykoq66ssym" path="res://assets/ItemDropAssets/Tombs of Amascut/Remnant of zebak.tres" id="353_46hqk"]
 [ext_resource type="Resource" uid="uid://3jufymon64nw" path="res://assets/ItemDropAssets/The Nightmare/Inquisitor's mace.tres" id="353_pb3ec"]
+[ext_resource type="Resource" uid="uid://bevea5g04y7nv" path="res://assets/ItemDropAssets/Tombs of Amascut/Ancient remnant.tres" id="354_6n3e1"]
 [ext_resource type="Resource" uid="uid://bcwxn642ij3t0" path="res://assets/ItemDropAssets/The Nightmare/Harmonised orb.tres" id="354_kl0v7"]
 [ext_resource type="Resource" uid="uid://pr3kcmoj61oa" path="res://assets/ItemDropAssets/The Nightmare/Eldritch orb.tres" id="355_4rftv"]
+[ext_resource type="Resource" uid="uid://chvvxb3xh76o" path="res://assets/ItemDropAssets/Tombs of Amascut/Thread of elidinis.tres" id="355_jhpvl"]
+[ext_resource type="Resource" uid="uid://bnvrvgu03hh" path="res://assets/ItemDropAssets/Tombs of Amascut/Jewel of the sun.tres" id="356_jl8bc"]
 [ext_resource type="Resource" uid="uid://cce3j5gudrfgx" path="res://assets/ItemDropAssets/The Nightmare/Volatile orb.tres" id="356_kg5lr"]
+[ext_resource type="Resource" uid="uid://c0v6erqw5kuk1" path="res://assets/ItemDropAssets/Tombs of Amascut/Jewel of amascut.tres" id="357_5i6lp"]
 [ext_resource type="Resource" uid="uid://csgph1a4r4h21" path="res://assets/ItemDropAssets/The Nightmare/Little nightmare.tres" id="357_mbbc0"]
+[ext_resource type="Resource" uid="uid://ki6m4s8ysq51" path="res://assets/ItemDropAssets/Tombs of Amascut/Eye of the corruptor.tres" id="358_07om3"]
 [ext_resource type="Resource" uid="uid://dgs0e2ksxjo20" path="res://assets/ItemDropAssets/The Nightmare/Jar of dreams.tres" id="358_ejefe"]
+[ext_resource type="Resource" uid="uid://beabnec5yq2ya" path="res://assets/ItemDropAssets/Tombs of Amascut/Breach of the scarab.tres" id="359_i71n3"]
 [ext_resource type="Resource" uid="uid://d1k70qeaipvw0" path="res://assets/ItemDropAssets/Yama/Barrel of demonic tallow (full).tres" id="360_oha1o"]
+[ext_resource type="Resource" uid="uid://chfgvfqxne5vl" path="res://assets/ItemDropAssets/Tombs of Amascut/Cache of runes.tres" id="360_st4go"]
+[ext_resource type="Resource" uid="uid://b8dqswmb8g82g" path="res://assets/ItemDropAssets/Tombs of Amascut/Osmumten's fang.tres" id="361_08v1w"]
 [ext_resource type="Resource" uid="uid://cuoa3fkwkmjrh" path="res://assets/ItemDropAssets/Yama/Chasm teleport scroll.tres" id="361_xtkml"]
+[ext_resource type="Resource" uid="uid://2yyeyjbb6rob" path="res://assets/ItemDropAssets/Tombs of Amascut/Lightbearer.tres" id="362_dsadj"]
 [ext_resource type="Resource" uid="uid://b18a2qw61b4bp" path="res://assets/ItemDropAssets/Yama/Dossier.tres" id="362_ttjgy"]
 [ext_resource type="Resource" uid="uid://c2l5r054dib4n" path="res://assets/ItemDropAssets/Yama/Oathplate shards.tres" id="363_1vgai"]
 [ext_resource type="Resource" uid="uid://bnem30fi577s1" path="res://assets/ItemDropAssets/The Inferno/Infernal cape.tres" id="363_3bxma"]
+[ext_resource type="Resource" uid="uid://cxsx67dip37wg" path="res://assets/ItemDropAssets/Tombs of Amascut/Elidinis' ward.tres" id="363_y4eqv"]
 [ext_resource type="Resource" uid="uid://d04evdvv832b6" path="res://assets/ItemDropAssets/Yama/Forgotten lockbox.tres" id="364_51xu8"]
+[ext_resource type="Resource" uid="uid://c131b1mbxxqf1" path="res://assets/ItemDropAssets/Tombs of Amascut/Masori mask.tres" id="364_fdq02"]
 [ext_resource type="Resource" uid="uid://bpc5c8rmvghti" path="res://assets/ItemDropAssets/The Inferno/Jal-nib-rek.tres" id="364_g2ywl"]
+[ext_resource type="Resource" uid="uid://bqff4cjgigpno" path="res://assets/ItemDropAssets/Tombs of Amascut/Masori body.tres" id="365_bvhdu"]
 [ext_resource type="Resource" uid="uid://bqkn643mwrovv" path="res://assets/ItemDropAssets/Yama/Soulflame horn.tres" id="365_k6pcl"]
+[ext_resource type="Resource" uid="uid://vaahp1fuskjg" path="res://assets/ItemDropAssets/Tombs of Amascut/Masori chaps.tres" id="366_f30ic"]
 [ext_resource type="Resource" uid="uid://dnhavj46js4rl" path="res://assets/ItemDropAssets/Yama/Oathplate helm.tres" id="366_ngwt2"]
 [ext_resource type="Resource" uid="uid://bhy5mxu4ssx7w" path="res://assets/ItemDropAssets/Fortis Colosseum/Sunfire splinters.tres" id="366_r1r8g"]
+[ext_resource type="Resource" uid="uid://tigush8k4s2x" path="res://assets/ItemDropAssets/Tombs of Amascut/Tumeken's shadow (uncharged).tres" id="367_32i8j"]
 [ext_resource type="Resource" uid="uid://crdmvrmknbhni" path="res://assets/ItemDropAssets/Yama/Oathplate chest.tres" id="367_ems2c"]
 [ext_resource type="Resource" uid="uid://dragh1xyo8eft" path="res://assets/ItemDropAssets/Fortis Colosseum/Dizana's quiver (uncharged).tres" id="367_jj4jt"]
 [ext_resource type="Resource" uid="uid://beog2ogyb1n14" path="res://assets/ItemDropAssets/Fortis Colosseum/Sunfire fanatic helm.tres" id="368_4tx6h"]
+[ext_resource type="Resource" uid="uid://c6ga7qx7sybvv" path="res://assets/ItemDropAssets/Tombs of Amascut/Icthlarin's shroud (tier 1).tres" id="368_ho8p3"]
 [ext_resource type="Resource" uid="uid://cbvtrku8dvy7b" path="res://assets/ItemDropAssets/Yama/Oathplate legs.tres" id="368_pw5i1"]
 [ext_resource type="Resource" uid="uid://cofunqff7r6rr" path="res://assets/ItemDropAssets/Yama/Rite of vile transference.tres" id="369_1fmvu"]
 [ext_resource type="Resource" uid="uid://b4aj2bye1a12q" path="res://assets/ItemDropAssets/Fortis Colosseum/Sunfire fanatic cuirass.tres" id="369_nwor0"]
+[ext_resource type="Resource" uid="uid://coe06mglxd57" path="res://assets/ItemDropAssets/Tombs of Amascut/Icthlarin's shroud (tier 2).tres" id="369_sbexn"]
 [ext_resource type="Resource" uid="uid://dkkkhdmd7jcbl" path="res://assets/ItemDropAssets/Yama/Yami.tres" id="370_jsr5m"]
+[ext_resource type="Resource" uid="uid://ddy7nt3eaawh3" path="res://assets/ItemDropAssets/Tombs of Amascut/Icthlarin's shroud (tier 3).tres" id="370_n4irq"]
 [ext_resource type="Resource" uid="uid://ccxldnkxox6pf" path="res://assets/ItemDropAssets/Fortis Colosseum/Sunfire fanatic chausses.tres" id="370_prh85"]
+[ext_resource type="Resource" uid="uid://cq0uy8shtm7tq" path="res://assets/ItemDropAssets/Tombs of Amascut/Icthlarin's shroud (tier 4).tres" id="371_dnvdp"]
 [ext_resource type="Resource" uid="uid://d2rckaiusrrsk" path="res://assets/ItemDropAssets/Fortis Colosseum/Tonalztics of ralos (uncharged).tres" id="371_oha1o"]
+[ext_resource type="Resource" uid="uid://dlgp42k5fqmcs" path="res://assets/ItemDropAssets/Tombs of Amascut/Icthlarin's shroud (tier 5).tres" id="372_277lq"]
 [ext_resource type="Resource" uid="uid://cdpvjjgoajppp" path="res://assets/ItemDropAssets/Doom of Mokhaiotl/Mokhaiotl cloth.tres" id="372_ps6nt"]
 [ext_resource type="Resource" uid="uid://m4yeyliok16v" path="res://assets/ItemDropAssets/Fortis Colosseum/Echo crystal.tres" id="372_xtkml"]
 [ext_resource type="Resource" uid="uid://c5hnf3oo47f2t" path="res://assets/ItemDropAssets/Doom of Mokhaiotl/Eye of ayak (uncharged).tres" id="373_ojdwp"]
 [ext_resource type="Resource" uid="uid://e8cqihkvedvj" path="res://assets/ItemDropAssets/Fortis Colosseum/Smol heredit.tres" id="373_ttjgy"]
 [ext_resource type="Resource" uid="uid://wrlrr5rs4pep" path="res://assets/ItemDropAssets/Doom of Mokhaiotl/Avernic treads.tres" id="374_aohbt"]
+[ext_resource type="Resource" uid="uid://drn0kxp22moh1" path="res://assets/ItemDropAssets/Chambers of Xeric/Dexterous prayer scroll.tres" id="374_r74qq"]
 [ext_resource type="Resource" uid="uid://cxf0sae7slbad" path="res://assets/ItemDropAssets/Doom of Mokhaiotl/Demon tear.tres" id="375_4d151"]
+[ext_resource type="Resource" uid="uid://dtcsgjpicgl8w" path="res://assets/ItemDropAssets/Chambers of Xeric/Arcane prayer scroll.tres" id="375_8otjr"]
 [ext_resource type="Resource" uid="uid://i4uqdh2o3vsg" path="res://assets/ItemDropAssets/Doom of Mokhaiotl/Mokhaiotl waystone.tres" id="376_4c32k"]
+[ext_resource type="Resource" uid="uid://b77hm8ryl0bam" path="res://assets/ItemDropAssets/Chambers of Xeric/Twisted buckler.tres" id="376_qjqrl"]
+[ext_resource type="Resource" uid="uid://btnpleark1vqp" path="res://assets/ItemDropAssets/Chambers of Xeric/Dragon hunter crossbow.tres" id="377_bggh8"]
 [ext_resource type="Resource" uid="uid://hgyynpldwh77" path="res://assets/ItemDropAssets/Doom of Mokhaiotl/Dom.tres" id="377_vdffo"]
+[ext_resource type="Resource" uid="uid://c7o1lybpvyyr5" path="res://assets/ItemDropAssets/Chambers of Xeric/Dinh's bulwark.tres" id="378_vfg3i"]
+[ext_resource type="Resource" uid="uid://b8pgptr6q01ob" path="res://assets/ItemDropAssets/Chambers of Xeric/Ancestral hat.tres" id="379_ni8yt"]
+[ext_resource type="Resource" uid="uid://pulid1ghb16f" path="res://assets/ItemDropAssets/Chambers of Xeric/Ancestral robe top.tres" id="380_6sy7g"]
+[ext_resource type="Resource" uid="uid://kp0o0sy77ypk" path="res://assets/ItemDropAssets/Chambers of Xeric/Ancestral robe bottom.tres" id="381_oaion"]
+[ext_resource type="Resource" uid="uid://ba8psf3cygm41" path="res://assets/ItemDropAssets/Chambers of Xeric/Dragon claws.tres" id="382_226qy"]
+[ext_resource type="Resource" uid="uid://5uxigmdj3641" path="res://assets/ItemDropAssets/Chambers of Xeric/Elder maul.tres" id="383_uj4nh"]
+[ext_resource type="Resource" uid="uid://cw2br1166i8q8" path="res://assets/ItemDropAssets/Chambers of Xeric/Kodai insignia.tres" id="384_f6sua"]
+[ext_resource type="Resource" uid="uid://cqt5k3ys80f6o" path="res://assets/ItemDropAssets/Chambers of Xeric/Twisted bow.tres" id="385_j1ps7"]
+[ext_resource type="Resource" uid="uid://baogs52kvnyp6" path="res://assets/ItemDropAssets/Chambers of Xeric/Twisted ancestral colour kit.tres" id="386_kx6kr"]
+[ext_resource type="Resource" uid="uid://drsxo6pwfodaw" path="res://assets/ItemDropAssets/Chambers of Xeric/Metamorphic dust.tres" id="387_3ygav"]
+[ext_resource type="Resource" uid="uid://dggjvm6g56cyb" path="res://assets/ItemDropAssets/Chambers of Xeric/Dark relic.tres" id="388_8ucfp"]
+[ext_resource type="Resource" uid="uid://be26qrhlxfjj2" path="res://assets/ItemDropAssets/Chambers of Xeric/Onyx.tres" id="389_rlgfl"]
+[ext_resource type="Resource" uid="uid://bxfjvv6o7p3wk" path="res://assets/ItemDropAssets/Chambers of Xeric/Xeric's guard.tres" id="390_lwv7h"]
+[ext_resource type="Resource" uid="uid://tvbt8cy4iwww" path="res://assets/ItemDropAssets/Chambers of Xeric/Xeric's warrior.tres" id="391_sosvc"]
+[ext_resource type="Resource" uid="uid://e23hxqy7v1w3" path="res://assets/ItemDropAssets/Chambers of Xeric/Xeric's sentinel.tres" id="392_bcw86"]
+[ext_resource type="Resource" uid="uid://b1uae85q1h3wf" path="res://assets/ItemDropAssets/Chambers of Xeric/Xeric's general.tres" id="393_c8wtd"]
+[ext_resource type="Resource" uid="uid://70cdeobk6atk" path="res://assets/ItemDropAssets/Chambers of Xeric/Xeric's champion.tres" id="394_4q0a3"]
+[ext_resource type="Resource" uid="uid://dhfnfxbdw2ks1" path="res://assets/ItemDropAssets/Chambers of Xeric/Torn prayer scroll.tres" id="395_p7bdv"]
+[ext_resource type="Resource" uid="uid://hg8pd8hhqlen" path="res://assets/ItemDropAssets/Chambers of Xeric/Olmlet.tres" id="396_yixf2"]
+[ext_resource type="Resource" uid="uid://c20tverafyvf2" path="res://assets/ItemDropAssets/Theatre of Blood/Avernic defender hilt.tres" id="428_fdq02"]
+[ext_resource type="Resource" uid="uid://812ihq8tml82" path="res://assets/ItemDropAssets/Theatre of Blood/Ghrazi rapier.tres" id="429_bvhdu"]
+[ext_resource type="Resource" uid="uid://bnic6qnxyk411" path="res://assets/ItemDropAssets/Theatre of Blood/Sanguinesti staff (uncharged).tres" id="430_f30ic"]
+[ext_resource type="Resource" uid="uid://b2ly1ntk166j7" path="res://assets/ItemDropAssets/Theatre of Blood/Scythe of vitur (uncharged).tres" id="431_32i8j"]
+[ext_resource type="Resource" uid="uid://caa1h11cjkyym" path="res://assets/ItemDropAssets/Theatre of Blood/Vial of blood.tres" id="432_ho8p3"]
+[ext_resource type="Resource" uid="uid://d1kghqx81guo1" path="res://assets/ItemDropAssets/Theatre of Blood/Holy ornament kit.tres" id="433_sbexn"]
+[ext_resource type="Resource" uid="uid://d353h8khh5us2" path="res://assets/ItemDropAssets/Theatre of Blood/Sanguine ornament kit.tres" id="434_n4irq"]
+[ext_resource type="Resource" uid="uid://x0jt6i4we4bc" path="res://assets/ItemDropAssets/Theatre of Blood/Sanguine dust.tres" id="435_dnvdp"]
+[ext_resource type="Resource" uid="uid://xvmxk8kjtg6r" path="res://assets/ItemDropAssets/Theatre of Blood/Sinhaza shroud tier 1.tres" id="436_277lq"]
+[ext_resource type="Resource" uid="uid://cvi1m1326twnx" path="res://assets/ItemDropAssets/Theatre of Blood/Sinhaza shroud tier 2.tres" id="437_r74qq"]
+[ext_resource type="Resource" uid="uid://b8vkt4alc80a8" path="res://assets/ItemDropAssets/Theatre of Blood/Sinhaza shroud tier 3.tres" id="438_8otjr"]
+[ext_resource type="Resource" uid="uid://bssakimbtfe02" path="res://assets/ItemDropAssets/Theatre of Blood/Sinhaza shroud tier 4.tres" id="439_qjqrl"]
+[ext_resource type="Resource" uid="uid://cffg7ltj0ersw" path="res://assets/ItemDropAssets/Theatre of Blood/Sinhaza shroud tier 5.tres" id="440_bggh8"]
+[ext_resource type="Resource" uid="uid://cyy4as1wbficp" path="res://assets/ItemDropAssets/Theatre of Blood/Justiciar faceguard.tres" id="441_vfg3i"]
+[ext_resource type="Resource" uid="uid://ciw38l6imv4y2" path="res://assets/ItemDropAssets/Theatre of Blood/Justiciar chestguard.tres" id="442_ni8yt"]
+[ext_resource type="Resource" uid="uid://beuw3puwp0t1q" path="res://assets/ItemDropAssets/Theatre of Blood/Justiciar legguards.tres" id="443_6sy7g"]
+[ext_resource type="Resource" uid="uid://cito5ommtjwsp" path="res://assets/ItemDropAssets/Theatre of Blood/Lil' zik.tres" id="444_oaion"]
+[ext_resource type="Texture2D" uid="uid://cqu7icvchqcgx" path="res://assets/ItemIcons/Chambers of Xeric/Dinh's_bulwark.png" id="468_oaion"]
+[ext_resource type="Texture2D" uid="uid://crsh5a2ow34g6" path="res://assets/ItemIcons/Chambers of Xeric/Twisted_buckler.png" id="469_226qy"]
+[ext_resource type="Texture2D" uid="uid://7xp76af7a2x3" path="res://assets/ItemIcons/Chambers of Xeric/Kodai_insignia.png" id="472_uj4nh"]
+[ext_resource type="Texture2D" uid="uid://ha1ibh3gr24o" path="res://assets/ItemIcons/Theatre of Blood/Sanguinesti_staff_(uncharged).png" id="473_f6sua"]
+[ext_resource type="Texture2D" uid="uid://fltneen7y8xq" path="res://assets/ItemIcons/Tombs of Amascut/Masori_body.png" id="478_f6sua"]
+[ext_resource type="Texture2D" uid="uid://ddux477ax5gbt" path="res://assets/ItemIcons/Tombs of Amascut/Masori_chaps.png" id="479_j1ps7"]
+[ext_resource type="Texture2D" uid="uid://dyftpv2dttlvg" path="res://assets/ItemIcons/Tombs of Amascut/Masori_mask.png" id="480_kx6kr"]
+[ext_resource type="Texture2D" uid="uid://efsdvbthv7np" path="res://assets/ItemIcons/Tombs of Amascut/Osmumten's_fang.png" id="482_j1ps7"]
+[ext_resource type="Texture2D" uid="uid://lej7k0l74xfy" path="res://assets/ItemIcons/Chambers of Xeric/Dexterous_prayer_scroll.png" id="487_j1ps7"]
+[ext_resource type="Texture2D" uid="uid://de2ynfdn6invb" path="res://assets/ItemIcons/Chambers of Xeric/Arcane_prayer_scroll.png" id="488_kx6kr"]
+[ext_resource type="Texture2D" uid="uid://cv4x2vw1u3xlr" path="res://assets/ItemIcons/Tombs of Amascut/Lightbearer.png" id="492_kx6kr"]
+[ext_resource type="Texture2D" uid="uid://dbhmwn2jrdrp2" path="res://assets/ItemIcons/Chambers of Xeric/Dragon_claws.png" id="496_3ygav"]
+[ext_resource type="Texture2D" uid="uid://d3xv1nu6frace" path="res://assets/ItemIcons/Theatre of Blood/Avernic_defender_hilt.png" id="503_ho8p3"]
+[ext_resource type="Texture2D" uid="uid://c61y3jlq75vgr" path="res://assets/ItemIcons/Chambers of Xeric/Elder_maul.png" id="512_8ucfp"]
+[ext_resource type="Texture2D" uid="uid://dfwdlgmfbkwhr" path="res://assets/ItemIcons/Chambers of Xeric/Dragon_hunter_crossbow.png" id="524_rlgfl"]
+[ext_resource type="Texture2D" uid="uid://ckw6on2h6yjsj" path="res://assets/ItemIcons/Theatre of Blood/Justiciar_chestguard.png" id="528_sbexn"]
+[ext_resource type="Texture2D" uid="uid://c1eg44ou7rlo1" path="res://assets/ItemIcons/Theatre of Blood/Justiciar_legguards.png" id="529_n4irq"]
+[ext_resource type="Texture2D" uid="uid://cpvcibi3jeh8" path="res://assets/ItemIcons/Theatre of Blood/Justiciar_faceguard.png" id="530_dnvdp"]
+[ext_resource type="Texture2D" uid="uid://bqii81qab6d2h" path="res://assets/ItemIcons/Chambers of Xeric/Ancestral_hat.png" id="550_lwv7h"]
+[ext_resource type="Texture2D" uid="uid://cthjxhgfqfnex" path="res://assets/ItemIcons/Chambers of Xeric/Ancestral_robe_top.png" id="551_sosvc"]
+[ext_resource type="Texture2D" uid="uid://c45fo8143y58t" path="res://assets/ItemIcons/Chambers of Xeric/Ancestral_robe_bottom.png" id="552_bcw86"]
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_marsu"]
 content_margin_left = 4.0
@@ -3719,9 +3806,10 @@ theme_override_constants/outline_size = 1
 theme_override_styles/tab_unselected = ExtResource("4_cfjnh")
 theme_override_styles/tab_hovered = ExtResource("3_wrbn1")
 theme_override_styles/tab_selected = ExtResource("2_fykug")
-current_tab = 0
+current_tab = 1
 
 [node name="Bosses" type="HBoxContainer" parent="TabContainer"]
+visible = false
 layout_mode = 2
 metadata/_tab_index = 0
 
@@ -3886,31 +3974,31 @@ layout_mode = 2
 BossName = "Barrows"
 BossIcon = ExtResource("12_gdb40")
 Drops = Dictionary[ExtResource("3_3dxm6"), int]({
-ExtResource("65_biiag"): 2,
-ExtResource("64_pxy3g"): 350,
-ExtResource("63_elw4l"): 350,
-ExtResource("62_t7kw1"): 350,
-ExtResource("61_alj7c"): 350,
-ExtResource("60_qeds0"): 350,
-ExtResource("59_aon1w"): 350,
-ExtResource("58_obdul"): 350,
-ExtResource("57_3may0"): 350,
-ExtResource("56_xnlf2"): 350,
-ExtResource("55_ergdg"): 350,
-ExtResource("54_s0vbp"): 350,
-ExtResource("53_8hdu8"): 350,
-ExtResource("52_mixfv"): 350,
-ExtResource("51_0tmpl"): 350,
-ExtResource("50_mlps3"): 350,
-ExtResource("49_nsoiq"): 350,
-ExtResource("48_7luwo"): 350,
-ExtResource("47_qwha1"): 350,
-ExtResource("46_k08b2"): 350,
-ExtResource("45_rngq8"): 350,
-ExtResource("44_s1eck"): 350,
-ExtResource("43_2l42k"): 350,
+ExtResource("41_jdtyp"): 350,
 ExtResource("42_owb1o"): 350,
-ExtResource("41_jdtyp"): 350
+ExtResource("43_2l42k"): 350,
+ExtResource("44_s1eck"): 350,
+ExtResource("45_rngq8"): 350,
+ExtResource("46_k08b2"): 350,
+ExtResource("47_qwha1"): 350,
+ExtResource("48_7luwo"): 350,
+ExtResource("49_nsoiq"): 350,
+ExtResource("50_mlps3"): 350,
+ExtResource("51_0tmpl"): 350,
+ExtResource("52_mixfv"): 350,
+ExtResource("53_8hdu8"): 350,
+ExtResource("54_s0vbp"): 350,
+ExtResource("55_ergdg"): 350,
+ExtResource("56_xnlf2"): 350,
+ExtResource("57_3may0"): 350,
+ExtResource("58_obdul"): 350,
+ExtResource("59_aon1w"): 350,
+ExtResource("60_qeds0"): 350,
+ExtResource("61_alj7c"): 350,
+ExtResource("62_t7kw1"): 350,
+ExtResource("63_elw4l"): 350,
+ExtResource("64_pxy3g"): 350,
+ExtResource("65_biiag"): 2
 })
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_a70tg"), SubResource("Resource_uf2n2"), SubResource("Resource_xurl6"), SubResource("Resource_hjwua"), SubResource("Resource_ush3o"), SubResource("Resource_j3xfc"), SubResource("Resource_livak")])
 
@@ -4627,11 +4715,66 @@ CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_ul5te"), Sub
 layout_mode = 2
 BossName = "Tombs of Amascut"
 BossIcon = ExtResource("55_2gl7k")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("372_277lq"): 1,
+ExtResource("371_dnvdp"): 1,
+ExtResource("370_n4irq"): 1,
+ExtResource("369_sbexn"): 1,
+ExtResource("368_ho8p3"): 1,
+ExtResource("367_32i8j"): 24,
+ExtResource("366_f30ic"): 12,
+ExtResource("365_bvhdu"): 12,
+ExtResource("364_fdq02"): 12,
+ExtResource("363_y4eqv"): 8,
+ExtResource("362_dsadj"): 4,
+ExtResource("361_08v1w"): 4,
+ExtResource("360_st4go"): 9,
+ExtResource("359_i71n3"): 50,
+ExtResource("358_07om3"): 50,
+ExtResource("357_5i6lp"): 50,
+ExtResource("356_jl8bc"): 50,
+ExtResource("355_jhpvl"): 10,
+ExtResource("354_6n3e1"): 1,
+ExtResource("353_46hqk"): 1,
+ExtResource("352_yy2f2"): 1,
+ExtResource("351_ehnml"): 1,
+ExtResource("350_4prlv"): 1,
+ExtResource("349_3rj41"): 1,
+ExtResource("348_h135a"): 1,
+ExtResource("347_7m44v"): 1
+})
 
 [node name="Chambers of Xeric" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
 layout_mode = 2
 BossName = "Chambers of Xeric"
 BossIcon = ExtResource("56_bf5p3")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("395_p7bdv"): 33,
+ExtResource("394_4q0a3"): 1,
+ExtResource("393_c8wtd"): 1,
+ExtResource("392_bcw86"): 1,
+ExtResource("391_sosvc"): 1,
+ExtResource("390_lwv7h"): 1,
+ExtResource("389_rlgfl"): 450,
+ExtResource("388_8ucfp"): 33,
+ExtResource("387_3ygav"): 400,
+ExtResource("386_kx6kr"): 75,
+ExtResource("385_j1ps7"): 35,
+ExtResource("384_f6sua"): 35,
+ExtResource("383_uj4nh"): 35,
+ExtResource("382_226qy"): 23,
+ExtResource("381_oaion"): 23,
+ExtResource("380_6sy7g"): 23,
+ExtResource("379_ni8yt"): 23,
+ExtResource("378_vfg3i"): 23,
+ExtResource("377_bggh8"): 17,
+ExtResource("376_qjqrl"): 17,
+ExtResource("375_8otjr"): 4,
+ExtResource("374_r74qq"): 4
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("396_yixf2"): 53
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_uchpx"), SubResource("Resource_w77cc"), SubResource("Resource_8lb32"), SubResource("Resource_n0ek8"), SubResource("Resource_ixtw3"), SubResource("Resource_f6xhr"), SubResource("Resource_3yc0b"), SubResource("Resource_by8td"), SubResource("Resource_r4l5y"), SubResource("Resource_a0suy"), SubResource("Resource_uq243"), SubResource("Resource_fvwem"), SubResource("Resource_cexpb"), SubResource("Resource_3fgw6"), SubResource("Resource_spkrm"), SubResource("Resource_kq445"), SubResource("Resource_r15k5"), SubResource("Resource_3b7lf"), SubResource("Resource_suda2"), SubResource("Resource_t7f7l"), SubResource("Resource_nnlqo"), SubResource("Resource_lyung"), SubResource("Resource_3nh33"), SubResource("Resource_0cr2v"), SubResource("Resource_21333"), SubResource("Resource_7w4pf"), SubResource("Resource_n8kau"), SubResource("Resource_fm58o"), SubResource("Resource_hve0h"), SubResource("Resource_b4x2c"), SubResource("Resource_2bc30"), SubResource("Resource_epjpo"), SubResource("Resource_iyjlv"), SubResource("Resource_tmohf"), SubResource("Resource_kbylg"), SubResource("Resource_vw3qv"), SubResource("Resource_y17vc"), SubResource("Resource_yq48g"), SubResource("Resource_xf3yn"), SubResource("Resource_16jvh")])
 
 [node name="Nightmare" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
@@ -4699,6 +4842,27 @@ CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_su0ag"), Sub
 layout_mode = 2
 BossName = "Theatre of Blood"
 BossIcon = ExtResource("60_uy73y")
+Drops = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("428_fdq02"): 3,
+ExtResource("429_bvhdu"): 10,
+ExtResource("430_f30ic"): 10,
+ExtResource("431_32i8j"): 19,
+ExtResource("432_ho8p3"): 5,
+ExtResource("433_sbexn"): 100,
+ExtResource("434_n4irq"): 150,
+ExtResource("435_dnvdp"): 275,
+ExtResource("436_277lq"): 1,
+ExtResource("437_r74qq"): 1,
+ExtResource("438_8otjr"): 1,
+ExtResource("439_qjqrl"): 1,
+ExtResource("440_bggh8"): 1,
+ExtResource("441_vfg3i"): 10,
+ExtResource("442_ni8yt"): 10,
+ExtResource("443_6sy7g"): 10
+})
+Pets = Dictionary[ExtResource("3_3dxm6"), int]({
+ExtResource("444_oaion"): 650
+})
 CombatTasks = Array[ExtResource("11_oy6xi")]([SubResource("Resource_r1r8g"), SubResource("Resource_jj4jt"), SubResource("Resource_4tx6h"), SubResource("Resource_nwor0"), SubResource("Resource_prh85"), SubResource("Resource_oha1o"), SubResource("Resource_xtkml"), SubResource("Resource_ttjgy"), SubResource("Resource_vdffo"), SubResource("Resource_05jdh"), SubResource("Resource_vt4af"), SubResource("Resource_orynf"), SubResource("Resource_53hfx"), SubResource("Resource_3l46r"), SubResource("Resource_vasa5"), SubResource("Resource_ctqwf"), SubResource("Resource_ld2ed"), SubResource("Resource_pgl8h"), SubResource("Resource_wpkoh"), SubResource("Resource_gi5jg"), SubResource("Resource_2v1mg"), SubResource("Resource_3rj41"), SubResource("Resource_4prlv"), SubResource("Resource_08v1w"), SubResource("Resource_dsadj"), SubResource("Resource_y4eqv"), SubResource("Resource_fdq02"), SubResource("Resource_bvhdu"), SubResource("Resource_8ucfp"), SubResource("Resource_rlgfl"), SubResource("Resource_lwv7h"), SubResource("Resource_sosvc"), SubResource("Resource_bcw86"), SubResource("Resource_c8wtd"), SubResource("Resource_4q0a3"), SubResource("Resource_p7bdv"), SubResource("Resource_yixf2"), SubResource("Resource_mf5je"), SubResource("Resource_n5kh3"), SubResource("Resource_0sbe6"), SubResource("Resource_2cr2g"), SubResource("Resource_5kfsc"), SubResource("Resource_lp18d"), SubResource("Resource_surv0"), SubResource("Resource_pfkds"), SubResource("Resource_c5wiy"), SubResource("Resource_ilwkc"), SubResource("Resource_yhrd0"), SubResource("Resource_16h5k"), SubResource("Resource_pwocq")])
 
 [node name="TzKal-Zuk" parent="TabContainer/Bosses/PanelContainer/MarginContainer/VBoxContainer/GridContainer" instance=ExtResource("1_glv2v")]
@@ -4829,14 +4993,13 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="Credits" type="HBoxContainer" parent="TabContainer"]
-visible = false
 layout_mode = 2
 metadata/_tab_index = 1
 
 [node name="Details" parent="TabContainer/Credits" instance=ExtResource("1_yf3a2")]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_stretch_ratio = 0.27
+size_flags_stretch_ratio = 0.3
 
 [node name="MarginContainer" type="MarginContainer" parent="TabContainer/Credits/Details"]
 layout_mode = 1
@@ -4942,18 +5105,42 @@ offset_bottom = 299.0
 position_offset = Vector2(376, 249)
 lockState = 1
 NextNodes = [NodePath("../BronzeDefender"), NodePath("../LeatherGloves"), NodePath("../Wand1"), NodePath("../BronzeArrow"), NodePath("../FallyShield1"), NodePath("../RadasBlessing1")]
-EnablesRquired = -3
+EnablesRquired = -4
 
 [node name="AntiDragonShield" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 761.0
-offset_top = 443.0
-offset_right = 811.0
-offset_bottom = 493.0
-position_offset = Vector2(761, 443)
+offset_left = 760.0
+offset_top = 425.0
+offset_right = 810.0
+offset_bottom = 475.0
+position_offset = Vector2(760, 425)
 ItemIcon = ExtResource("216_d40j1")
-NextNodes = [null, null, null]
+NextNodes = [NodePath("../Dinh\'s bulwark"), NodePath("../Twisted buckler")]
 itemname = "Anti-dragon shield"
+Cost = 1
+
+[node name="Dinh\'s bulwark" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 760.0
+offset_top = 521.0
+offset_right = 810.0
+offset_bottom = 571.0
+position_offset = Vector2(760, 521)
+ItemIcon = ExtResource("468_oaion")
+NextNodes = [null, null, null]
+itemname = "Dinh's bulwark"
+Cost = 1
+
+[node name="Twisted buckler" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 664.0
+offset_top = 425.0
+offset_right = 714.0
+offset_bottom = 475.0
+position_offset = Vector2(664, 425)
+ItemIcon = ExtResource("469_226qy")
+NextNodes = [null, null, null]
+itemname = "Twisted buckler"
 Cost = 1
 
 [node name="AncientMagic" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
@@ -4969,33 +5156,57 @@ Cost = 1
 
 [node name="Shadow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -159.0
-offset_top = 443.0
-offset_right = -109.0
-offset_bottom = 493.0
-position_offset = Vector2(-159, 443)
+offset_left = -208.0
+offset_top = 481.0
+offset_right = -158.0
+offset_bottom = 531.0
+position_offset = Vector2(-208, 481)
 ItemIcon = ExtResource("218_uu5u3")
 itemname = "Tumeken's shadow"
 Cost = 10
 
+[node name="KodaiWand" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -128.0
+offset_top = 377.0
+offset_right = -78.0
+offset_bottom = 427.0
+position_offset = Vector2(-128, 377)
+ItemIcon = ExtResource("472_uj4nh")
+NextNodes = [NodePath("../Sanguinesti staff")]
+itemname = "Kodai wand"
+Cost = 10
+
+[node name="Sanguinesti staff" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -128.0
+offset_top = 481.0
+offset_right = -78.0
+offset_bottom = 531.0
+position_offset = Vector2(-128, 481)
+ItemIcon = ExtResource("473_f6sua")
+NextNodes = [NodePath("../Shadow")]
+itemname = "Sanguinesti staff "
+Cost = 10
+
 [node name="Acreuus" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 185.0
-offset_top = 251.0
-offset_right = 235.0
-offset_bottom = 301.0
-position_offset = Vector2(185, 251)
+offset_left = 176.0
+offset_top = 257.0
+offset_right = 226.0
+offset_bottom = 307.0
+position_offset = Vector2(176, 257)
 ItemIcon = ExtResource("218_hp6l0")
 itemname = "Arceuus spellbook"
 Cost = 1
 
 [node name="Ava1" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -7.0
-offset_top = -53.0
-offset_right = 43.0
-offset_bottom = -3.0
-position_offset = Vector2(-7, -53)
+offset_left = -8.0
+offset_top = -71.0
+offset_right = 42.0
+offset_bottom = -21.0
+position_offset = Vector2(-8, -71)
 ItemIcon = ExtResource("217_y1fbs")
 NextNodes = [NodePath("../Ava2")]
 itemname = "Ava's attractor"
@@ -5003,46 +5214,93 @@ Cost = 1
 
 [node name="Ava2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -7.0
-offset_top = 51.0
-offset_right = 43.0
-offset_bottom = 101.0
-position_offset = Vector2(-7, 51)
+offset_left = -8.0
+offset_top = 1.0
+offset_right = 42.0
+offset_bottom = 51.0
+position_offset = Vector2(-8, 1)
 ItemIcon = ExtResource("218_svgun")
 NextNodes = [NodePath("../Ava3")]
 itemname = "Ava's accumulator"
 Cost = 1
 
-[node name="Ava3" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="Ava3" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -7.0
-offset_top = 147.0
-offset_right = 43.0
-offset_bottom = 197.0
-position_offset = Vector2(-7, 147)
+offset_left = -8.0
+offset_top = 73.0
+offset_right = 42.0
+offset_bottom = 123.0
+position_offset = Vector2(-8, 73)
 ItemIcon = ExtResource("219_k6yq1")
+NextNodes = [NodePath("../Masori mask")]
 itemname = "Ava's assembler"
+Cost = 1
+
+[node name="Masori Bidy" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -168.0
+offset_top = 73.0
+offset_right = -118.0
+offset_bottom = 123.0
+position_offset = Vector2(-168, 73)
+ItemIcon = ExtResource("478_f6sua")
+NextNodes = [NodePath("../Masori chaps")]
+itemname = "Masori body"
+Cost = 1
+
+[node name="Masori chaps" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -240.0
+offset_top = 73.0
+offset_right = -190.0
+offset_bottom = 123.0
+position_offset = Vector2(-240, 73)
+ItemIcon = ExtResource("479_j1ps7")
+itemname = "Masori chaps"
+Cost = 1
+
+[node name="Masori mask" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -96.0
+offset_top = 73.0
+offset_right = -46.0
+offset_bottom = 123.0
+position_offset = Vector2(-96, 73)
+ItemIcon = ExtResource("480_kx6kr")
+NextNodes = [NodePath("../Masori Bidy")]
+itemname = "Masori mask"
 Cost = 1
 
 [node name="Arclight" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 585.0
-offset_top = 59.0
-offset_right = 635.0
-offset_bottom = 109.0
-position_offset = Vector2(585, 59)
+offset_left = 592.0
+offset_top = 17.0
+offset_right = 642.0
+offset_bottom = 67.0
+position_offset = Vector2(592, 17)
 ItemIcon = ExtResource("220_p4j1n")
 NextNodes = [NodePath("../Darklight")]
 itemname = "Silverlight"
 Cost = 1
 
+[node name="Osmumten\'s fang" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 456.0
+offset_top = -191.0
+offset_right = 508.0
+offset_bottom = -140.0
+position_offset = Vector2(456, -191)
+ItemIcon = ExtResource("482_j1ps7")
+itemname = "Osmumten's fang"
+Cost = 1
+
 [node name="Darklight" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 585.0
-offset_top = 147.0
-offset_right = 635.0
-offset_bottom = 197.0
-position_offset = Vector2(585, 147)
+offset_left = 592.0
+offset_top = 153.0
+offset_right = 642.0
+offset_bottom = 203.0
+position_offset = Vector2(592, 153)
 ItemIcon = ExtResource("221_7wera")
 NextNodes = [NodePath("../Emberlight"), NodePath("../PurgingStaff"), NodePath("../ScorchBow")]
 itemname = "Darklight"
@@ -5050,22 +5308,22 @@ Cost = 1
 
 [node name="Emberlight" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 585.0
-offset_top = 243.0
-offset_right = 635.0
-offset_bottom = 293.0
-position_offset = Vector2(585, 243)
+offset_left = 592.0
+offset_top = 241.0
+offset_right = 642.0
+offset_bottom = 291.0
+position_offset = Vector2(592, 241)
 ItemIcon = ExtResource("222_qinu5")
 itemname = "Emberlight"
 Cost = 1
 
 [node name="PurgingStaff" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 497.0
-offset_top = 243.0
-offset_right = 547.0
-offset_bottom = 293.0
-position_offset = Vector2(497, 243)
+offset_left = 504.0
+offset_top = 241.0
+offset_right = 554.0
+offset_bottom = 291.0
+position_offset = Vector2(504, 241)
 ItemIcon = ExtResource("223_uu5u3")
 itemname = "Purging staff"
 Cost = 1
@@ -5117,7 +5375,7 @@ NextNodes = [NodePath("../FallyShield4")]
 itemname = "Falador shield 3"
 Cost = 1
 
-[node name="FallyShield4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="FallyShield4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = 321.0
 offset_top = 531.0
@@ -5125,7 +5383,44 @@ offset_right = 372.0
 offset_bottom = 582.0
 position_offset = Vector2(321, 531)
 ItemIcon = ExtResource("232_sfwua")
+NextNodes = [NodePath("../DexScroll")]
 itemname = "Falador shield 4"
+Cost = 1
+
+[node name="DexScroll" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 593.0
+offset_right = 371.0
+offset_bottom = 644.0
+position_offset = Vector2(320, 593)
+ItemIcon = ExtResource("487_j1ps7")
+NextNodes = [NodePath("../Lightbearer")]
+itemname = "Dexterous prayer scroll"
+Cost = 1
+
+[node name="Lightbearer" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 681.0
+offset_right = 431.0
+offset_bottom = 732.0
+position_offset = Vector2(380, 681)
+ItemIcon = ExtResource("492_kx6kr")
+EnablesRquired = 2
+itemname = "Lightbearer"
+Cost = 1
+
+[node name="AcraneScroll" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 593.0
+offset_right = 491.0
+offset_bottom = 644.0
+position_offset = Vector2(440, 593)
+ItemIcon = ExtResource("488_kx6kr")
+NextNodes = [NodePath("../Lightbearer")]
+itemname = "Arcane prayer scroll"
 Cost = 1
 
 [node name="IbanStaff" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
@@ -5141,11 +5436,11 @@ Cost = 1
 
 [node name="Wand1" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 272.0
-offset_top = 265.0
-offset_right = 323.0
-offset_bottom = 316.0
-position_offset = Vector2(272, 265)
+offset_left = 264.0
+offset_top = 273.0
+offset_right = 315.0
+offset_bottom = 324.0
+position_offset = Vector2(264, 273)
 ItemIcon = ExtResource("236_ftk7n")
 NextNodes = [NodePath("../Wand2")]
 itemname = "Beginner wand"
@@ -5153,11 +5448,11 @@ Cost = 1
 
 [node name="Wand2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 185.0
-offset_top = 379.0
-offset_right = 236.0
-offset_bottom = 430.0
-position_offset = Vector2(185, 379)
+offset_left = 176.0
+offset_top = 377.0
+offset_right = 227.0
+offset_bottom = 428.0
+position_offset = Vector2(176, 377)
 ItemIcon = ExtResource("237_uchpx")
 NextNodes = [NodePath("../Wand3"), NodePath("../Acreuus")]
 itemname = "Apprentice wand"
@@ -5165,11 +5460,11 @@ Cost = 1
 
 [node name="Wand3" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 57.0
-offset_top = 379.0
-offset_right = 108.0
-offset_bottom = 430.0
-position_offset = Vector2(57, 379)
+offset_left = 56.0
+offset_top = 377.0
+offset_right = 107.0
+offset_bottom = 428.0
+position_offset = Vector2(56, 377)
 ItemIcon = ExtResource("238_w77cc")
 NextNodes = [NodePath("../Wand4"), NodePath("../IbanStaff"), NodePath("../RunePouch")]
 itemname = "Teacher wand"
@@ -5188,34 +5483,46 @@ Cost = 1
 
 [node name="Wand4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -39.0
-offset_top = 379.0
-offset_right = 12.0
-offset_bottom = 431.0
-position_offset = Vector2(-39, 379)
+offset_left = -40.0
+offset_top = 377.0
+offset_right = 11.0
+offset_bottom = 429.0
+position_offset = Vector2(-40, 377)
 ItemIcon = ExtResource("239_8lb32")
-NextNodes = [NodePath("../Godcape"), NodePath("../AncientMagic"), NodePath("../Shadow")]
+NextNodes = [NodePath("../Godcape"), NodePath("../AncientMagic"), NodePath("../KodaiWand")]
 itemname = "Master wand"
 Cost = 1
 
-[node name="BurningClaws" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="BurningClaws" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 889.0
-offset_top = 283.0
-offset_right = 940.0
-offset_bottom = 334.0
-position_offset = Vector2(889, 283)
+offset_left = 888.0
+offset_top = 257.0
+offset_right = 939.0
+offset_bottom = 308.0
+position_offset = Vector2(888, 257)
 ItemIcon = ExtResource("240_n0ek8")
+NextNodes = [NodePath("../DragonClaws")]
 itemname = "Burning claws"
+Cost = 1
+
+[node name="DragonClaws" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 888.0
+offset_top = 345.0
+offset_right = 939.0
+offset_bottom = 396.0
+position_offset = Vector2(888, 345)
+ItemIcon = ExtResource("496_3ygav")
+itemname = "Dragon claws"
 Cost = 1
 
 [node name="Godcape" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -103.0
-offset_top = 259.0
-offset_right = -52.0
-offset_bottom = 310.0
-position_offset = Vector2(-103, 259)
+offset_left = -95.0
+offset_top = 307.0
+offset_right = -44.0
+offset_bottom = 358.0
+position_offset = Vector2(-95, 307)
 ItemIcon = ExtResource("241_ixtw3")
 NextNodes = [NodePath("../Godcape2")]
 itemname = "God cape"
@@ -5223,13 +5530,13 @@ Cost = 1
 
 [node name="Godcape2" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -103.0
-offset_top = 123.0
-offset_right = -52.0
-offset_bottom = 174.0
-position_offset = Vector2(-103, 123)
+offset_left = -96.0
+offset_top = 225.0
+offset_right = -45.0
+offset_bottom = 276.0
+position_offset = Vector2(-96, 225)
 ItemIcon = ExtResource("242_f6xhr")
-NextNodes = [NodePath("../ImbuedHeart")]
+NextNodes = [NodePath("../ImbuedHeart"), NodePath("../ancHat")]
 itemname = "Imbued god cape"
 Cost = 1
 
@@ -5269,7 +5576,7 @@ NextNodes = [NodePath("../RadasBlessing4")]
 itemname = "Rada's blessing 3"
 Cost = 1
 
-[node name="RadasBlessing4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RadasBlessing4" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = 441.0
 offset_top = 531.0
@@ -5277,6 +5584,7 @@ offset_right = 491.0
 offset_bottom = 581.0
 position_offset = Vector2(441, 531)
 ItemIcon = ExtResource("244_r4l5y")
+NextNodes = [NodePath("../AcraneScroll")]
 itemname = "Rada's blessing 4"
 Cost = 1
 
@@ -5306,11 +5614,11 @@ Cost = 1
 
 [node name="BlackDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 377.0
-offset_top = -237.0
-offset_right = 427.0
-offset_bottom = -187.0
-position_offset = Vector2(377, -237)
+offset_left = 376.0
+offset_top = -247.0
+offset_right = 426.0
+offset_bottom = -197.0
+position_offset = Vector2(376, -247)
 ItemIcon = ExtResource("217_k5qk0")
 NextNodes = [NodePath("../MithrilDefender")]
 itemname = "Black defender"
@@ -5318,11 +5626,11 @@ Cost = 1
 
 [node name="MithrilDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 545.0
-offset_top = -237.0
-offset_right = 595.0
-offset_bottom = -187.0
-position_offset = Vector2(545, -237)
+offset_left = 528.0
+offset_top = -247.0
+offset_right = 578.0
+offset_bottom = -197.0
+position_offset = Vector2(528, -247)
 ItemIcon = ExtResource("218_vm52a")
 NextNodes = [NodePath("../AdamantDefender")]
 itemname = "Mithril defender"
@@ -5330,11 +5638,11 @@ Cost = 1
 
 [node name="AdamantDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 545.0
-offset_top = -149.0
-offset_right = 595.0
-offset_bottom = -99.0
-position_offset = Vector2(545, -149)
+offset_left = 528.0
+offset_top = -151.0
+offset_right = 578.0
+offset_bottom = -101.0
+position_offset = Vector2(528, -151)
 ItemIcon = ExtResource("219_qr1df")
 NextNodes = [NodePath("../RuneDefender")]
 itemname = "Adamant defender"
@@ -5342,11 +5650,11 @@ Cost = 1
 
 [node name="RuneDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 545.0
-offset_top = -45.0
-offset_right = 595.0
-offset_bottom = 5.0
-position_offset = Vector2(545, -45)
+offset_left = 528.0
+offset_top = -47.0
+offset_right = 578.0
+offset_bottom = 3.0
+position_offset = Vector2(528, -47)
 ItemIcon = ExtResource("220_aquj3")
 NextNodes = [NodePath("../DragonDefender"), NodePath("../Arclight")]
 itemname = "Rune defender"
@@ -5354,34 +5662,58 @@ Cost = 1
 
 [node name="DragonDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 465.0
-offset_top = 59.0
-offset_right = 515.0
-offset_bottom = 109.0
-position_offset = Vector2(465, 59)
+offset_left = 456.0
+offset_top = 17.0
+offset_right = 506.0
+offset_bottom = 67.0
+position_offset = Vector2(456, 17)
 ItemIcon = ExtResource("221_wed7b")
-NextNodes = [NodePath("../Scythe")]
+NextNodes = [NodePath("../Elder maul"), NodePath("../AvernicDefender")]
 itemname = "Dragon defender"
+Cost = 1
+
+[node name="AvernicDefender" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 456.0
+offset_top = -95.0
+offset_right = 506.0
+offset_bottom = -45.0
+position_offset = Vector2(456, -95)
+ItemIcon = ExtResource("503_ho8p3")
+NextNodes = [NodePath("../Osmumten\'s fang")]
+itemname = "Avernic defender"
 Cost = 1
 
 [node name="Scythe" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 465.0
-offset_top = 147.0
-offset_right = 515.0
-offset_bottom = 197.0
-position_offset = Vector2(465, 147)
+offset_left = 456.0
+offset_top = 169.0
+offset_right = 506.0
+offset_bottom = 219.0
+position_offset = Vector2(456, 169)
 ItemIcon = ExtResource("255_1mm7m")
 itemname = "Scythe of vitur"
 Cost = 10
 
+[node name="Elder maul" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 97.0
+offset_right = 506.0
+offset_bottom = 147.0
+position_offset = Vector2(456, 97)
+ItemIcon = ExtResource("512_8ucfp")
+NextNodes = [NodePath("../Scythe")]
+itemname = "Elder maul"
+Cost = 10
+
 [node name="BronzeArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 305.0
-offset_top = 187.0
-offset_right = 356.0
-offset_bottom = 237.0
-position_offset = Vector2(305, 187)
+offset_left = 276.0
+offset_top = 185.0
+offset_right = 327.0
+offset_bottom = 235.0
+position_offset = Vector2(276, 185)
 ItemIcon = ExtResource("223_mwwwv")
 NextNodes = [NodePath("../IronArrow")]
 itemname = "Bronze Ammo"
@@ -5389,11 +5721,11 @@ Cost = 1
 
 [node name="IronArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 241.0
-offset_top = 123.0
-offset_right = 292.0
-offset_bottom = 173.0
-position_offset = Vector2(241, 123)
+offset_left = 176.0
+offset_top = 145.0
+offset_right = 227.0
+offset_bottom = 195.0
+position_offset = Vector2(176, 145)
 ItemIcon = ExtResource("224_6qefh")
 NextNodes = [NodePath("../SteelArrow")]
 itemname = "Iron Ammo"
@@ -5401,11 +5733,11 @@ Cost = 1
 
 [node name="SteelArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 177.0
-offset_top = 54.37085
-offset_right = 228.0
-offset_bottom = 104.37085
-position_offset = Vector2(177, 54.37085)
+offset_left = 176.0
+offset_top = 49.0
+offset_right = 227.0
+offset_bottom = 99.0
+position_offset = Vector2(176, 49)
 ItemIcon = ExtResource("225_ahqe7")
 NextNodes = [NodePath("../MithrilArrow")]
 itemname = "Steel Ammo"
@@ -5413,11 +5745,11 @@ Cost = 1
 
 [node name="MithrilArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 177.0
-offset_top = -69.0
-offset_right = 228.0
-offset_bottom = -19.0
-position_offset = Vector2(177, -69)
+offset_left = 176.0
+offset_top = -47.0
+offset_right = 227.0
+offset_bottom = 3.0
+position_offset = Vector2(176, -47)
 ItemIcon = ExtResource("226_eu17p")
 NextNodes = [NodePath("../AdamantArrow")]
 itemname = "Mithril Ammo"
@@ -5425,11 +5757,11 @@ Cost = 1
 
 [node name="AdamantArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 161.0
-offset_top = -157.0
-offset_right = 212.0
-offset_bottom = -107.0
-position_offset = Vector2(161, -157)
+offset_left = 176.0
+offset_top = -143.0
+offset_right = 227.0
+offset_bottom = -93.0
+position_offset = Vector2(176, -143)
 ItemIcon = ExtResource("227_4w1tx")
 NextNodes = [NodePath("../RuneArrow")]
 itemname = "Adamant Ammo"
@@ -5437,11 +5769,11 @@ Cost = 1
 
 [node name="RuneArrow" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = 73.0
-offset_top = -197.0
-offset_right = 124.0
-offset_bottom = -147.0
-position_offset = Vector2(73, -197)
+offset_left = 88.0
+offset_top = -143.0
+offset_right = 139.0
+offset_bottom = -93.0
+position_offset = Vector2(88, -143)
 ItemIcon = ExtResource("228_khllu")
 NextNodes = [NodePath("../AmathystArrow")]
 itemname = "Rune Ammo"
@@ -5482,7 +5814,7 @@ ItemIcon = ExtResource("264_rrjbx")
 itemname = "Twister bow"
 Cost = 10
 
-[node name="RubyBolts" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="RubyBolts" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = -207.0
 offset_top = -197.0
@@ -5490,10 +5822,11 @@ offset_right = -157.0
 offset_bottom = -146.0
 position_offset = Vector2(-207, -197)
 ItemIcon = ExtResource("274_uq243")
+NextNodes = [NodePath("../DHunter")]
 itemname = "Ruby Dragon bolts(e)"
 Cost = 1
 
-[node name="DiamondBolts" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+[node name="DiamondBolts" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
 offset_left = -207.0
 offset_top = -77.0
@@ -5501,7 +5834,20 @@ offset_right = -157.0
 offset_bottom = -26.0
 position_offset = Vector2(-207, -77)
 ItemIcon = ExtResource("275_fvwem")
+NextNodes = [NodePath("../DHunter")]
 itemname = "Diamond Dragon bolts(e)"
+Cost = 1
+
+[node name="DHunter" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -296.0
+offset_top = -143.0
+offset_right = -246.0
+offset_bottom = -92.0
+position_offset = Vector2(-296, -143)
+ItemIcon = ExtResource("524_rlgfl")
+EnablesRquired = 2
+itemname = "Dragon hunter crossbow"
 Cost = 1
 
 [node name="LeatherGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
@@ -5591,7 +5937,7 @@ offset_right = 939.0
 offset_bottom = 109.0
 position_offset = Vector2(889, 59)
 ItemIcon = ExtResource("238_s7vad")
-NextNodes = [NodePath("../DragonGloves"), NodePath("../VoidGloves")]
+NextNodes = [NodePath("../DragonGloves"), NodePath("../VoidGloves"), NodePath("../JustLegs")]
 itemname = "Rune gloves"
 
 [node name="DragonGloves" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
@@ -5636,6 +5982,38 @@ position_offset = Vector2(977, 59)
 ItemIcon = ExtResource("242_26864")
 NextNodes = [NodePath("../VoidTop"), NodePath("../VoidBottom"), NodePath("../VoidMelee"), NodePath("../Voidmagic"), NodePath("../VoidRange"), NodePath("../VoidMace")]
 itemname = "Void knight gloves"
+
+[node name="JustChestG" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 888.0
+offset_top = -119.0
+offset_right = 940.0
+offset_bottom = -69.0
+position_offset = Vector2(888, -119)
+ItemIcon = ExtResource("528_sbexn")
+NextNodes = [NodePath("../JustFaceG")]
+itemname = "Justiciar chestguard"
+
+[node name="JustLegs" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 888.0
+offset_top = -55.0
+offset_right = 938.0
+offset_bottom = -5.0
+position_offset = Vector2(888, -55)
+ItemIcon = ExtResource("529_n4irq")
+NextNodes = [NodePath("../JustChestG")]
+itemname = "Justiciar legguards"
+
+[node name="JustFaceG" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = 888.0
+offset_top = -183.0
+offset_right = 938.0
+offset_bottom = -133.0
+position_offset = Vector2(888, -183)
+ItemIcon = ExtResource("530_dnvdp")
+itemname = "Justiciar faceguard"
 
 [node name="VoidBottom" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
@@ -5726,11 +6104,11 @@ itemname = "Elite void robe"
 
 [node name="ImbuedHeart" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -223.0
-offset_top = 123.0
-offset_right = -172.0
-offset_bottom = 174.0
-position_offset = Vector2(-223, 123)
+offset_left = -216.0
+offset_top = 225.0
+offset_right = -165.0
+offset_bottom = 276.0
+position_offset = Vector2(-216, 225)
 ItemIcon = ExtResource("259_yuii8")
 NextNodes = [NodePath("../Saturatedheart")]
 itemname = "Imbued heart"
@@ -5738,14 +6116,54 @@ Cost = 1
 
 [node name="Saturatedheart" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
 layout_mode = 0
-offset_left = -223.0
-offset_top = 259.0
-offset_right = -172.0
-offset_bottom = 310.0
-position_offset = Vector2(-223, 259)
+offset_left = -215.0
+offset_top = 307.0
+offset_right = -164.0
+offset_bottom = 358.0
+position_offset = Vector2(-215, 307)
 ItemIcon = ExtResource("260_ivnhw")
 itemname = "Saturated heart"
 Cost = 1
+
+[node name="ancHat" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -96.0
+offset_top = 145.0
+offset_right = -45.0
+offset_bottom = 196.0
+position_offset = Vector2(-96, 145)
+ItemIcon = ExtResource("550_lwv7h")
+NextNodes = [NodePath("../anctop")]
+itemname = "Ancestral hat"
+Cost = 1
+
+[node name="anctop" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" node_paths=PackedStringArray("NextNodes") instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -168.0
+offset_top = 145.0
+offset_right = -117.0
+offset_bottom = 196.0
+position_offset = Vector2(-168, 145)
+ItemIcon = ExtResource("551_sosvc")
+NextNodes = [NodePath("../ancBottom")]
+itemname = "Ancestral robe top"
+Cost = 1
+
+[node name="ancBottom" parent="TabContainer/Credits/PanelContainer/MarginContainer/GraphEdit" instance=ExtResource("213_183p3")]
+layout_mode = 0
+offset_left = -240.0
+offset_top = 145.0
+offset_right = -189.0
+offset_bottom = 196.0
+position_offset = Vector2(-240, 145)
+ItemIcon = ExtResource("552_bcw86")
+itemname = "Ancestral robe bottom"
+Cost = 1
+
+[node name="Items" parent="TabContainer/Credits" instance=ExtResource("1_yf3a2")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.3
 
 [node name="LOAD" type="Button" parent="."]
 layout_mode = 1

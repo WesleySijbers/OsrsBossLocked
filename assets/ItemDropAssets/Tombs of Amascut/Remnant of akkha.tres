@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://boajropuwbf7v"]
+
+[ext_resource type="Texture2D" uid="uid://befh4jgg4d6j1" path="res://assets/ItemIcons/Tombs of Amascut/Remnant_of_akkha.png" id="1_04rnw"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_xlb5q"]
+
+[resource]
+script = ExtResource("1_xlb5q")
+Name = "Remnant of akkha"
+Icon = ExtResource("1_04rnw")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

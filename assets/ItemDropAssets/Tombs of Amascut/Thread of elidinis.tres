@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://chvvxb3xh76o"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_66qk4"]
+[ext_resource type="Texture2D" uid="uid://ds43gvf5y1k4v" path="res://assets/ItemIcons/Tombs of Amascut/Thread_of_elidinis.png" id="1_353sq"]
+
+[resource]
+script = ExtResource("1_66qk4")
+Name = "Thread of elidinis"
+Icon = ExtResource("1_353sq")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

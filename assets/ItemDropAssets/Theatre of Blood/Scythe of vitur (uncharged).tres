@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://b2ly1ntk166j7"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_fwh8h"]
+[ext_resource type="Texture2D" uid="uid://dbnk0g41kesl7" path="res://assets/ItemIcons/Theatre of Blood/Scythe_of_vitur_(uncharged).png" id="1_s4ayp"]
+
+[resource]
+script = ExtResource("1_fwh8h")
+Name = "Scythe of vitur (uncharged)"
+Icon = ExtResource("1_s4ayp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

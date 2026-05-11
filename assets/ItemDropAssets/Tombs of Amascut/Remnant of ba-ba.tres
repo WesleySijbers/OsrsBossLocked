@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dvgos2ribreop"]
+
+[ext_resource type="Texture2D" uid="uid://eybef2t0gvm2" path="res://assets/ItemIcons/Tombs of Amascut/Remnant_of_ba-ba.png" id="1_lfr27"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_lpyt6"]
+
+[resource]
+script = ExtResource("1_lpyt6")
+Name = "Remnant of ba-ba"
+Icon = ExtResource("1_lfr27")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

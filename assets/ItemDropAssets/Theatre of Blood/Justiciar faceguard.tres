@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cyy4as1wbficp"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_lnc0o"]
+[ext_resource type="Texture2D" uid="uid://cpvcibi3jeh8" path="res://assets/ItemIcons/Theatre of Blood/Justiciar_faceguard.png" id="1_uix5w"]
+
+[resource]
+script = ExtResource("1_lnc0o")
+Name = "Justiciar faceguard"
+Icon = ExtResource("1_uix5w")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

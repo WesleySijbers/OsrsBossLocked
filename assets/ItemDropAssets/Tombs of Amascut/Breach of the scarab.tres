@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://beabnec5yq2ya"]
+
+[ext_resource type="Texture2D" uid="uid://cyrwx6fwg8jus" path="res://assets/ItemIcons/Tombs of Amascut/Breach_of_the_scarab.png" id="1_18g8a"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_n5eyn"]
+
+[resource]
+script = ExtResource("1_n5eyn")
+Name = "Breach of the scarab"
+Icon = ExtResource("1_18g8a")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

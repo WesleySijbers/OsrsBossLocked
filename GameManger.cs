@@ -69,6 +69,11 @@ public partial class GameManger : Control
         return Credits >= amount;
     }
 
+    public bool HasCredits(int amount,int margin)
+    {
+        return Credits >= amount+margin;
+    }
+
     
 
     public void SaveData()

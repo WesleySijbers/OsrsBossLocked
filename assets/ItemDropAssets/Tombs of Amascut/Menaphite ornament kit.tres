@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cgsvb2tnwa0j2"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_ds7fw"]
+[ext_resource type="Texture2D" uid="uid://dfii4okjdnhsb" path="res://assets/ItemIcons/Tombs of Amascut/Menaphite_ornament_kit.png" id="1_j58yh"]
+
+[resource]
+script = ExtResource("1_ds7fw")
+Name = "Menaphite ornament kit"
+Icon = ExtResource("1_j58yh")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

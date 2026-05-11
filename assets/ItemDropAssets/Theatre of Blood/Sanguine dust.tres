@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://x0jt6i4we4bc"]
+
+[ext_resource type="Texture2D" uid="uid://u5n7abuadj1h" path="res://assets/ItemIcons/Theatre of Blood/Sanguine_dust.png" id="1_o176m"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_pasnk"]
+
+[resource]
+script = ExtResource("1_pasnk")
+Name = "Sanguine dust"
+Icon = ExtResource("1_o176m")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

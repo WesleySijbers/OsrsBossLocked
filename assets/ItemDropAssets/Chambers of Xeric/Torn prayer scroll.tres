@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dhfnfxbdw2ks1"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_l63qa"]
+[ext_resource type="Texture2D" uid="uid://dkcbuio050xe0" path="res://assets/ItemIcons/Chambers of Xeric/Torn_prayer_scroll.png" id="1_pviw1"]
+
+[resource]
+script = ExtResource("1_l63qa")
+Name = "Torn prayer scroll"
+Icon = ExtResource("1_pviw1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

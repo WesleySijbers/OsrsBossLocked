@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cito5ommtjwsp"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_l8x2v"]
+[ext_resource type="Texture2D" uid="uid://2ehucehfubgx" path="res://assets/ItemIcons/BossIcons/Lil'_zik.png" id="1_ru32a"]
+
+[resource]
+script = ExtResource("1_l8x2v")
+Name = "Lil' zik"
+Icon = ExtResource("1_ru32a")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c0v6erqw5kuk1"]
+
+[ext_resource type="Texture2D" uid="uid://ck2h7le2jv4ef" path="res://assets/ItemIcons/Tombs of Amascut/Jewel_of_amascut.png" id="1_mj3d6"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_p5jnt"]
+
+[resource]
+script = ExtResource("1_p5jnt")
+Name = "Jewel of amascut"
+Icon = ExtResource("1_mj3d6")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

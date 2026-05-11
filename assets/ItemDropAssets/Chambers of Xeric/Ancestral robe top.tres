@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://pulid1ghb16f"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_7f3hc"]
+[ext_resource type="Texture2D" uid="uid://cthjxhgfqfnex" path="res://assets/ItemIcons/Chambers of Xeric/Ancestral_robe_top.png" id="1_risj1"]
+
+[resource]
+script = ExtResource("1_7f3hc")
+Name = "Ancestral robe top"
+Icon = ExtResource("1_risj1")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

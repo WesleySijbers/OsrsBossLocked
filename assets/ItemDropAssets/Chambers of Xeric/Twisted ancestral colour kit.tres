@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://baogs52kvnyp6"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_3db6h"]
+[ext_resource type="Texture2D" uid="uid://85xpleddp3so" path="res://assets/ItemIcons/Chambers of Xeric/Twisted_ancestral_colour_kit.png" id="1_4ul21"]
+
+[resource]
+script = ExtResource("1_3db6h")
+Name = "Twisted ancestral colour kit"
+Icon = ExtResource("1_4ul21")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

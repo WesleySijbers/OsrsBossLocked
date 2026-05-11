@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://vaahp1fuskjg"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_2q4lf"]
+[ext_resource type="Texture2D" uid="uid://ddux477ax5gbt" path="res://assets/ItemIcons/Tombs of Amascut/Masori_chaps.png" id="1_k7x6y"]
+
+[resource]
+script = ExtResource("1_2q4lf")
+Name = "Masori chaps"
+Icon = ExtResource("1_k7x6y")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

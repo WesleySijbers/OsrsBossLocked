@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=2 format=3 uid="uid://dggjvm6g56cyb"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_rsdei"]
+
+[resource]
+script = ExtResource("1_rsdei")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

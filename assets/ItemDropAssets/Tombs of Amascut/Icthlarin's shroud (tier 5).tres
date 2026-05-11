@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dlgp42k5fqmcs"]
+
+[ext_resource type="Texture2D" uid="uid://2aeqiwp3a7tc" path="res://assets/ItemIcons/Tombs of Amascut/Icthlarin's_shroud_(tier_5).png" id="1_27vw2"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_hnx7t"]
+
+[resource]
+script = ExtResource("1_hnx7t")
+Name = "Icthlarin's shroud (tier 5)"
+Icon = ExtResource("1_27vw2")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

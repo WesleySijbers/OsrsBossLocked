@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://cqt5k3ys80f6o"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_113gx"]
+[ext_resource type="Texture2D" uid="uid://h8ms0m6gptmo" path="res://assets/RewardItems/Icons/Twisted_bow.png" id="1_f13ho"]
+
+[resource]
+script = ExtResource("1_113gx")
+Name = "Twisted bow"
+Icon = ExtResource("1_f13ho")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

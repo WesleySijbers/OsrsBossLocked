@@ -60,6 +60,7 @@ public partial class RewardNode : GraphElement
     public override void _Ready()
     {
         base._Ready();
+
         NodeSelected += RewardNodeSlected;
         if(lockState == LockState.Enabled) EnableNode();
         foreach(RewardNode node in NextNodes)
@@ -125,10 +126,7 @@ public partial class RewardNode : GraphElement
     public override void _Process(double delta)
     {
         base._Process(delta);
-        if(Engine.IsEditorHint())
-        {
-            QueueRedraw();
-        }
+        Redraw(lockState);
     }
 
     public void SetNodeStyle(LockState state)

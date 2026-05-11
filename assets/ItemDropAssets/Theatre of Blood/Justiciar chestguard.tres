@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ciw38l6imv4y2"]
+
+[ext_resource type="Texture2D" uid="uid://ckw6on2h6yjsj" path="res://assets/ItemIcons/Theatre of Blood/Justiciar_chestguard.png" id="1_dx0og"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_niifx"]
+
+[resource]
+script = ExtResource("1_niifx")
+Name = "Justiciar chestguard"
+Icon = ExtResource("1_dx0og")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

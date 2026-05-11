@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://c20tverafyvf2"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_0pwpc"]
+[ext_resource type="Texture2D" uid="uid://d3xv1nu6frace" path="res://assets/ItemIcons/Theatre of Blood/Avernic_defender_hilt.png" id="1_wa82y"]
+
+[resource]
+script = ExtResource("1_0pwpc")
+Name = "Avernic defender hilt"
+Icon = ExtResource("1_wa82y")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

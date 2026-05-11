@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://xvmxk8kjtg6r"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_a2vcg"]
+[ext_resource type="Texture2D" uid="uid://dtmnsxw0b3lmv" path="res://assets/ItemIcons/Theatre of Blood/Sinhaza_shroud_tier_1.png" id="1_ifuwp"]
+
+[resource]
+script = ExtResource("1_a2vcg")
+Name = "Sinhaza shroud tier 1"
+Icon = ExtResource("1_ifuwp")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

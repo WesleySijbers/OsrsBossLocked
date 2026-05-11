@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://dtjil56t1xttx"]
+
+[ext_resource type="Texture2D" uid="uid://8fbrqujrvoaq" path="res://assets/ItemIcons/Tombs of Amascut/Remnant_of_kephri.png" id="1_03c47"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_5f8qe"]
+
+[resource]
+script = ExtResource("1_5f8qe")
+Name = "Remnant of kephri"
+Icon = ExtResource("1_03c47")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

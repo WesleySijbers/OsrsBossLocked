@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://ki6m4s8ysq51"]
+
+[ext_resource type="Texture2D" uid="uid://1rc0kbc7dor6" path="res://assets/ItemIcons/Tombs of Amascut/Eye_of_the_corruptor.png" id="1_7p3oa"]
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_vl36d"]
+
+[resource]
+script = ExtResource("1_vl36d")
+Name = "Eye of the corruptor"
+Icon = ExtResource("1_7p3oa")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://e23hxqy7v1w3"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_8ptl2"]
+[ext_resource type="Texture2D" uid="uid://ce1x1jnuy6ng1" path="res://assets/ItemIcons/Chambers of Xeric/Xeric's_sentinel.png" id="1_s3p4k"]
+
+[resource]
+script = ExtResource("1_8ptl2")
+Name = "Xeric's sentinel"
+Icon = ExtResource("1_s3p4k")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"

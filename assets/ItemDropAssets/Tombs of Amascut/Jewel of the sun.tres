@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DropData" load_steps=3 format=3 uid="uid://bnvrvgu03hh"]
+
+[ext_resource type="Script" uid="uid://dqwge0v8wrneg" path="res://Scripts/CS/DropData.cs" id="1_22f28"]
+[ext_resource type="Texture2D" uid="uid://wtl5m3sj0kxo" path="res://assets/ItemIcons/Tombs of Amascut/Jewel_of_the_sun.png" id="1_rc2mw"]
+
+[resource]
+script = ExtResource("1_22f28")
+Name = "Jewel of the sun"
+Icon = ExtResource("1_rc2mw")
+metadata/_custom_type_script = "uid://dqwge0v8wrneg"
